@@ -37,12 +37,14 @@
 \textcolor{red}{\begin{itemize}
     \item why do we need to take compressibility into account?/ what improvements does (T)ALA offer? 
     \item what approximations were being used before ALA was introduced? 
-    \item 
+    \item add image of earth cross-section (green mantle)
 \end{itemize}}
+
 \cite{jamc80}:A two-dimensional time-dependent numerical model has been developed for infinite
 Prandtl number Newtonian fluids in order to investigate the effects of compressibility,
 viscous dissipation, adiabatic heating and non-hydrostatic pressure gradients on the
 flow, energetics and stability of deep convecting layers.
+
 \cite{cudu19} intro. difference between anelastic and anelastic liquid model
 
 \textcite{jamc80}: The Boussinesq condition on d/HT was relaxed by Ogura \& Phillips (1962) and
@@ -68,6 +70,127 @@ representation of a stratified convection zone compared to the
 Boussinesq approximation while avoiding the problems of a fully
 compressible model by filtering out sound waves even when the
 inertial term is retained, i.e., for finite Prandtl number convection.
+
+\cite{scto01}: we next discuss the basic equations applicable to mantle convection. We must consider 
+the conservation of mass, momentum, and energy for a fluid continuum, since solid rocks of 
+the mantle deform as a fluid on geological time scales. In addition, these conservation 
+equations must be supplemented by an equation of state. 
+When the equations are applied to thermal convection in the Earth's mantle, they can be 
+considerably simplified.
+
+\cite{rica07} This new set of equations constitutes the
+equation of fluid dynamics in the anelastic approximation.
+The term ‘anelastic’ comes from the fact that
+the propagation of sound waves is impossible since
+the term in q/qt is neglected.
+
+\cite{gada20} mantle convection and long-term lithosphere dynamics in the Earth and other planets can 
+be treated as the slow deformation of a highly viscous fluid, and as such can be described 
+using the compressible Navier-Stokes equations. Since on Earth-sized planets the influence
+of compressibility is not a dominant effect, density deviations from a reference profile are at
+most on the order of a few percent and using the full governing equations poses numerical
+challenges, most modelling studies have simplified the governing equations. Common approximations
+assume a temporally constant, but depth-dependent reference profile for the density
+(the anelastic liquid approximation), or drop compressibility altogether and use a constant reference
+density (the Boussinesq approximation). In most previous studies of mantle convection
+and crustal dynamics, one can assume that the error introduced by these approximations was
+small compared to the errors that resulted from poorly constrained material behaviour and
+limited numerical accuracy. However, as model parametrizations have become more realistic,
+and model resolution has improved, this may no longer be the case and the error due to using
+simplified conservation equations might no longer be negligible. 
+
+Convection of material in the mantle of Earth and other rocky planets is understood to be a slow flow 
+of material driven primarily by buoyancy effects caused by temperature differences. At sufficiently long timescales, 
+the material can be adequately be describes as a viscous fluid, and in that case first principle considerations dictate that 
+the flow can be described by the (compressible) Navier-Stokes equations. 
+These equations describe processes that operate on very different timescales. Specifically, they allow for processes such as 
+the propagation of seimic waves and the compression or expansion of material caused by dynamic pressure that operate on much shorter 
+timescales than convection of material induced by buoyancy forces. 
+
+Studies of mantle convection commonly remove the time-derivative of the density from the mass conservation 
+equation. The majority of the published models use one of a sequence of approximations that form a 
+hierarchy of more simplified models; specifically, these are often referred to as the ALA, the TALA, the EBA, and 
+the BA. 
+
+These approximations have the advantage that they (i) allow analytical solutions for simple cases; (ii)
+allow further analysis such as non-dimensionalized formulations that give rise to dimensionless indicators such as the Rayleigh 
+number that characterize the flow; (iii) allow for computational solutions with fewer
+complications than the full equations. Furthermore, the ALA incorporates the first-order effects of compressibility, so that for many applications 
+the model error between the choice of formulation and the exact equations may actually be smaller than the error of the numerical approximation. 
+
+Despite these advantages, all of the approximations above use some
+kind of 1-D reference profile—describing howdensity changes with
+depth—when computing the volumetric changes due to heating or
+pressurization of the material. Consequently, they do not consider
+howcompressibility is affectedwhen temperature, pressure, or composition
+deviates from that reference profile. It has been known
+since the 1980s that material compressibility is an important aspect
+in numerical simulations of mantle convection in the Earth. Given the many insights our community has
+gained by way of computational geodynamics, using approximations
+such as ALA is clearly useful for many applications, and
+specifically for large-scale models of planetary mantle convection.
+On the other hand, over the last decades, the applications of geodynamic
+modelling codes have become substantially more complex.
+For example, we can now (1) use material properties computed
+based on mineral physics databases, leading to numerous and potentially
+very sharp phase transitions; (2) incorporate chemical heterogeneity,
+with strong variations in material properties between
+different rock types, specifically regarding their densities and compressibilities;
+(3) link different length and timescales, which places
+more emphasis on realistic deformation of the lithosphere and the
+formation of plate boundaries in convection simulations; (4) formulate
+multiphysics models, taking into account processes such as
+the seismic cycle, the generation and transport of fluids, or landscape
+evolution. For these applications, we know that temperatures,
+pressures and densities can substantially deviate from the mantle
+average, particularly near boundary layers, phase transitions, and
+due to chemical heterogeneities (see Fig. 1).
+
+We believe that answering these questions is timely given that
+today’s simulation codes have reached accuracies and resolutions
+at which the numerical approximation no longer vastly dominates
+the model error. Furthermore, the current generation of codes
+have become sufficiently sophisticated that they now have builtin
+parametrizations of highly complex material behaviour and are
+capable of incorporating more complicated compressibility formulations
+if our experiments show that this would be useful.
+
+\cite{lezh08}: 
+mantle compressibility may be needed to better integrate seismology and mineral physics into dynamic models of the mantle. 
+Mantle compressibility affects not only the average temperature distribution
+of the mantle, but also the flow pattern and convective vigour. Jarvis \& McKenzie (1980) formulated the first
+compressible mantle convection models with an anelastic liquid approximation (ALA).
+
+\cite{itki94}: include latent heat in energy equation to model phase transitions
+
+\cite{glat88}: 
+BA approximation is valid if the scale height it much greater than the convection zone depth. Since a temperature scale height in the Earth's mantle is 
+at best only slightly greater than the mantle depth, the Boussinesq approximation could mask some very important 
+stratification and compressibility effects that influence both the spatial and temporal structure of the convection. 
+The BA assumes the fluid is incompressible except in the buoyancy term in the momentum equation. it neglects the radial variations of the mean thermodynamic 
+variables and diffusivities and neglects viscous heating. A fully compressible model, on the other hand, would be inappropriate for 
+studying mantle convection because the time scale for sound waves is extremely small compared to the time scale for mantle convection. 
+The anelastic approximation is based on the assumption that the resulting convective velocities will be small compared to the local sound speed. Effectively, the sound 
+speed is taken to be infinate; and, consequently, sound waves are filtered out. Since convective velocities in the Earth’s mantle are on
+the order of centimeters per year whereas sound speeds are on the order of kilometers per second, this approximation is certainly
+justified. The advantage of the anelastic approximation over the
+traditional Boussinesq approximation is that realistic radial variations
+of the thermodynamic variables can be represented. In addition,
+the fluid undergoes compressions and expansions, albeit on a
+convective time-scale, not a sound wave time-scale. The advantage of
+the anelastic approximation over a fully compressible representation
+is that, without sound waves, the Courant condition on the size of
+the numerical time-step is much less severe. The anelastic approximation also assumes that the threedimensional
+time-dependent thermodynamic perturbations will be
+small relative to a spherically-symmetric reference state.
+
+A further assumption, made by Jarvis and McKenzie (1980) and
+Quareni and Yuen (1987), leads to the “anelastic-liquid approximation.
+They assume aT<<l; where a is the thermal expansion coefiicient
+and T is temperature. For the Earth’s mantle this product is at
+most a few percent. In their approximation the time rate of change
+of entropy is represented in terms of only the rate of change of
+temperature; the rate of change of pressure is neglected
 %==============================================================================
 \section{General equations} \label{section:general_eq}
 
@@ -145,7 +268,8 @@ write the stress tensor elements in terms of the velocity field:
 where $\eta$ and $k_B$ are the dynamic and bulk viscosity, respectively. 
 The derivation of Eq.~\eqref{eq:stress_1} is discussed in detail by \textcite{scto01}.
 Since the bulk viscosity is associated with rapid changes in volume and volume changes in 
-mantle convection occur over timescales greater than $10^7$ years \autocite{jamc80}, the terms with $k_B$ 
+mantle convection occur over timescales greater than $10^7$ years \autocite{jamc80} (in general, the bulk 
+viscosity is very small for near-incompressible fluids), the terms with $k_B$ 
 are neglected and Eq.~\eqref{eq:stress_1} is reduced to 
 \begin{align} \label{eq:stress}
 \tau_{ij} = \eta \left( \frac{\partial u_i}{\partial x_j} + \frac{\partial u_j}{\partial x_i}
@@ -168,7 +292,9 @@ which describes the density of the material as a function of state variables.
 
 A major simplification of the general equations described in section \ref{section:general_eq} derives from the 
 linearization of the equation of state.
-Neglecting density changes associated with phase transitions \ref{fig:yoshi}, such as the spinel to perovskite
+Neglecting density changes associated with phase transitions\footnote{Since the composition of the Earth's mantle is variable,
+a theoretical average composition is often used in these models, one of which is the pyrolitic composition shown in Fig. \ref{fig:yoshi}. The phase transitions illustrated in Fig. \ref{fig:yoshi} can 
+be computed for each of these different bulk compositions. Mineralogical phase transitions and their role in mantle convection are discussed in the review article by \textcite{fada17}.} \ref{fig:yoshi}, such as the spinel to perovskite
 plus magnesiowüstite transition investigated by \textcite{itki94}, the density of the mantle material can be defined as a function of only 
 temperature and pressure $\rho = \rho(T, P)$. The mantle density increases by approximately 65\% between the surface 
 and the core-mantle boundary (Fig. \ref{fig:PREM}), and most of this change is due to hydrostatic compression \autocite{scto01}. 
@@ -188,7 +314,10 @@ and the core-mantle boundary (Fig. \ref{fig:PREM}), and most of this change is d
   \subfloat[upper mantle]{\includegraphics[width=0.5\textwidth]{fig1a_yoshi.png}\label{fig:yoshi_a}}
   \hfill
   \subfloat[lower mantle]{\includegraphics[width=0.5\textwidth]{fig1b_yoshi.png}\label{fig:yoshi_b}}
-  \caption{\textcolor{green}{add caption}\autocite{yosh10}}\label{fig:yoshi}
+  \caption{Mineral proportions and phase transitions in the Earth's mantle with pyrolitic composition up to (a) 800 km and (b) the core-mantle 
+  boundary at ~2900 km depth. PX pyroxene, OPX orthopyroxene, CPX clinopyroxene, GRT garnet, MJ majorite garnet, Ol olivine, WD wadsleyite, RW ringwoodite, FP
+   ferro-periclase, PV silicate perovskite, PPV silicate post-perovskite, Ca-PV Ca-perovskite \autocite{yosh10}. The shaded areas indicate the mantle 
+   transition zone between the 410 and 660 km discontinuities also illustrated in the PREM model (Fig. \ref{fig:PREM})}\label{fig:yoshi}
 \end{figure}
 
 Since most of the density increase in the mantle is due to hydrostatic compression, it is justified for many approximating methods 
@@ -313,25 +442,6 @@ Plugging Eq.~\eqref{eq:15} into Eq.~\eqref{eq:eq_state} gives the (linearized eq
 
 %==============================================================================
 \section{Dimensionless variables}
-
-\subsection{trashcan}
-\textcite{jamc80} investigate the importance of the non-Boussinesq terms in the governing equations with a varying dissipation number, which is the ratio between 
-the depth of the convecting layer $d$ and the scale height $H_T$. Using the mantle thickness as the depth of the convecting layer gives 
-$d \approx 2900$ km (fig \ref{fig:PREM}), 
-and using typical values (\ref{table:normalizing_qt}), 
-$H_T \approx 4000$ km. 
-
-Boussinesq approximation is valid when $\mathit{Di} = d/H_T \ll 1$. Using values typical of the Earth, 
-
-eliminating processes on much shorter timescales than convective phenomena to greatly simplify governing equations \autocite{gada20}
-Prandtl number: ratio between momentum diffusivity and thermal diffusivity (approx infinite for earth mantle) : eliminates the intertia terms in momentum equation
-%Infinite mach number implies mach number of zero \autocite{gada20} what???
-derivation of the dimensionless numbers by \autocite{scto01}, application by \autocite{jamc80}, physical intuition by \autocite{gada20}
-
-Combined, this gives , and from Eq.~\eqref{eq:drho/dt} we can now show that the continuity equation \eqref{eq:cont} reduces to
-
-Since volume changes in the Earth's mantle occur over timescales greater than $10^7$ years, terms containing the bulk viscosity 
-$\eta_2$ are neglected from the momentum equation \eqref{eq:momentum_jamc}, and it reduces to
 \begin{table}[ht] 
     %\renewcommand{\arraystretch}{1.8}   % taller rows
     %\setlength{\tabcolsep}{12pt}        % wider column gaps
@@ -396,16 +506,15 @@ $\eta_2$ are neglected from the momentum equation \eqref{eq:momentum_jamc}, and 
 \subsection{Intro to scaling}
 The governing equations as presented in section \ref{section:general_eq} and \ref{section:eq_state} are in their dimensional from. In order 
 to easily perform the simplification of these equations in section \ref{section:ALA}, scaling factors must be introduced to nondimensionalize them. 
+Dividing the dimensional variables by their respective scaling factor results in the dimensionless (primed) variables in Table \ref{table:variables}. 
 Through nondimensionalization we are then able to demonstrate which terms can be neglected when compared in scale to the process we want to resolve in our model 
-(in this case, mantle convection).
+(in this case, mantle convection), i.e. we eliminate processes on much shorter timescales than convective phenomena to greatly simplify governing equations \autocite{gada20}
 Physically, this means that we assume that processes that take place on a relatively short timescale, such as seismic waves, do not significantly impact mantle convection.
 An additional numerical argument for neglecting terms is that processes on drastically different timescales can usually not be incorporated into a single numerical model, 
-since processes that take place on timescales 
-shorter than the model timestep cannot be accurately resolved \autocite{gada20}. 
-
-There are multiple approaches for choosing appropriate scaling factors. 
-
-\subsubsection{Stokes velocity versus diffusive time} \label{section:stokes_diff}
+since processes that take place on timescales shorter than the model timestep cannot be accurately resolved \autocite{gada20}. 
+Through the nondimensionalization of the governing equation, certain dimensionless parameters emerge that compare different processes in scale. In the following section, 
+we will list there parameters and explain their physical interpretaion. In section \ref{section:ALA} we will then show how these parameters emerge in the dimensionless equation
+and how they can be utilized to arrive at the simplified set of equations. 
 
 \subsection{Dimensionless numbers}
 The ultimate goal is to arrive at a set of dimensionless equations that include the Rayleigh number (Ra), the Mach number (M), the Prandtl number (Pr), and the Dissipation number (D). 
@@ -440,8 +549,25 @@ We can also show that the dissipation number divided by the Grüneisen parameter
 The validity of considering the system to be incompressible, and thus the validity of the Boussinesq approximation, requires $\mathit{Di}/\Gamma \ll 1$ \autocite{scto01}.
 Since the Grüneisen parameter is approximately constant and unity, many reduce this requirement to $\mathit{Di} \ll 1$ \autocite{jamc80,rica07}. We will see in section \ref{section:ALA} that
 the terms scaling with the dissipation number are dropped when applying the Boussinesq approximation.
-However, using the values in Table \ref{table:normalizing_qt}, we arrive at $\mathit{Di} \approx 0.75$, and the Boussinesq approximation is only approximately valid. 
+Using the mantle thickness as the depth of the convecting layer gives 
+$d \approx 2900$ km (fig \ref{fig:PREM}), 
+and using typical values (\ref{table:normalizing_qt}), 
+$H_T \approx 4000$ km. This results in $\mathit{Di} \approx 0.75$, and the Boussinesq approximation is only approximately valid. 
 
+\textbf{The Péclet number ($\mathit{Pe}$)} compares the rate of heat transport by advection to that by diffusion in a system \autocite{rapp16}: 
+\begin{align*}
+    \mathit{Pe} = \frac{Ud}{\kappa_0}
+\end{align*} 
+Values typical for mantle convection give
+$\mathit{Pe} \approx 10^{3}$, so heat transport is strongly advection-dominated. 
+Choosing the diffusive velocity scale $U = \kappa_0/d_0$ \autocite{rica07,scto01,itki94,lezh08} results in $\mathit{Pe}=1$ by construction and is a scaling choice
+rather than a physical assumption. This 
+results in large mantle velocities and short geological times
+in units of the diffusive time $d^{2}/\kappa_0 \approx 3\times10^{11}\,\mathrm{yr}$ \autocite{rica07}. Conversely, choosing a Stokes velocity
+scale \autocite{mcrw74,jamc80,rica07} is very fast ($\sim300\,\mathrm{m\,yr^{-1}}$) and short ($\sim10^{4}\,\mathrm{yr}$), and results in small dimensionless velocities.
+The choice between a diffusion velocity and a Stokes velocity is solely a scaling issue, since both result in the same dimensional equations \autocite{rica07}. However, one should take note 
+that this can complicate comparisons between the dimensionless equations found across literature. 
+In the derivation of the anelastic-liquid approximation (ALA) presented in the next section, we use a diffusive velocity scale, following the example of \textcite{scto01} and \textcite{itki94}. 
 
 \textbf{The Mach number (M)} compares the characteristic speed of an object or fluid $U$ to the local speed of sound in the surrounding medium $C$. 
 \begin{align*}
@@ -449,10 +575,7 @@ However, using the values in Table \ref{table:normalizing_qt}, we arrive at $\ma
 \end{align*}
 
 The Mach number is often used in aviation, where the speed of an object is 
-compared to the speed of sound in the atmosphere. Here, however, we have some freedom to chose the characteristic speed. 
-Some authors choose $U$ to be a Stokes (convective) velocity, derived from the vorticity equation \autocite{mcrw74}, $U_S \approx 300 \text{m yr}^{-1}$ \autocite{jamc80}, which is very fast compared compared to geological scales. Others choose $U$ 
-as the characteristic velocity of thermal 
-diffusion (based on the diffusive timescale) $U_D = \kappa_0/d \approx 7 \times 10^{-6} \text{m yr}^{-1}$ \autocite{rica07,scto01,itki94,lezh08}, which is very slow compared to geological scales. 
+compared to the speed of sound in the atmosphere. Here, as we have seen from the discussion of the Péclet number above, we have some freedom to chose the characteristic speed. 
 Whether one chooses one velocity scale over the other, both result in a sufficiently small Mach number. Using values from Table \ref{table:normalizing_qt} and the diffusive velocity as characteristic velocity scale,
 we can show that the Earth's Mach number (squared) is of order $10^{-33}$. Using a Stokes velocity results in $M^2 \approx 10^{-24}$. 
 Moreover, \textcite{cudu19} show that even though this arbitrariness in the choice of characteristic velocity or acoustic wave velocity exists, taking the infinite limit of the Prandtl number 
@@ -490,8 +613,7 @@ for nonadiabatic temperature variations. For \textcite{jamc80}, $T_0 = 1 $K, for
 depth, the adiabatic temperature profile does not produce any buoyancy force, and only the nonadiabatic temperature variations drive convection \autocite{scto01}.
 With $\alpha = 3 \times 10^{-5} \text{K}^{-1}$ and $T_0 = 1-10^3$ K,  $\mu = 3 \times 10^{-5}-10^{-2}$ \textcolor{green}{rewrite, this is ugly}
 
-The scaling factors based on values used by \textcite{jamc80}, \textcite{lezh08}, and \textcite{itki94} are presented in Table \ref{table:normalizing_qt}. 
-Dividing the dimensional variables by their respective scaling factor results in the dimensionless (primed) variables in Table \ref{table:variables}. 
+The scaling factors and values we use are based on values used by \textcite{jamc80}, \textcite{lezh08}, and \textcite{itki94} and are presented in Table \ref{table:normalizing_qt}. 
 
 %=======================================
 \section{Anelastic Liquid Approximation (ALA)} \label{section:ALA}
@@ -501,7 +623,7 @@ Approximations made + nondimensionalization
 \cite{jamc80} uses stream function}
 
 %-------------------------------------
-\subsection{Continuity equation}
+\subsection{Approximate continuity equation}
 In this section, we show that how elastic (seismic) waves can be eliminated from the governing equations through a scaling argument\footnote{\textcite{jamc80} 
 do not provide a derivation for their elimination of $\pdv{\rho}{t}$. This section follows the derivation
 by \textcite{scto01} but with the notation changed to match that of \textcite{jamc80}}. 
@@ -595,7 +717,7 @@ or, in a more compact form
 \end{align*}
  
 %------------------------------------
-\subsection{Energy equation}
+\subsection{Approximate energy equation}
 Now we turn to the energy equation. Our goal is to write it in dimensionless form and in such a way that we can take the limit of $\mu \to 0$ and reduce it. 
 Our starting point is Eq.~\eqref{eq:energy_jamc}: 
 \begin{align*}
