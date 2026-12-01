@@ -1,0 +1,49 @@
+\documentclass[a4paper]{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{geometry}
+\usepackage{amsmath}
+\usepackage{physics}
+\usepackage{subfiles}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage[style=apa]{biblatex}
+\usepackage{mathtools}
+\usepackage{bm}
+\usepackage{array}
+\usepackage{mdframed}
+\usepackage{subfig}
+%\usepackage{siunitx} %%NOTE: CONFLICT WITH PHYSICS WITH \QTY MACRO
+
+%%% material derivative
+\newcommand{\mdv}[2]{\frac{D #1}{D #2}}
+%Path relative to the main .tex file 
+\graphicspath{ {./images/} }
+
+\addbibresource{bibliography.bib}
+\geometry{margin=1in}
+\title{To go with the flow: the anelastic liquid approximation for compressible mantle convection}
+\author{Lou van der Grinten}
+\date{\today}
+
+\begin{document}
+\maketitle
+\newpage
+\section{Abstract}
+\section{Plain Language Summary}
+\tableofcontents
+\newpage
+\section{Introduction}
+\section{Theoretical framework}
+\section{Model setup}
+\section{Results}
+\section{Discussion}
+\section{Conclusion}
+
+\appendix
+
+
+\clearpage
+\printbibliography[heading=bibintoc, title={References}]
+
+\end{document}

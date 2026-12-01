@@ -194,10 +194,25 @@ temperature; the rate of change of pressure is neglected
 %==============================================================================
 \section{General equations} \label{section:general_eq}
 
-\textcolor{red}{add 'text' about conservation laws.}
+In fluid mechanical models, conservation laws form the mathematical basis for predicting how fluids move, exchange momentum, and transfer heat. They are based 
+the fundamental physical principles that mass, momentum, and energy are all conserved quantities in a flowing fluid. As such, we have three corresponding equations: 
+the conservation of mass, also known as the continuity equation, the conservation of momentum, and the conservation of energy, also known as the heat equation.  
 
+The conservation of mass (Section \ref{section:mass}) states that the flow of mass into a volume minus the flow of mass out of that volume must always be equal to the change of mass inside the volume. 
+
+The momentum equation (Section \ref{section:momentum})is based on Newton's second law: it states that the change in momentum of a fluid element equals the sum of all forces acting on it. These forces are, for example, pressure, 
+gravity, and (viscous) frictional forces. 
+
+The energy equation (Section \ref{section:energy}) is based on the first law of thermodynamics, which states that the change in a fluid element's total energy (consisting of the internal, kinetic, and potential energy) 
+is equal to the heat added to the fluid minus the work done by the fluid. 
+
+Since the unknowns introduced outnumber the number of conservation laws, closure relations are needed in order to implement them. In our case, the constitutive equations consist of 
+rheological laws (which link strain and stess, Section \ref{section:rheology}), and an equation of state (which relates density to thermodynamical properties, Section \ref{section:eq_state}). 
+
+There are many different shapes the conservation laws can take, depending on which mathematical conventions the author prefers. Below we discuss several of these, and in Appendix \ref{section:math} we present the 
+mathematical relations needed to convert one form to another. 
 %-------------------------------
-\subsection{Conservation of mass}
+\subsection{Conservation of mass} \label{section:mass}
 The conservation of mass, or continuity equation, for an infinitesimal volume element of a continuum states that
 \begin{align}
     \pdv{\rho}{t} + \nabla \cdot (\rho\bm{u}) &= 0 \label{eq:cont}
@@ -211,7 +226,7 @@ of mass into or out of the volume. Various expressions of the mass continuity eq
 which can be shown to be equivalent to Eq.~\eqref{eq:cont} using the mathematical formulations presented in Appendix \ref{material_derivative}.
 
 %-----------------------------------
-\subsection{Conservation of momentum}
+\subsection{Conservation of momentum} \label{section:momentum}
 The governing equation for the acceleration of an elemental parcel subjected to external forces is 
 \begin{align} \label{eq:momentum_jamc}
     \rho\left(\pdv{\bm{u}}{t} + \bm{u} \cdot \nabla \bm{u}\right) &= -\nabla P + \nabla\cdot {\bm \tau} + \rho \bm{g} 
@@ -225,28 +240,29 @@ volume element, while $\nabla P$ is the pressure gradient force,
 $\pdv{\tau_{ij}}{x_j}$ the (viscous) deviatoric stresses, and $\rho \bm{g}$ the gravitational (body) force \autocite{scto01}. 
 
 %---------------------------------------
-\subsection{Conservation of energy}
+\subsection{Conservation of energy} \label{section:energy}
 The relevant governing equation derived from the conservation of energy is written by \textcite{jamc80} as
 \begin{align}
     \rho C_p \left\{\pdv{T}{t} - \frac{\alpha T}{\rho C_p}\pdv{P}{t} + \bm{u} \cdot [\nabla T - (\nabla T)_s]\right\} &= 
-    \nabla \cdot (K\nabla T) + H + {\bm \tau} : \nabla {\bm u} \label{eq:energy_jamc}
+    \nabla \cdot (K\nabla T) + \rho H + {\bm \tau} : \nabla {\bm u} \label{eq:energy_jamc}
 \end{align}
 Where the terms represent, in order, the local rate of change of thermal energy, the adiabatic heating, 
-advection of temperature, diffusion, internal heat generation, and viscous dissipation. 
+advection of temperature, diffusion, internal heat generation\footnote{Note that the internal heat generation is sometimes $\rho H$ \autocite{lezh08,itki94,gada20,scto01} and sometimes only $H$\autocite{jamc80} (but $H$ always defined 
+as "internal heat generation" (not per unit mass)). Here we use $\rho H$.}, and viscous dissipation. 
 In their derivation, it is relevant for \textcite{jamc80} to write the energy equation in terms of and define the adiabatic temperature gradient as
 \begin{align*}
     (\nabla T)_s = \frac{\alpha T}{\rho C_p} \nabla P
 \end{align*}
 Using this, Eq.~\eqref{eq:energy_jamc} can alternatively be written as
 \begin{align*}
-    \rho C_p \pdv{T}{t} - \alpha T \pdv{P}{t} +\rho C_p \bm{u} \cdot \nabla T - \alpha T \bm{u}\cdot\nabla P &= \nabla \cdot (K\nabla T) + H +  {\bm \tau} : \nabla {\bm u} \\
-    \rho C_p \mdv{T}{t} - \alpha T \mdv{P}{t} &= \nabla \cdot (K\nabla T) + H + {\bm \tau} : \nabla {\bm u} 
+    \rho C_p \pdv{T}{t} - \alpha T \pdv{P}{t} +\rho C_p \bm{u} \cdot \nabla T - \alpha T \bm{u}\cdot\nabla P &= \nabla \cdot (K\nabla T) + \rho H +  {\bm \tau} : \nabla {\bm u} \\
+    \rho C_p \mdv{T}{t} - \alpha T \mdv{P}{t} &= \nabla \cdot (K\nabla T) + \rho H + {\bm \tau} : \nabla {\bm u} 
 \end{align*}
 which is the energy equation used by \textcite{scto01}. 
 Again referring to Appendix \ref{material_derivative}, one can show that Eq.~\eqref{eq:energy_jamc} can also be written as
 \begin{align*}
     \rho C_p \left(\frac{\partial T}{\partial t} + {\bm u} \cdot \nabla T\right) - \alpha T\left(\pdv{P}{t}+{\bm u} \cdot \nabla P\right)  
-=  \nabla \cdot(K\nabla T) + H + {\bm \tau}: \dot{\bm \varepsilon} 
+=  \nabla \cdot(K\nabla T) + \rho H + {\bm \tau}: \dot{\bm \varepsilon} 
 \end{align*}
 with $\dot{\bm \varepsilon}$ the strain rate tensor. The equation above is of the form used by \textcite{gada20}, the only differences being the omission of 
 the latent heat generated by phase transitions, which we do not take into account here, and the addition of $\partial{P}/\partial{t}$ which is neglected by 
@@ -254,7 +270,7 @@ the latent heat generated by phase transitions, which we do not take into accoun
 does not provide any explicit justification for their omission of $\partial{P}/\partial{t}$}.  
 
 %-------------------------------
-\subsection{Viscous rheology}
+\subsection{Viscous rheology} \label{section:rheology}
 
 In a Newtonian fluid, the stress tensor ${\bm \tau}$ is linearly dependent on 
 the strain rate tensor $\dot{\bm \varepsilon}$, and for Newtonian as well as isotropic 
@@ -468,7 +484,7 @@ Plugging Eq.~\eqref{eq:15} into Eq.~\eqref{eq:eq_state} gives the (linearized eq
         K_s && adiabatic modulus of bulk compressibility \\
         K && thermal conductivity &\\
         \kappa & K/\rho C_p & thermal diffusivity & \kappa_0=g\alpha T_1 d^3/\nu_0\\
-        H && rate of internal heat generation \\
+        H && rate of internal heat generation & C_pT_0\kappa_0/d\\
         k_B && bulk viscosity &\\
         \nu &\eta/\rho & kinematic viscosity & \nu_0\\
         \eta  & \nu/\rho & dynamic viscosity & \eta_0 = \nu_0/\rho_0\\
@@ -482,7 +498,7 @@ Plugging Eq.~\eqref{eq:15} into Eq.~\eqref{eq:eq_state} gives the (linearized eq
     %\renewcommand{\arraystretch}{1.8}   % taller rows
     %\setlength{\tabcolsep}{12pt}        % wider column gaps
     \centering
-    \caption{Normalizing quantities and respective characteristic values \autocite{itki94,scto01}}
+    \caption{Normalizing quantities and respective characteristic values \autocite{itki94,scto01}\textcolor{green}{fix units!}}
     \label{table:normalizing_qt}
     \begin{tabular}{>{$}l<{$} l >{$}l<{$}}
         \toprule
@@ -526,13 +542,11 @@ below a critical value, there is no convection and heat transfer in the system i
 Essentially, the Rayleigh number multiplies the buoyancy force term in the momentum equation and controls the vigor of convection \autocite{scto01}. 
 Mathematically, the Rayleigh number is defined as the ratio of the timescale of diffusive thermal transport to the timescale of convective velocities \autocite{scto01}. 
 
-\textcolor{green}{confused about rayleigh number jamc uses. mu??? delta T??? } 
-\begin{align}
+\begin{align*}
   \mathit{Ra} \equiv
-  \frac{\alpha \Delta T \rho^2  g  d^3  C_p}
-       {\mu_r  \kappa}
-  \label{eq:6.10.20}
-\end{align}
+  \frac{\alpha T_0 \rho_0^2  g  d^3}
+       {\eta_0  \kappa_0}
+\end{align*}
 
 \textbf{The Dissipation number (Di)} compares the natural scale of temperature variations (temperature scale height) with a layer thickness $d$ \autocite{rica07}. 
 \begin{align*}
@@ -556,7 +570,7 @@ $H_T \approx 4000$ km. This results in $\mathit{Di} \approx 0.75$, and the Bouss
 
 \textbf{The Péclet number ($\mathit{Pe}$)} compares the rate of heat transport by advection to that by diffusion in a system \autocite{rapp16}: 
 \begin{align*}
-    \mathit{Pe} = \frac{Ud}{\kappa_0}
+    \mathit{Pe} \equiv \frac{Ud}{\kappa_0}
 \end{align*} 
 Values typical for mantle convection give
 $\mathit{Pe} \approx 10^{3}$, so heat transport is strongly advection-dominated. 
@@ -571,7 +585,7 @@ In the derivation of the anelastic-liquid approximation (ALA) presented in the n
 
 \textbf{The Mach number (M)} compares the characteristic speed of an object or fluid $U$ to the local speed of sound in the surrounding medium $C$. 
 \begin{align*}
-    M^2 = \frac{U^2}{C^2}
+    M^2 \equiv \frac{U^2}{C^2}
 \end{align*}
 
 The Mach number is often used in aviation, where the speed of an object is 
@@ -590,7 +604,7 @@ to thermal diffusivity) that the anelastic approximation would not be valid \aut
 how the Prandtl number measures the relative importance of viscous and intertial forces, but this is incorrect. \textcolor{red}{check with cedric}}. 
 
 \begin{align*}
-    \mathit{Pr} = \frac{\nu_0}{\kappa_0} = \frac{\eta_0}{\rho_0\kappa_0}
+    \mathit{Pr} \equiv \frac{\nu_0}{\kappa_0} = \frac{\eta_0}{\rho_0\kappa_0}
 \end{align*}
 
 The momentum diffusivity $\nu$ (see Table \ref{table:variables}) measures how quickly momentum spreads through a fluid, whereas the thermal diffusivity $\kappa$ measures how quickly 
@@ -608,22 +622,21 @@ convection and most other forms of convection (i.e. in the atmosphere or ocean, 
 pressure gradient, buoyancy, and viscous forces, is significantly simpler 
 than the anelastic-gas equation \autocite{jamc80,rica07,glat88}. 
 
-\textbf{The dimensionless parameter} $\mu = \alpha T_0$ is the \textbf{fractional density change} of mantle rocks caused by the nonadiabatic temperature variations of magnitude $T_0$\footnote{$T_0$ is the scaling factor for 
+\textbf{The dimensionless parameter} $\mu \equiv \alpha T_0$ is the \textbf{fractional density change} of mantle rocks caused by the nonadiabatic temperature variations of magnitude $T_0$\footnote{$T_0$ is the scaling factor for 
 for nonadiabatic temperature variations. For \textcite{jamc80}, $T_0 = 1 $K, for \textcite{scto01} $T_0 = 10^3$K.}. Since a volume element displaced adiabatically always has the same temperature, and hence the same density, as its surroundings at the new
 depth, the adiabatic temperature profile does not produce any buoyancy force, and only the nonadiabatic temperature variations drive convection \autocite{scto01}.
 With $\alpha = 3 \times 10^{-5} \text{K}^{-1}$ and $T_0 = 1-10^3$ K,  $\mu = 3 \times 10^{-5}-10^{-2}$ \textcolor{green}{rewrite, this is ugly}
 
 The scaling factors and values we use are based on values used by \textcite{jamc80}, \textcite{lezh08}, and \textcite{itki94} and are presented in Table \ref{table:normalizing_qt}. 
-
+\textcolor{green}{\cite{sope90} uses rayleigh nr in scaling factors. look into this!}
 %=======================================
 \section{Anelastic Liquid Approximation (ALA)} \label{section:ALA}
 Approximations made + nondimensionalization 
-\textcolor{green}{Compare final set of equations between:
-\cite{jamc80}, \cite{itki94}, \cite{scto01}, \cite{gada20}.
-\cite{jamc80} uses stream function}
+\textcolor{green}{look into \cite{sope90} and write intro to ALA here}
+
 
 %-------------------------------------
-\subsection{Approximate continuity equation}
+\subsection{Approximate continuity equation} \label{section:ALA_cont}
 In this section, we show that how elastic (seismic) waves can be eliminated from the governing equations through a scaling argument\footnote{\textcite{jamc80} 
 do not provide a derivation for their elimination of $\pdv{\rho}{t}$. This section follows the derivation
 by \textcite{scto01} but with the notation changed to match that of \textcite{jamc80}}. 
@@ -663,12 +676,12 @@ Taking the time derivative of Eq.~\eqref{eq:nond_eq_state} gives
 The Mach number $M$ in Eqs.~\eqref{eq:nond_eq_state} and \eqref{eq:drho/dt} measures the effect of compressibility: it is the ratio between a characteristic velocity (here 
 the velocity of thermal diffusion, see section \ref{section:stokes_diff}) to the speed of sound in the medium \autocite{scto01,jamc80}. Plugging in values typical of Earth presented in Table \ref{table:normalizing_qt}, $M^2 \approx 10^{-33}$. This shows that acoustic waves occur on a much shorter timescale than convective processes. 
 As shown in the previous section, for the Earth $\mathit{Pr} \to \infty$ and $\mu \to 0$. Plugging Eq.~\eqref{eq:nond_eq_state} and Eq.~\eqref{eq:drho/dt} into Eq.~\eqref{eq:cont}, we can see that the general continuity equation 
-under these conditions reduces to
+under these conditions reduces to \textcolor{red}{add full nond equation here?}
 \begin{align} \label{eq:ALA_cont}
         \nabla \cdot \rho \bf{u} = 0
 \end{align}
 which is the nondimensional anelastic-liquid continuity equation. 
-
+\textcolor{green}{show that $\rho \to \rho_r$ in ALA}
 
 %------------------------------------
 \subsection{Approximate momentum equation} \label{section:momentum_eq}
@@ -718,206 +731,164 @@ or, in a more compact form
  
 %------------------------------------
 \subsection{Approximate energy equation}
-Now we turn to the energy equation. Our goal is to write it in dimensionless form and in such a way that we can take the limit of $\mu \to 0$ and reduce it. 
-Our starting point is Eq.~\eqref{eq:energy_jamc}: 
-\begin{align*}
+The approximate energy equation can be obtained in the same manner as the approximate momentum equation described above. Our goal is to write it in dimensionless form and in such 
+a way that we can take the limit of $\mu \to 0$ and reduce it. Our starting point is the dimensional 
+energy equation Eq.~\eqref{eq:energy_jamc}: 
+\begin{align} 
     \rho C_p \left\{\pdv{T}{t} - \frac{\alpha T}{\rho C_p}\pdv{P}{t} + \bm{u} \cdot [\nabla T - (\nabla T)_s]\right\} &= 
-    \nabla \cdot (K\nabla T) + H + \tau_{ij}\pdv{u_i}{u_{ij}}
-\end{align*}
-Or, equivalently,
-\begin{align*}
-    \rho C_p\pdv{T}{t} - \alpha T\pdv{P}{t} + \rho C_p \bm{u} \cdot \nabla T - \rho C_p \bm{u} \cdot (\nabla T)_s &= 
-    \nabla \cdot (K\nabla T) + H + \tau_{ij}\pdv{u_i}{u_{ij}}
-\end{align*}
-
-Where $P = P_1 + P_H$ with $P_H$ the hydrostatic pressure and $P_1$ deviations from it. 
-
-Now we write this in dimensionless form. For this, we consider each term in the equation seperately, while dividing the whole equation by the advective scaling term 
-$\frac{\rho_0 C_p T_1 U}{d}$. For the scaling terms, we refer to table \ref{table:characteristic_values} and \ref{table:dimensionless_variables}. 
-The full derivation is shown in appendix. 
-The result (in terms of stream function)
-
-The full dimensionless energy equation, with primes dropped, becomes 
-\begin{align}
-    \rho \pdv{T}{t} - &\mu D (T+T_0) \pdv{P_1}{t}
-  = -\nabla\cdot\left( T \rho \bm{u} \right)
-     - \rho D \left( T + T_0 \right) w
-     + \mu D (T+T_0) \bf{u}\cdot\nabla P_1
-     + \kappa_0 \nabla^{2} T + \epsilon_0 \notag \\
-  &\quad + D e^{2zD/\Gamma}
-  \left[
-    \left( 2\pdv{\psi}{x}{z} + \frac{D}{\Gamma}\pdv{\psi}{x} \right)^{2}
-  + \left( \pdv[2]{\psi}{x} - \pdv[2]{\psi}{z} - \frac{D}{\Gamma}\pdv{\psi}{z} \right)^{2}
-  + \frac{1}{3}\left( \frac{D}{\Gamma}\pdv{\psi}{x} \right)^{2}
-  \right] \label{eq:30}
+    \nabla \cdot (K\nabla T) + \rho H + {\bm \tau} : \nabla {\bm u} 
 \end{align}
 
-In the limit where $\mu \ll 1$, all terms with $\mu$ are dropped and $\rho' = \rho_r' = e^{(1-z)D/\Gamma}$, which is the dimensionless form of
- Eq.~\eqref{eq:15} \ref{table:dimensionless_variables}. Thus, Eq.~\eqref{eq:30} becomes
+or, equivalently,
+\begin{align} \label{eq:energy_eq_terms}
+    \underbrace{\rho C_p\pdv{T}{t}}_{1} - \underbrace{\alpha T\pdv{P}{t}}_{2} + \underbrace{\rho C_p \bm{u} \cdot \nabla T}_{3} - \underbrace{\rho C_p \bm{u} \cdot (\nabla T)_s}_{4} &= 
+    \underbrace{\nabla \cdot (K\nabla T)}_{5} + \underbrace{\rho H}_{6} + \underbrace{\tau_{ij}\pdv{u_i}{u_{ij}}}_{7}
+\end{align}
+where $P = P_1 + P_H$ with $P_H$ the hydrostatic pressure and $P_1$ deviations from it. 
+Below, we show how to arrive at the equations used and presented by \textcite{scto01,itki94,gada20,lezh08}\footnote{For the last term (viscous dissipation), \textcite{jamc80} defines a stream function. Since many modern models do not use a stream function, we will 
+write a different form of the energy equation.}. 
+Since the nondimensionalization of the energy equation is a lengthy derivation, we will consider each of the terms in Eq.~\eqref{eq:energy_eq_terms} separately,
+while dividing the whole equation by the advective scaling term $\frac{\rho_0 C_p T_0 U}{d}$. For the definition of the scaling factors, we refer back to Table \ref{table:normalizing_qt} and 
+Table \ref{table:variables}. 
+
+\textbf{The first term} is the local rate of change of thermal energy: 
+\begin{align*}
+    \rho C_p\pdv{T}{t} &= \frac{\rho_0T_0U}{d} \rho' C_p\pdv{T'}{t'} \\
+\end{align*}
+Dividing by advective scale term: 
+\begin{align*}
+    \frac{d}{\rho_0C_p T_0 U}\frac{\rho_0T_0U}{d} \rho' C_p \pdv{T'}{t'} =\rho' \pdv{T'}{t'} \\
+\end{align*}
+
+\textbf{The second term} is the non-adiabatic heating, containing the local rate of change of the non-hydrostatic pressure.  
+Since we assume the hydrostatic pressure to be time-independent (see Section \ref{section:eq_state}), $\pdv{P}{t} = \pdv{P_1}{t}$ and 
+\begin{align*}
+    -\alpha T \pdv{P_1}{t} &= \alpha T_0 T' \frac{\eta U^2}{d^2} \pdv{P_1'}{t'} \\
+    &= -\mu T' \frac{\eta U^2}{d^2} \pdv{P_1'}{t'}
+\end{align*}
+Dividing by the advective scale and with $U = \kappa_0/d = g\alpha T_0d^2/\nu_0$: 
+\begin{align*}
+    -\frac{d}{\rho_0C_p T_0 U} \frac{\eta U^2}{d^2}\mu T'  \pdv{P_1'}{t'} &= -\frac{g\alpha d}{C_p} \mu T' \pdv{P_1'}{t'} \\
+        &= -\mathit{Di}\mu T' \pdv{P_1'}{t'} \\
+\end{align*}
+
+\textbf{The third term} is the advection of thermal energy through the velocity field: 
+\begin{align*}
+        \rho C_p \bm{u}\cdot\nabla T &= \frac{\rho_0C_pUT_0}{d} \rho' \bm{u'} \cdot \nabla 'T' \\
+    \end{align*}
+    dividing by advective scale   
+    \begin{align*}
+        \frac{d}{\rho_0C_p T_0 U} \frac{\rho_0C_pUT_0}{d} \bm{u'} \cdot \nabla '(T') & = \rho' \bm{u'} \cdot \nabla 'T'
+    \end{align*}
+%     with the anelastic continuity equation \eqref{eq:ALA_cont}: 
+%     \begin{align*}
+%         \rho' \bm{u'} \cdot \nabla 'T' = \nabla' \cdot (T'\rho'\bm{u'})
+% \end{align*}
+
+\textbf{The fourth term} is the adiabatic heating:  
+Table \ref{table:variables} gives $(\nabla T)_s = \frac{\alpha T}{\rho C_p}\nabla P$, with $\nabla P = \nabla P_H + \nabla P_1$ 
+Since $P_H$ is the hydrostatic pressure, $\nabla P_H = -\rho_r g \hat{z}$. Thus: 
+    \begin{align*}
+        -\rho C_p \bf{u} \cdot (\nabla T)_s &= -\alpha T \bm{u} \cdot (\nabla P)\\
+        &= +\alpha T w \rho_r g - \alpha T \bm{u} \cdot \nabla P_1\\
+        &= \mu \rho_0gU\rho'(T'+T_1')w' - \frac{\alpha T_0 U^2 \eta}{d^2} (\bm{u'}\cdot \nabla'P_1') \\
+    \end{align*} 
+Dividing by advective scale: 
+\begin{align*}
+    \frac{d}{\rho_0C_p T_0 U} \left(\mu \rho_0gU\rho'(T'+T_1')w' - \frac{\alpha T_0 U^2 \eta}{d^2} (\bm{u'}\cdot \nabla'P_1')\right) \\
+    = D \rho_r'(T'+T_1')w' - \mu D (T'+T_1')(\bm{u'}\cdot\nabla P_1') 
+\end{align*}
+
+\textbf{The fifth term} is the heat conduction (diffusion). With $K = K_0K'$ and $K_0 = \rho_0C_p\kappa_0$, 
+\begin{align*}
+    \nabla \cdot (K\nabla T) = \frac{K_0T_0}{d^2}\nabla' \cdot (K'\nabla' T')
+\end{align*}
+dividing by the advective scale 
+\begin{align*}
+    \frac{d}{\rho_0C_p T_0 U} \frac{K_0T_0}{d^2}\nabla' \cdot (K'\nabla' T') &= \frac{\kappa_0}{Ud}\nabla' \cdot (K'\nabla' T')\\
+    &=\nabla' \cdot (K'\nabla' T')
+\end{align*}
+If $K$ is considered constant \autocite{jamc80}, this can be written as $K'\nabla^{2'}T'$. 
+
+\textbf{The sixth term} is the internal heat generation: 
+\begin{align*}
+        \rho H &= \rho_0 H_0 \rho' H'\\
+        &= \frac{\rho_0 C_pT_0U}{d}\rho' H'
+    \end{align*}
+    Dividing by advective term: 
+    \begin{align*}
+        \frac{d}{\rho_0C_p T_0 U} \frac{\rho_0 C_pT_0U}{d}\rho' H' = \rho'H'
+    \end{align*}
+
+\textbf{The seventh term} is the viscous dissipation, or heating due to viscous friction. 
+\begin{align*}
+    \tau_{ij}\pdv{u_i}{x_j} &= \eta_0\frac{\kappa_0}{d^2}\tau'_{ij}\frac{\kappa_0}{d^2} \pdv{u'_i}{x'_j}\\
+\end{align*}
+dividing by the advective scale 
+\begin{align*}
+    \frac{d}{\rho_0C_pT_0U}\eta_0\frac{\kappa_0^2}{d^4} \tau'_{ij}\pdv{u'_i}{x'_j} &= \frac{\eta_0\kappa_0}{d^2\rho_0C_pT_0}\tau'_{ij}\pdv{u'_i}{x'_j}\\
+    &=\frac{\mathit{Di}}{\mathit{Ra}} \tau'_{ij}\pdv{u'_i}{x'_j}
+\end{align*}
+
+where we used that $\mathit{Di} = \dfrac{\alpha_0gd}{C_p}$ and $\mathit{Ra} = \dfrac{\alpha_0 T_0 \rho_0^2  g  d^3}{\eta_0  \kappa_0}$. 
+
+\textbf{The full dimensionless energy equation}, with primes dropped, becomes 
+\begin{align*}
+    \rho \pdv{T}{t} - \mu \mathit{Di}T \pdv{P_1}{t}
+  = -\rho \bm{u} \cdot \nabla T
+     - &\rho \mathit{Di}Tw
+     + \mu \mathit{Di}T\bm{u}\cdot\nabla P_1 \\
+     & \quad + \nabla \cdot (K\nabla T) +\frac{\mathit{Di}}{\mathit{Ra}} \tau_{ij}\pdv{u_i}{x_j}+ \rho H
+\end{align*}
+using the material derivative $\frac{D}{Dt} =\pdv{t} + \mathbf{u}\cdot\nabla$ (see Appendix \ref{section:math}) and gathering terms:
 \begin{align}
-    e^{(1-z)D/\Gamma} \pdv{T}{t}
-  &= -\nabla\cdot\left[ Te^{(1-z)D/\Gamma} \bm{u} \right]
-     - D e^{(1-z)D/\Gamma} \left( T + T_0 \right) w
-     + \kappa_0 \nabla^{2} T + \epsilon_0 \notag\\
-  &\quad + D e^{2zD/\Gamma}
-  \left[
-    \left( 2\pdv{\psi}{x}{z} + \frac{D}{\Gamma}\pdv{\psi}{x} \right)^{2}
-  + \left( \pdv[2]{\psi}{x} - \pdv[2]{\psi}{z} - \frac{D}{\Gamma}\pdv{\psi}{z} \right)^{2}
-  + \frac{1}{3}\left( \frac{D}{\Gamma}\pdv{\psi}{x} \right)^{2}
-  \right]
-\end{align} 
+    \rho\mdv{T}{t}
+ - TDi\left(\mu\mdv{P_1}{t} - \rho w\right)
+ = \nabla\cdot(K\nabla T)
+ + \frac{Di}{Ra} {\bm \tau} : \nabla {\bm u}
+ + \rho H \label{eq:nond_energy_eq}
+\end{align}
+which is the format used by \textcite{itki94}\footnote{Note that, in contrast to \textcite{itki94} and \textcite{lezh08}, we assume
+$\alpha$ and $C_p$ to be constant, thus they drop out of the dimensionless equations ($\alpha', C_p' =1$)}.  
+
+Now, for the ALA approximation \textcolor{green}{or TALA?}, we first consider $\mu \to 0$. Eq.~\eqref{eq:nond_energy_eq} becomes 
+\begin{align*}
+    \rho\mdv{T}{t}
+ + TDi\rho w
+ = \nabla\cdot(K\nabla T)
+ + \frac{Di}{Ra} {\bm \tau} : \nabla {\bm u}
+ + \rho H
+\end{align*}
+Now, splitting the temperature into its adiabatic and non-adiabatic part
+\begin{align*}
+    \rho \mdv{T}{t}+TDi\rho w &= \rho \mdv{T_s}{t} = \mu \mdv{T_1}{t}+(T_s+T_1)Di\rho w \\
+    &=\rho \mdv{T_1}{t} +\rho w T_s Di - (T_s+T_1) Di \rho w \\
+    &= \rho \mdv{T_1}{t} - Di \rho w T_1
+\end{align*}
+where we used that $u_i\pdv{T_s}{x_i} = wDi T_s$, that is, we assumed that $g_iu_i = w$ (gravity points in z-direction).
+Finally, as shown in Section \ref{section:ALA_cont}, in the ALA approximation $\rho \to \rho_r$   
+and Eq.~\eqref{eq:nond_energy_eq} becomes 
+
+\begin{align*}
+    \rho\mdv{T_1}{t} - Di\rho T_1 w
+ = \nabla\cdot(K\nabla (T_s + T_1))
+ + \frac{Di}{Ra} \tau_{ij}\pdv{u_i}{x_i}
+ + \rho H
+\end{align*}
+which is the format used by \textcite{scto01} and \textcite{lezh08}. 
+
 
 \section{Boundary- and initial conditions}
 
 
 \appendix
 
-\section{Dimensionless energy equation derivation (not pretty)}
-\begin{mdframed}
-First term (local rate of change of thermal energy): 
-    \begin{align*}
-        \rho C_p\pdv{T}{t} &= \frac{\rho_0T_1U}{d} \rho' \pdv{T'}{t'} \\
-    \end{align*}
-Dividing by advective scale term: 
-    \begin{align*}
-        \frac{d}{\rho_0C_p T_1 U}\frac{\rho_0T_1U}{d} \rho' \pdv{T'}{t'} =\rho' \pdv{T'}{t'} \\
-    \end{align*}
-\end{mdframed}
-
-\begin{mdframed}
-    Second term (time variation of non-hydrostatic pressure, adiabatic heating?). Since we assume the hydrostatic pressure to be time-independent 
-    \textcolor{green}{is this obvious? why? is the whole reference profile considered 
-    constant in time?}, $\pdv{P}{t} = \pdv{P_1}{t}$ 
-    \begin{align*}
-        -\alpha T \pdv{P_1}{t} &= \alpha T_1 (T' + T_0') \frac{\eta U^2}{d^2} \pdv{P_1'}{t'} \\
-        &= -\mu (T' + T_0') \frac{\eta U^2}{d^2} \pdv{P_1'}{t'}
-    \end{align*}
-    Dividing by advective scale and with $U = \frac{g\alpha T_1d^2}{\nu_0}$: 
-    \begin{align*}
-        -\frac{d}{\rho_0C_p T_1 U} \frac{\eta U^2}{d^2}\mu (T' + T_0')  \pdv{P_1'}{t'} &= -\frac{g\alpha d}{C_p} \mu (T' + T_0') \pdv{P_1'}{t'} \\
-        &= -D\mu (T' + T_0') \pdv{P_1'}{t'} \\
-    \end{align*}
-\end{mdframed}
-\begin{mdframed}
-    Third term (advection of temperature through velocity field): 
-    \begin{align*}
-        \rho C_p \bm{u}\cdot\nabla T &= \frac{\rho_0C_pUT_1}{d} \bm{u'} \cdot \nabla '(T'+T_0') \\
-    \end{align*}
-    Dividing by advective scale and noting that $\nabla \cdot T_0 = 0$:   
-    \begin{align*}
-        \frac{d}{\rho_0C_p T_1 U} \frac{\rho_0C_pUT_1}{d} \bm{u'} \cdot \nabla '(T') & = \rho' \bm{u'} \cdot \nabla 'T'
-    \end{align*}
-    With the anelastic continuity equation \eqref{eq:21}: 
-    \begin{align*}
-        \rho' \bm{u'} \cdot \nabla 'T' = \nabla' \cdot (T'\rho'\bm{u'})
-    \end{align*}
-\end{mdframed}
-
-\begin{mdframed}
-    Fourth term (adiabatic heating of fluid through pressure gradient). Table \ref{table:symbols} gives $(\nabla T)_s = \frac{\alpha T}{\rho C_p}\nabla P$, with $\nabla P = \nabla P_H + \nabla P_1$ 
-    Since $P_H$ is the hydrostatic pressure, $\nabla P_H = -\rho_r g \hat{z}$. Thus: 
-    \begin{align*}
-        -\rho C_p \bf{u} \cdot (\nabla T)_s &= -\alpha T \bm{u} \cdot (\nabla P)\\
-        &= +\alpha T w \rho_r g - \alpha T \bm{u} \cdot \nabla P_1\\
-        &= \mu \rho_0gU\rho'(T'+T_0')w' - \frac{\alpha T_1 U^2 \eta}{d^2} (\bm{u'}\cdot \nabla'P_1') \\
-    \end{align*} 
-Dividing by advective scale: 
-\begin{align*}
-    \frac{d}{\rho_0C_p T_1 U} \left(\mu \rho_0gU\rho'(T'+T_0')w' - \frac{\alpha T_1 U^2 \eta}{d^2} (\bm{u'}\cdot \nabla'P_1')\right) \\
-    = D \rho_r'(T_1'+T_0')w' - \mu D (T_1'+T_0')(\bm{u'}\cdot\nabla P_1') 
-\end{align*}
-\end{mdframed}
-\begin{mdframed}
-    Fifth term (heat conduction/diffusion). $K$ is the thermal conductivity, which is considered constant. Thus, 
-    \begin{align*}
-        \nabla \cdot (K\nabla T) &= K\nabla^2T\\
-        &= \rho_0 C_p \kappa_0  \nabla^2 T\\
-        &= \rho_0 C_p \frac{g\alpha T_1 d^3}{\nu_0} \frac{T_1}{d^2} (\kappa_0' \nabla^{2'}T') \\
-        &= \frac{\rho_0C_pUT_1}{d}\kappa_0' \nabla^{2'}T'
-    \end{align*}
-    Dividing by the advective scale: 
-    \begin{align*}
-        \frac{d}{\rho_0C_p T_1 U} \frac{\rho_0C_pUT_1}{d}\kappa_0' \nabla^{2'}T' = \kappa_0' \nabla^{2'}T' 
-    \end{align*}
-\end{mdframed}
-
-\begin{mdframed}
-    Sixth term (heat generation): 
-    \begin{align*}
-        H &= \epsilon_0\rho_0C_p\\
-        &= \frac{\rho_0C_p g \alpha T_1^2d}{\nu_0}\epsilon_0'
-    \end{align*}
-    Dividing by advective term: 
-    \begin{align*}
-        \frac{d}{\rho_0C_p T_1 U}  \frac{\rho_0C_p g \alpha T_1^2d}{\nu_0}\epsilon_0' &= \frac{g\alpha T_1 d^2 }{\nu_0 U} \epsilon_0' = \epsilon_0'
-    \end{align*}
-\end{mdframed}
-
-\begin{mdframed}
-    Seventh term (viscous dissipation). This is by far the most lengthy derivation of all terms. From Eq.~\eqref{eq:8} with the bulk viscosity $\eta_2$ neglected, we write 
-    \begin{align*}
-        \tau_{ij} = \eta \left( \pdv{u_i}{x_j} + \pdv{u_j}{x_i} - \frac{2}{3}\,\delta_{ij}\,\pdv{u_k}{x_k} \right)
-    \end{align*}
-    Now we assume(d) the flow to be restricted to the $x$,$z$ plane, so $v=0$ and $\pdv{y} =0$. 
-    \textcolor{green}{did we assume this before? or is this the first time specifying? check section streamfunction}
-    With this, the elements of the stress tensor $\tau$ become
-    \begin{align*}
-        \tau_{xx} &= \eta \left( 2\,\pdv{u}{x} - \frac{2}{3}\,\nabla \cdot \mathbf{u} \right) \\
-        \tau_{zz} &= \eta \left( 2\,\pdv{w}{z} - \frac{2}{3}\,\nabla \cdot \mathbf{u} \right) \\
-        \tau_{xz} &= \tau_{zx} = \eta \left( \pdv{u}{z} + \pdv{w}{x} \right) \\
-    \end{align*} 
-    With this, we can carry out the summation in the viscous dissipation , using the symmetry $\tau_{xz} = \tau_{zx}$: 
-    \begin{align} \label{eq:dissipation}
-            \tau_{ij}\pdv{u_i}{x_j} &= \tau_{xx}\pdv{u}{x} + \tau_{zz}\pdv{w}{z} + \tau_{xz}\left(\pdv{u}{z} + \pdv{w}{x}\right) \notag\\
-     &= \eta \left[ 2\left(\pdv{u}{x}\right)^{2} + 2\left(\pdv{w}{z}\right)^{2}
-        + \left( \pdv{u}{z} + \pdv{w}{x} \right)^{2}
-        - \frac{2}{3}\left( \pdv{u}{x} + \pdv{w}{z} \right)^{2} \right] \notag\\
-    &= \eta \left[ \left( \pdv{u}{z} + \pdv{w}{x} \right)^{2}
-        + \left( \pdv{u}{x} - \pdv{w}{z} \right)^{2}
-        + \frac{1}{3}\left( \pdv{u}{x} + \pdv{w}{z} \right)^{2} \right]
-    \end{align} 
-    Where we used that 
-    \begin{align*}
-        2a^{2} + 2b^{2} - \frac{2}{3}(a+b)^{2} = (a-b)^{2} + \frac{1}{3}(a+b)^{2}
-    \end{align*}
-    with $a = \pdv{u}{x}$ and  $b = \pdv{w}{z}$. 
-    Now we want to write this in terms of the stream function $\psi$ and in dimensionless form.
-    All (bracketed) terms in Eq.~\eqref{eq:dissipation} scale with $\left(\frac{U}{d}\right)^2$.
-    Eq.~\eqref{eq:23} gives the (dimensionless) velocity in terms of the stream function 
-    \begin{align*}
-        u &= -e^{z'D/\Gamma}\pdv{\psi}{z} \\
-        w &= e^{z'D/\Gamma}\pdv{\psi}{x}
-    \end{align*}
-    and the viscous dissipation becomes
-    \begin{align*}
-        \tau_{ij}\pdv{u_i}{x_j} &= \eta e^{2Dz'/\Gamma} \left(\frac{U}{d}\right)^2
-  \left[
-    \left( 2\pdv{\psi'}{x'}{z'} + \frac{D}{\Gamma}\pdv{\psi'}{x'} \right)^{2}
-  + \left( \pdv[2]{\psi'}{{x'}} - \pdv[2]{\psi'}{{z'}} - \frac{D}{\Gamma}\pdv{\psi'}{z'} \right)^{2}
-  + \frac{1}{3}\left( \frac{D}{\Gamma}\pdv{\psi'}{x'} \right)^{2}
-  \right]
-    \end{align*}
-    Where the product rule was used in computing the spatial derivatives of the velocity components in the bracketed 
-    terms in equation \eqref{eq:dissipation}. \textcolor{green}{show more intermediate steps?}. 
-    No, finally, dividing the prefactor by the advective scaling term gives
-    \begin{align*}
-        \frac{d}{\rho_0C_p T_1 U} \eta \left(\frac{U}{d}\right)^2 = D
-    \end{align*} 
-    thus the dimensionless viscous dissipation term becomes 
-    \begin{align*}
-    De^{2Dz'/\Gamma} \left[
-    \left( 2\pdv{\psi'}{x'}{z'} + \frac{D}{\Gamma}\pdv{\psi'}{x'} \right)^{2}
-  + \left( \pdv[2]{\psi'}{{x'}} - \pdv[2]{\psi'}{{z'}} - \frac{D}{\Gamma}\pdv{\psi'}{z'} \right)^{2}
-  + \frac{1}{3}\left( \frac{D}{\Gamma}\pdv{\psi'}{x'} \right)^{2}
-  \right]
-    \end{align*}
-\end{mdframed}
-
 \section{List of all approximations and assumptions}
 \section{Tables: symbols, characteristic values}
 \section{Glossary}
 
 %=========================================
+\clearpage
 \section{Mathematical relations and identities} \label{section:math}
 %---------------------------------------------
 \subsection{Material derivative} \label{material_derivative}
@@ -962,6 +933,7 @@ where we used that $\bm{\tau}$ is a symmetric tensor and thus $\tau_{ij} = \tau_
 The : is called the double contraction operator or the double dot products. For two second-order tensors (matrices), the double contraction yields a scalar by summing over 
 two pairs of indices. 
 
+\clearpage
 \printbibliography[heading=bibintoc, title={References}]
 
 \end{document}
