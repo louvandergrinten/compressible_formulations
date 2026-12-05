@@ -1,0 +1,53 @@
+\documentclass[a4paper]{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{geometry}
+\usepackage{amsmath}
+\usepackage{physics}
+\usepackage{subfiles}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage[style=apa]{biblatex}
+\usepackage{mathtools}
+\usepackage{bm}
+\usepackage{array}
+\usepackage{mdframed}
+\usepackage{subfig}
+%\usepackage{siunitx} %%NOTE: CONFLICT WITH PHYSICS WITH \QTY MACRO
+\usepackage{amssymb}
+%%% material derivative
+\newcommand{\mdv}[2]{\frac{D #1}{D #2}}
+%Path relative to the main .tex file 
+\graphicspath{ {./images/} }
+
+\addbibresource{bibliography.bib}
+\geometry{margin=1in}
+\title{Sketch texts}
+
+\begin{document}
+\maketitle
+\section{Stone 24:numerical methods}
+We use a mixed formulation and therefore keep both velocity and pressure as unknowns. We end up having
+to solve the following system:
+
+\begin{equation}
+\begin{pmatrix}
+\mathbb{K} & \mathbb{G} + \mathbb{W} \\
+\mathbb{G}^T + \mathbb{Z} & 0
+\end{pmatrix}
+\cdot
+\begin{pmatrix}
+\vec{\mathcal{V}} \\
+\vec{\mathcal{P}}
+\end{pmatrix}
+=
+\begin{pmatrix}
+\vec{f} \\
+\vec{h}
+\end{pmatrix}
+\qquad \text{or,} \qquad
+\mathcal{A} \cdot \vec{X} = \vec{b}
+\end{equation}
+Where K is the stiffness matrix, G is the discrete gradient operator, GT is the discrete divergence operator,
+V the velocity vector
+\end{document}
