@@ -40,7 +40,7 @@
     \item add image of earth cross-section (green mantle)
 \end{itemize}}
 
-The Earth's mantle, though composed of solid rock, flows over geological timescales. This slow convective 
+\textbf{own text:} The Earth's mantle, though composed of solid rock, flows over geological timescales. This slow convective 
 motion governs the planet's thermal evolution and is intimately linked to the movement of the tectonic plates at the Earth's surface. Understanding 
 our planet's early history and subsequent thermal evolution therefore requires a thourough understanding of mantle convection and how it has shaped 
 the Earth's interior and surface over billions of years. 
@@ -77,7 +77,7 @@ the omission of the sound waves, while "liquid" emphasizes that the density chan
 assumed small compared to those in a gas. 
 
 
-
+\textbf{copy-pasted text/citations:}
 \cite{jamc80}:A two-dimensional time-dependent numerical model has been developed for infinite
 Prandtl number Newtonian fluids in order to investigate the effects of compressibility,
 viscous dissipation, adiabatic heating and non-hydrostatic pressure gradients on the
@@ -105,8 +105,6 @@ equation of fluid dynamics in the anelastic approximation.
 The term ‘anelastic’ comes from the fact that
 the propagation of sound waves is impossible since
 the term in q/qt is neglected.
-
-
 
 Convection of material in the mantle of Earth and other rocky planets is understood to be a slow flow 
 of material driven primarily by buoyancy effects caused by temperature differences. At sufficiently long timescales, 
@@ -208,10 +206,10 @@ gravity, and (viscous) frictional forces.
 The energy equation (Section \ref{section:energy}) is based on the first law of thermodynamics, which states that the change in a fluid element's total energy (consisting of the internal, kinetic, and potential energy) 
 is equal to the heat added to the fluid minus the work done by the fluid. 
 
-Since the unknowns introduced outnumber the number of conservation laws, closure relations are needed in order to implement them. In our case, the constitutive equations consist of 
+Since the unknowns introduced outnumber the number of conservation laws, closure relations are needed in order to implement the latter. In our case, the constitutive equations consist of 
 rheological laws (which link strain and stess, Section \ref{section:rheology}), and an equation of state (which relates density to thermodynamical properties, Section \ref{section:eq_state}). 
 
-There are many different shapes the conservation laws can take, depending on which mathematical conventions the author prefers. Below we discuss several of these, and in Appendix \ref{section:math} we present the 
+There are many different shapes the conservation laws can take, depending on which mathematical conventions the repsective author prefers. Below we discuss several of these, and in Appendix \ref{section:math} we present the 
 mathematical relations needed to convert one form to another. 
 %-------------------------------
 \subsection{Conservation of mass} \label{section:mass}
@@ -443,7 +441,7 @@ expansion or compression) by a factor $e$ \autocite{jamc80}.
 
 
 \textcite{jamc80} argues that for most liquids, $\Gamma$ is approximately constant and of order $1$, thus Eq.~\ref{eq:adams-williamson} may
-be integrated over $z$ to find
+be integrated over $z$ to find \textcolor{green}{FIX THIS and add temperature reference profile}
 \begin{equation} \label{eq:15}
     \rho_r(z)= \rho_0 e^{(d-z)/H_T \Gamma}
 \end{equation}
@@ -455,6 +453,7 @@ Plugging Eq.~\eqref{eq:15} into Eq.~\eqref{eq:eq_state} gives the (linearized eq
 \end{equation}
 \textcolor{red}{write something about validity of BA in terms of dissipation number and scale height here?}
 {\color{red} value of Gamma ? HT ? plot rhor as fct of z for mantle ? next to rho PREM ? range of values ?}
+\textcolor{green}{add plots of different reference profiles for BA, EBA, ALA, TALA}
 
 
 
@@ -631,6 +630,7 @@ With $\alpha = 3 \times 10^{-5} \text{K}^{-1}$ and $T_0 = 1-10^3$ K,  $\mu = 3 \
 
 The scaling factors and values we use are based on values used by \textcite{jamc80}, \textcite{lezh08}, and \textcite{itki94} and are presented in Table \ref{table:normalizing_qt}. 
 \textcolor{green}{\cite{sope90} uses rayleigh nr in scaling factors. look into this!}
+\textcolor{green}{add nusselt number}
 %=======================================
 \section{Anelastic Liquid Approximation (ALA)} \label{section:ALA}
 Approximations made + nondimensionalization 
@@ -659,16 +659,17 @@ elaborate on their chosen acoustic (seismic) wave velocity, we use the Mach numb
 \begin{align*}
     M^2 = \frac{\kappa_0^2\rho_0}{K_T d^2}, \qquad Pr = \frac{\nu_0}{\kappa_0}, \qquad \mu=\alpha T_0 
 \end{align*}  
-\textcite{jamc80} shows a different approach, using the Grüneisen parameter \eqref{eq:grun}, an explicit adiabatic temperature profile, and the thermodynamical relation 
-\begin{align*}
-    C_p - C_v = \frac{\alpha^2K_TT}{\rho}
-\end{align*}
-to arrive at 
-\begin{align} \label{eq:jamc20}
-    \rho = \rho_r\left\{1-\mu(T-T_s) + \mu\left(\frac{D}{\rho_r \Gamma}\right)[1+\mu\Gamma T_0e^{(1-z)D}]P_1\right\}
-\end{align}
-Here, however, we stick to the derivation by \textcite{scto01} to illustrate the effect of a small Mach number\footnote{Note that $\mathit{Di}/\Gamma \ll 1$ and $\mu \ll 1$ 
-reduces Eq.~\eqref{eq:jamc20} in the same manner as $\mathit{M^2}\ll 1$ does Eq.~\eqref{eq:nond_eq_state}}.
+% \textcite{jamc80} shows a different approach, using the Grüneisen parameter \eqref{eq:grun}, an explicit adiabatic temperature profile, and the thermodynamical relation 
+% \begin{align*}
+%     C_p - C_v = \frac{\alpha^2K_TT}{\rho}
+% \end{align*}
+% to arrive at 
+% \begin{align} \label{eq:jamc20}
+%     \rho = \rho_r\left\{1-\mu(T-T_s) + \mu\left(\frac{D}{\rho_r \Gamma}\right)[1+\mu\Gamma T_0e^{(1-z)D}]P_1\right\}
+% \end{align}
+
+Here, we stick to the derivation by \textcite{scto01} to illustrate the effect of a small Mach number. 
+%\footnote{Note that $\mathit{Di}/\Gamma \ll 1$ and $\mu \ll 1$ reduces Eq.~\eqref{eq:jamc20} in the same manner as $\mathit{M^2}\ll 1$ does Eq.~\eqref{eq:nond_eq_state}}
 
 Taking the time derivative of Eq.~\eqref{eq:nond_eq_state} gives 
 \begin{align} \label{eq:drho/dt}
@@ -718,18 +719,24 @@ where we dropped the primes in the last line. Eq.~\eqref{eq:nond_eq_state} can b
 \begin{align*}
     \frac{1}{\mathit{Pr}}\left(\rho_r\left[1+P_1M^2\mathit{Pr}-\mu T_1\right]\mdv{u_i}{t}\right)&= -\pdv{P_1}{x_i}+\pdv{x_j}\,\eta\left(\pdv{u_i}{x_j}+\pdv{u_j}{x_i}-\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)
     +\rho_r g_i\left(\frac{Ra}{\mu}M^2\mathit{Pr}\,P_1-Ra\,T_1\right)\\
-    &= -\pdv{P_1}{x_i}+\pdv{x_j}\,\eta\left(\pdv{u_i}{x_j}+\pdv{u_j}{x_i}-\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)+\rho_r g_i\left[\frac{D}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right]
+    &= -\pdv{P_1}{x_i}+\pdv{x_j}\,\eta\left(\pdv{u_i}{x_j}+\pdv{u_j}{x_i}-\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)+\rho_r g_i\left[\frac{Di}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right]
 \end{align*}
 where we note that the last line only holds when $K_T$ and $C_v$ are considered constants\footnote{\textcolor{green}{discuss which authors do this and which don't}}. 
 As discussed in the previous section, $\mathit{Pr} \to \infty$ and the equation above shows that in this limit, the intertial terms in the left-hand side of the momentum equation
 vanish. The anelastic-liquid momentum equation in dimensionless form is thus 
-\begin{align} \label{eq:ALA_momentum}
-    0 = -\pdv{P_1}{x_i}+\pdv{x_j}\,\eta\left(\pdv{u_i}{x_j}+\pdv{u_j}{x_i}-\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)+\rho_r g_i\left(\frac{D}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right)
+\begin{align} 
+    0 = -\pdv{P_1}{x_i}+\pdv{x_j}\,\eta\left(\pdv{u_i}{x_j}+\pdv{u_j}{x_i}-\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)+\rho_r g_i\left(\frac{Di}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right)
 \end{align}
-or, in a more compact form 
-\begin{align*}
-    \nabla P_1 = \nabla \cdot \bm{\tau} + \frac{\mathit{Ra}}{\mu}(\rho-\rho_r)\bm{g}
-\end{align*}
+
+or 
+\begin{align} \label{eq:ALA_momentum}
+    \nabla P_1 = \nabla \cdot \bm{\tau} +\rho_r \bm{g}\left(\frac{D}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right)
+\end{align} \textcolor{green}{compare to \cite{kilv10} }
+
+% or, in a more compact form 
+% \begin{align*}
+%     \nabla P_1 = \nabla \cdot \bm{\tau} + \frac{\mathit{Ra}}{\mu}(\rho-\rho_r)\bm{g}
+% \end{align*}
  
 %------------------------------------
 \subsection{Approximate energy equation}
@@ -746,6 +753,7 @@ or, equivalently,
     \underbrace{\rho C_p\pdv{T}{t}}_{1} - \underbrace{\alpha T\pdv{P}{t}}_{2} + \underbrace{\rho C_p \bm{u} \cdot \nabla T}_{3} - \underbrace{\rho C_p \bm{u} \cdot (\nabla T)_s}_{4} &= 
     \underbrace{\nabla \cdot (K\nabla T)}_{5} + \underbrace{\rho H}_{6} + \underbrace{\tau_{ij}\pdv{u_i}{u_{ij}}}_{7}
 \end{align}
+\textcolor{green}{first simplify with reference profile+hydrostatic pressure like \cite{kilv10}? also, which $\rho$ is this? reference state?}
 where $P = P_1 + P_H$ with $P_H$ the hydrostatic pressure and $P_1$ deviations from it. 
 Below, we show how to arrive at the equations used and presented by \textcite{scto01,itki94,gada20,lezh08}\footnote{For the last term (viscous dissipation), \textcite{jamc80} defines a stream function. Since many modern models do not use a stream function, we will 
 write a different form of the energy equation.}. 
@@ -850,7 +858,7 @@ using the material derivative $\frac{D}{Dt} =\pdv{t} + \mathbf{u}\cdot\nabla$ (s
  + \frac{Di}{Ra} {\bm \tau} : \nabla {\bm u}
  + \rho H \label{eq:nond_energy_eq}
 \end{align}
-which is the format used by \textcite{itki94}\footnote{Note that, in contrast to \textcite{itki94} and \textcite{lezh08}, we assume
+which is the format used by \textcite{itki94} \textcolor{green}{except for rayleigh number at DP/Dt?}\footnote{Note that, in contrast to \textcite{itki94} and \textcite{lezh08}, we assume
 $\alpha$ and $C_p$ to be constant, thus they drop out of the dimensionless equations ($\alpha', C_p' =1$)}.  
 
 Now, for the ALA approximation \textcolor{green}{or TALA?}, we first consider $\mu \to 0$. Eq.~\eqref{eq:nond_energy_eq} becomes 
@@ -863,16 +871,16 @@ Now, for the ALA approximation \textcolor{green}{or TALA?}, we first consider $\
 \end{align*}
 Now, splitting the temperature into its adiabatic and non-adiabatic part
 \begin{align*}
-    \rho \mdv{T}{t}+TDi\rho w &= \rho \mdv{T_s}{t} = \mu \mdv{T_1}{t}+(T_s+T_1)Di\rho w \\
-    &=\rho \mdv{T_1}{t} +\rho w T_s Di - (T_s+T_1) Di \rho w \\
-    &= \rho \mdv{T_1}{t} - Di \rho w T_1
+    \rho \mdv{T}{t}+TDi\rho w &= \rho \mdv{T_s}{t} + \rho \mdv{T_1}{t}+(T_s+T_1)Di\rho w \\
+    &=\rho \mdv{T_1}{t} -\rho w T_s Di + (T_s+T_1) Di \rho w \\
+    &= \rho \mdv{T_1}{t} + Di \rho w T_1
 \end{align*}
 where we used that $u_i\pdv{T_s}{x_i} = wDi T_s$, that is, we assumed that $g_iu_i = w$ (gravity points in z-direction).
 Finally, as shown in Section \ref{section:ALA_cont}, in the ALA approximation $\rho \to \rho_r$   
 and Eq.~\eqref{eq:nond_energy_eq} becomes 
 
 \begin{align*}
-    \rho\mdv{T_1}{t} - Di\rho T_1 w
+    \rho\mdv{T_1}{t} + Di\rho T_1 w
  = \nabla\cdot(K\nabla (T_s + T_1))
  + \frac{Di}{Ra} \tau_{ij}\pdv{u_i}{x_i}
  + \rho H
