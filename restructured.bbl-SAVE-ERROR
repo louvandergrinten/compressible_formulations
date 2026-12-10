@@ -410,6 +410,81 @@
       \verb 10.1017/S002211208000225X
       \endverb
     \endentry
+    \entry{kilv10}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=085c4301641d010ed1eac74e9058f69a}{%
+           family={King},
+           familyi={K\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0d3fffd0614b59cbcc8f322cb2a4dae}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f7edd890016e7f3a77c8a74bd5241fa}{%
+           family={{van Keken}},
+           familyi={v\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e4959aa3a16df144e10dfd34db67356d}{%
+           family={Leng},
+           familyi={L\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3901697e067c630537961f99b6dce54c}{%
+           family={Zhong},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=add68a270b6f45b0ace0730e339d912e}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6224e5278ea3982b0dc759c7570bb25}{%
+           family={Tosi},
+           familyi={T\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe8809c9a085d6f57b954a0b3b080c02}{%
+           family={Kameyama},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{07943ae4c53404ee7883166260777606}
+      \strng{fullhash}{4b2a3e75999e3656208640439eacec81}
+      \strng{fullhashraw}{4b2a3e75999e3656208640439eacec81}
+      \strng{bibnamehash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authorbibnamehash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authornamehash}{07943ae4c53404ee7883166260777606}
+      \strng{authorfullhash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authorfullhashraw}{4b2a3e75999e3656208640439eacec81}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{A community benchmark for 2D Cartesian compressible convection in the Earth's mantle}}
+      \field{volume}{180}
+      \field{year}{2010}
+      \field{pages}{73\bibrangedash 87}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1111/j.1365-246X.2009.04413.x
+      \endverb
+    \endentry
     \entry{lezh08}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=e4959aa3a16df144e10dfd34db67356d}{%
@@ -1094,6 +1169,81 @@
       \range{pages}{69}
       \verb{doi}
       \verb 10.1017/S002211208000225X
+      \endverb
+    \endentry
+    \entry{kilv10}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=085c4301641d010ed1eac74e9058f69a}{%
+           family={King},
+           familyi={K\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0d3fffd0614b59cbcc8f322cb2a4dae}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f7edd890016e7f3a77c8a74bd5241fa}{%
+           family={{van Keken}},
+           familyi={v\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e4959aa3a16df144e10dfd34db67356d}{%
+           family={Leng},
+           familyi={L\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3901697e067c630537961f99b6dce54c}{%
+           family={Zhong},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=add68a270b6f45b0ace0730e339d912e}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6224e5278ea3982b0dc759c7570bb25}{%
+           family={Tosi},
+           familyi={T\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe8809c9a085d6f57b954a0b3b080c02}{%
+           family={Kameyama},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{07943ae4c53404ee7883166260777606}
+      \strng{fullhash}{4b2a3e75999e3656208640439eacec81}
+      \strng{fullhashraw}{4b2a3e75999e3656208640439eacec81}
+      \strng{bibnamehash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authorbibnamehash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authornamehash}{07943ae4c53404ee7883166260777606}
+      \strng{authorfullhash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authorfullhashraw}{4b2a3e75999e3656208640439eacec81}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{A community benchmark for 2D Cartesian compressible convection in the Earth's mantle}}
+      \field{volume}{180}
+      \field{year}{2010}
+      \field{pages}{73\bibrangedash 87}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1111/j.1365-246X.2009.04413.x
       \endverb
     \endentry
     \entry{lezh08}{article}{}{}
