@@ -299,18 +299,19 @@ where $ \dot{\bm \varepsilon}^d$ is the deviatoric strain rate tensor.
 
 %==============================================================================
 \section{Equation of state} \label{section:eq_state}
+An equation of state (EOS) is an expression that links state variables --- such as temperature ($T$), pressure ($P$), volume ($V$), or amount of substance ($n$) --- to describe
+the behaviour of the fluid. A well-known example of an EOS is the ideal gas law $PV = nRT$ with $R$ the universal gas constant. In the case of (mantle) convection, 
+the EOS gives density ($\rho$) as a function of temperature $T$, pressure $P$, and, if relevant, composition. The goal of the following section is to present an equation of state relevant 
+for mantle convection and show how, from this equation of state, a reference profile can be determined in terms of which the anelastic-liquid governing equations can be written.
 
-o{\color{red} why do we need eos ? what is it ? short intro}
-
-which describes the density of the material as a function of state variables. 
 %---------------------------------------------
 \subsection{Linearizing the equation of state}
 
 A major simplification of the general equations described in section \ref{section:general_eq} derives from the 
 linearization of the equation of state.
-Neglecting density changes associated with phase transitions\footnote{Since the composition of the Earth's mantle is variable,
+Neglecting density changes associated with phase transitions \footnote{Since the composition of the Earth's mantle is variable,
 a theoretical average composition is often used in these models, one of which is the pyrolitic composition shown in Fig. \ref{fig:yoshi}. The phase transitions illustrated in Fig. \ref{fig:yoshi} can 
-be computed for each of these different bulk compositions. Mineralogical phase transitions and their role in mantle convection are discussed in the review article by \textcite{fada17}.} \ref{fig:yoshi}, such as the spinel to perovskite
+be computed for each of these different bulk compositions. Mineralogical phase transitions and their role in mantle convection are discussed in the review article by \textcite{fada17}.} (Fig.\ref{fig:yoshi}) , such as the spinel to perovskite
 plus magnesiowüstite transition investigated by \textcite{itki94}, the density of the mantle material can be defined as a function of only 
 temperature and pressure $\rho = \rho(T, P)$. The mantle density increases by approximately 65\% between the surface 
 and the core-mantle boundary (Fig. \ref{fig:PREM}), and most of this change is due to hydrostatic compression \autocite{scto01}. 
@@ -533,7 +534,7 @@ Through the nondimensionalization of the governing equation, certain dimensionle
 we will list there parameters and explain their physical interpretaion. In section \ref{section:ALA} we will then show how these parameters emerge in the dimensionless equation
 and how they can be utilized to arrive at the simplified set of equations. 
 
-\subsection{Dimensionless numbers}
+\subsection{Dimensionless numbers} \label{section:dimensionless_numbers}
 The ultimate goal is to arrive at a set of dimensionless equations that include the Rayleigh number (Ra), the Mach number (M), the Prandtl number (Pr), and the Dissipation number (D). 
 Here, we introduce these dimensionless parameters and present their physical interpretation. In the next section \ref{section:ALA}, we will show how these 
 parameters emerge naturally through nondimensionalization. 
@@ -677,14 +678,17 @@ Taking the time derivative of Eq.~\eqref{eq:nond_eq_state} gives
 \end{align}
 
 The Mach number $M$ in Eqs.~\eqref{eq:nond_eq_state} and \eqref{eq:drho/dt} measures the effect of compressibility: it is the ratio between a characteristic velocity (here 
-the velocity of thermal diffusion, see section \ref{section:stokes_diff}) to the speed of sound in the medium \autocite{scto01,jamc80}. Plugging in values typical of Earth presented in Table \ref{table:normalizing_qt}, $M^2 \approx 10^{-33}$. This shows that acoustic waves occur on a much shorter timescale than convective processes. 
+the velocity of thermal diffusion, see Péclet number, Section \ref{section:dimensionless_numbers}) to the speed of sound in the medium \autocite{scto01,jamc80}. Plugging in values typical of Earth presented in Table \ref{table:normalizing_qt}, $M^2 \approx 10^{-33}$. This shows that acoustic waves occur on a much shorter timescale than convective processes. 
 As shown in the previous section, for the Earth $\mathit{Pr} \to \infty$ and $\mu \to 0$. Plugging Eq.~\eqref{eq:nond_eq_state} and Eq.~\eqref{eq:drho/dt} into Eq.~\eqref{eq:cont}, we can see that the general continuity equation 
-under these conditions reduces to \textcolor{red}{add full nond equation here?}
+under these conditions reduces to
 \begin{align} \label{eq:ALA_cont}
-        \nabla \cdot \rho \bf{u} = 0
+    \rho_r\left[M^2Pr \pdv{P_1}{t} - \mu \pdv{T_1}{t}\right] + \nabla \cdot (\rho_r\left[1+P_1M^2Pr - \mu T_1\right]\bm{u}) &= 0 \nonumber\\
+    \nabla \cdot \rho_r \bf{u} &= 0
 \end{align}
 which is the nondimensional anelastic-liquid continuity equation. 
-\textcolor{green}{show that $\rho \to \rho_r$ in ALA}
+Eq.~\eqref{eq:ALA_cont} shows that under the anelastic-liquid approximation, the deviation of density from the density profile 
+can be neglected in the continuity equation. We will see in the following sections that this is also the case for the energy conservation equation (Section \ref{section:ALA_energy}),
+and that the density deviations are only considered in the buoyancy term in the approximate momentum equation (Section \ref{section:momentum_eq}). 
 
 %------------------------------------
 \subsection{Approximate momentum equation} \label{section:momentum_eq}
@@ -708,29 +712,26 @@ With the scaling factors in Table \ref{table:variables} and \ref{table:normalizi
 \begin{align*}
     \frac{\rho_0U}{\tau}\left(\rho'\mdv{u'}{t'}\right)&=-\frac{\eta_0U}{d^2}\pdv{P_1'}{x_i'}+\frac{\eta_0U}{d^2}\pdv{x'_j}\,\eta \left( \pdv{u'_i}{x'_j} 
     + \pdv{u'_j}{x'_i} -\frac{2}{3}\pdv{u'_k}{x'_k}\delta_{ij}\right)  + \rho_0g_0(\rho'-\rho'_r) g_i'\\
-    \frac{\rho_0\kappa_0^2}{d^3} \left(\rho'\mdv{u'}{t'}\right)&= -\frac{\eta_0\kappa_0}{d^3}\left[\pdv{P_1'}{x_i'}+\pdv{x_j}\,\eta \left( \pdv{u'_i}{x'_j} 
-    + \pdv{u'_j}{x'_i} -\frac{2}{3}\pdv{u'_k}{x'_k}\delta_{ij}\right)\right] + \rho_0g_0(\rho'-\rho'_r) g_i'\\
-    \frac{\rho_0\kappa_0}{\eta_0} \left(\rho'\mdv{u'}{t'}\right)&= -\pdv{P_1'}{x_i'}+\pdv{x'_j}\,\eta \left( \pdv{u'_i}{x'_j} 
-    + \pdv{u'_j}{x'_i} -\frac{2}{3}\pdv{u'_k}{x'_k}\delta_{ij}\right) + \frac{\rho_0g_0d^3}{\eta_0\kappa_0}(\rho'-\rho'_r) g_i'\\
-    \frac{1}{\mathit{Pr}} \left(\rho\mdv{u}{t}\right)&= -\pdv{P_1}{x_i}+\pdv{x_j}\,\eta \left( \pdv{u_i}{x_j} 
-    + \pdv{u_j}{x_i} -\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right) + \frac{Ra}{\mu}(\rho-\rho_r) g_i\\
+    \frac{\rho_0\kappa_0^2}{d^3} \left(\rho'\mdv{u'}{t'}\right)&= -\frac{\eta_0\kappa_0}{d^3}\left[\pdv{P_1'}{x_i'}+\pdv{\tau_{ij}}{x_j}\right] + \rho_0g_0(\rho'-\rho'_r) g_i'\\
+    \frac{\rho_0\kappa_0}{\eta_0} \left(\rho'\mdv{u'}{t'}\right)&= -\pdv{P_1'}{x_i'}+\pdv{\tau_{ij}}{x_j} + \frac{\rho_0g_0d^3}{\eta_0\kappa_0}(\rho'-\rho'_r) g_i'\\
+    \frac{1}{\mathit{Pr}} \left(\rho\mdv{u}{t}\right)&= -\pdv{P_1}{x_i}+\pdv{\tau_{ij}}{x_j} + \frac{Ra}{\mu}(\rho-\rho_r) g_i\\
 \end{align*}
 where we dropped the primes in the last line. Eq.~\eqref{eq:nond_eq_state} can be pluggen in for $\rho$ to arrive at
 \begin{align*}
-    \frac{1}{\mathit{Pr}}\left(\rho_r\left[1+P_1M^2\mathit{Pr}-\mu T_1\right]\mdv{u_i}{t}\right)&= -\pdv{P_1}{x_i}+\pdv{x_j}\,\eta\left(\pdv{u_i}{x_j}+\pdv{u_j}{x_i}-\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)
+    \frac{1}{\mathit{Pr}}\left(\rho_r\left[1+P_1M^2\mathit{Pr}-\mu T_1\right]\mdv{u_i}{t}\right)&= -\pdv{P_1}{x_i}+\pdv{\tau_{ij}}{x_j}
     +\rho_r g_i\left(\frac{Ra}{\mu}M^2\mathit{Pr}\,P_1-Ra\,T_1\right)\\
-    &= -\pdv{P_1}{x_i}+\pdv{x_j}\,\eta\left(\pdv{u_i}{x_j}+\pdv{u_j}{x_i}-\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)+\rho_r g_i\left[\frac{Di}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right]
+    &= -\pdv{P_1}{x_i}+\pdv{\tau_{ij}}{x_j}+\rho_r g_i\left[\frac{Di}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right]
 \end{align*}
 where we note that the last line only holds when $K_T$ and $C_v$ are considered constants\footnote{\textcolor{green}{discuss which authors do this and which don't}}. 
 As discussed in the previous section, $\mathit{Pr} \to \infty$ and the equation above shows that in this limit, the intertial terms in the left-hand side of the momentum equation
 vanish. The anelastic-liquid momentum equation in dimensionless form is thus 
 \begin{align} 
-    0 = -\pdv{P_1}{x_i}+\pdv{x_j}\,\eta\left(\pdv{u_i}{x_j}+\pdv{u_j}{x_i}-\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)+\rho_r g_i\left(\frac{Di}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right)
+    0 = -\pdv{P_1}{x_i}+\pdv{\tau_{ij}}{x_j}+\rho_r g_i\left(\frac{Di}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right)
 \end{align}
 
 or 
 \begin{align} \label{eq:ALA_momentum}
-    \nabla P_1 = \nabla \cdot \bm{\tau} +\rho_r \bm{g}\left(\frac{D}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right)
+    \nabla P_1 = \nabla \cdot \bm{\tau} +\rho_r \bm{g}\left(\frac{Di}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right)
 \end{align} \textcolor{green}{compare to \cite{kilv10} }
 
 % or, in a more compact form 
@@ -739,7 +740,7 @@ or
 % \end{align*}
  
 %------------------------------------
-\subsection{Approximate energy equation}
+\subsection{Approximate energy equation} \label{section:ALA_energy}
 The approximate energy equation can be obtained in the same manner as the approximate momentum equation described above. Our goal is to write it in dimensionless form and in such 
 a way that we can take the limit of $\mu \to 0$ and reduce it. Our starting point is the dimensional 
 energy equation Eq.~\eqref{eq:energy_jamc}: 
