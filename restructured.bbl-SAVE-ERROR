@@ -204,8 +204,8 @@
            giveni={M\bibinitperiod},
            givenun=0}}%
         {{un=0,uniquepart=base,hash=31670dd77d37c3a077c688473e54f68c}{%
-           family={{Dal Zilio}},
-           familyi={D\bibinitperiod},
+           family={Dal\bibnamedelima Zilio},
+           familyi={D\bibinitperiod\bibinitdelim Z\bibinitperiod},
            given={Luca},
            giveni={L\bibinitperiod},
            givenun=0}}%
@@ -227,13 +227,13 @@
       \field{labeltitlesource}{title}
       \field{issn}{0024-4937}
       \field{journaltitle}{Lithos}
-      \field{title}{The role of solid–solid phase transitions in mantle convection}
-      \field{volume}{268-271}
+      \field{title}{The role of solid--solid phase transitions in mantle convection}
+      \field{volume}{268--271}
       \field{year}{2017}
       \field{pages}{198\bibrangedash 224}
       \range{pages}{27}
       \verb{doi}
-      \verb https://doi.org/10.1016/j.lithos.2016.11.007
+      \verb 10.1016/j.lithos.2016.11.007
       \endverb
     \endentry
     \entry{gada20}{article}{}{}
@@ -569,6 +569,77 @@
       \range{pages}{74}
       \verb{doi}
       \verb 10.1017/S0022112074000784
+      \endverb
+    \endentry
+    \entry{pasc20}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=0b853146a2bcc9a6bbad56cfb602d37e}{%
+           family={Palin},
+           familyi={P\bibinitperiod},
+           given={Richard\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1181997fd60c0b2788a02ffab3ccaef9}{%
+           family={Santosh},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ec4ef22a5137d1bef21de4e18eb7e28b}{%
+           family={Cao},
+           familyi={C\bibinitperiod},
+           given={Wentao},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77b05c30a6022cdec755174d1ef3068d}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Shan-Shan},
+           giveni={S\bibinithyphendelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=97e06126fdee1ff7bad0450470ff8924}{%
+           family={Hernández-Uribe},
+           familyi={H\bibinithyphendelim U\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82031af88e9816115b0589fbcdeb68c1}{%
+           family={Parsons},
+           familyi={P\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9e3da969139be2cd75fa88f1971e62f9}
+      \strng{fullhash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{fullhashraw}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{bibnamehash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authorbibnamehash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authornamehash}{9e3da969139be2cd75fa88f1971e62f9}
+      \strng{authorfullhash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authorfullhashraw}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0012-8252}
+      \field{journaltitle}{Earth-Science Reviews}
+      \field{title}{Secular change and the onset of plate tectonics on Earth}
+      \field{volume}{207}
+      \field{year}{2020}
+      \field{pages}{103172}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.earscirev.2020.103172
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S001282522030218X
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S001282522030218X
       \endverb
     \endentry
     \entry{rapp16}{inbook}{}{}
@@ -965,8 +1036,8 @@
            giveni={M\bibinitperiod},
            givenun=0}}%
         {{un=0,uniquepart=base,hash=31670dd77d37c3a077c688473e54f68c}{%
-           family={{Dal Zilio}},
-           familyi={D\bibinitperiod},
+           family={Dal\bibnamedelima Zilio},
+           familyi={D\bibinitperiod\bibinitdelim Z\bibinitperiod},
            given={Luca},
            giveni={L\bibinitperiod},
            givenun=0}}%
@@ -988,13 +1059,13 @@
       \field{labeltitlesource}{title}
       \field{issn}{0024-4937}
       \field{journaltitle}{Lithos}
-      \field{title}{The role of solid–solid phase transitions in mantle convection}
-      \field{volume}{268-271}
+      \field{title}{The role of solid--solid phase transitions in mantle convection}
+      \field{volume}{268--271}
       \field{year}{2017}
       \field{pages}{198\bibrangedash 224}
       \range{pages}{27}
       \verb{doi}
-      \verb https://doi.org/10.1016/j.lithos.2016.11.007
+      \verb 10.1016/j.lithos.2016.11.007
       \endverb
     \endentry
     \entry{gada20}{article}{}{}
@@ -1330,6 +1401,77 @@
       \range{pages}{74}
       \verb{doi}
       \verb 10.1017/S0022112074000784
+      \endverb
+    \endentry
+    \entry{pasc20}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=0b853146a2bcc9a6bbad56cfb602d37e}{%
+           family={Palin},
+           familyi={P\bibinitperiod},
+           given={Richard\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1181997fd60c0b2788a02ffab3ccaef9}{%
+           family={Santosh},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ec4ef22a5137d1bef21de4e18eb7e28b}{%
+           family={Cao},
+           familyi={C\bibinitperiod},
+           given={Wentao},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77b05c30a6022cdec755174d1ef3068d}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Shan-Shan},
+           giveni={S\bibinithyphendelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=97e06126fdee1ff7bad0450470ff8924}{%
+           family={Hernández-Uribe},
+           familyi={H\bibinithyphendelim U\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82031af88e9816115b0589fbcdeb68c1}{%
+           family={Parsons},
+           familyi={P\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9e3da969139be2cd75fa88f1971e62f9}
+      \strng{fullhash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{fullhashraw}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{bibnamehash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authorbibnamehash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authornamehash}{9e3da969139be2cd75fa88f1971e62f9}
+      \strng{authorfullhash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authorfullhashraw}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0012-8252}
+      \field{journaltitle}{Earth-Science Reviews}
+      \field{title}{Secular change and the onset of plate tectonics on Earth}
+      \field{volume}{207}
+      \field{year}{2020}
+      \field{pages}{103172}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.earscirev.2020.103172
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S001282522030218X
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S001282522030218X
       \endverb
     \endentry
     \entry{rapp16}{inbook}{}{}

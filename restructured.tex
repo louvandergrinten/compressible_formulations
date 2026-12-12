@@ -35,168 +35,66 @@
 \newpage
 
 \section{Introduction and problem statement}
-\textcolor{red}{\begin{itemize}
-    \item why do we need to take compressibility into account?/ what improvements does (T)ALA offer? 
-    \item what approximations were being used before ALA was introduced? 
-    \item add image of earth cross-section (green mantle)
-\end{itemize}}
 
 \begin{figure}
-    \includegraphics[width=0.5\textwidth, left]{earth_cross.jpg}
-    \caption{Schematic cross section through the Earth outlining differences in composition (left) and rheology (right) between layers.
-     Not to scale. From \textcite{pasc20}}\label{fig:earth}
+    \begin{minipage}[c]{0.5\textwidth}
+        \includegraphics[width=\linewidth]{earth_cross.jpg}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.45\textwidth}
+        \caption{Schematic cross section through the Earth outlining differences in composition (left) and rheology (right) between layers. Not to scale. From \textcite{pasc20}}
+        \label{fig:earth}
+    \end{minipage}
 \end{figure}
+% \begin{figure}
+%     \includegraphics[width=0.5\textwidth, left]{earth_cross.jpg}
+%     \caption{Schematic cross section through the Earth outlining differences in composition (left) and rheology (right) between layers.
+%      Not to scale. From \textcite{pasc20}}\label{fig:earth}
+% \end{figure}
 
-\textcolor{red}{\textbf{own text:}} The Earth's mantle, though composed of solid rock, flows over geological timescales. This slow convective 
-motion governs the planet's thermal evolution and is intimately linked to the movement of the tectonic plates at the Earth's surface. Understanding 
-our planet's early history and subsequent thermal evolution therefore requires a thourough understanding of mantle convection and how it has shaped 
-the Earth's interior and surface over billions of years. 
+
+The Earth’s mantle, though composed of solid rock, flows over geological timescales in a slow, convective motion. 
+This phenomenon governs the planet’s thermal evolution and is intimately linked to the movements of the tectonic plates at the Earth’s surfaces, 
+and thus with many associated geological processes. 
+Understanding out planet’s early history and subsequent evolution therefore requires a thorough understanding of mantle convection and how it has 
+evolved through the lifetime of the Earth. 
 
 Thermal convection is a phenomenon that arises when a fluid layer in the presence of a gravitational field is heated from below and cooled from above. 
-The hot fluid at the base will expand, the cool fluid at the top will contract, and the introduced density contrast will cause gravitational instability: 
-the hot fluid rises, and the cool fluid sinks. Since the mid-20th century there has been an understanding that the mantle behaves like an extremely viscous fluid 
-on geological timescales. This is possible through the mechanisms of solid-state creep; at high temperatures, though below the melting temperature of mantle rocks, creep processes 
-allow hot mantle rock to flow on large timescales \textcolor{green}{number?}. By considering the solid mantle as a highly viscous fluid, its slow deformation can be described using the 
-compressible Navier-Stokes equations \autocite{gada20}.
+The hot fluid at the base will expand, the cool fluid at the top will contract, and the introduced density contrast will cause a gravitational instability: 
+the hot fluid rises, and the cool fluid sinks. 
 
-The study of thermal convection in the mantle emerged in the early 20th century. The English geologist Arthur Holmes (1890-1965) was 
-the first to show quantitatively that thermal convection was a viable mechanism for flow in the solid mantle, capable of driving the movement of the tectonic plates.  
-Although the field of mantle dynamics is closely linked to the history of theories of plate tectonics, the concept of a 
-hot, flowing shell in the interior of the Earth predates the notion of continental drift \autocite{berc15}. \textcite{scto01} presents an 
-extensive history of the development of the theory of mantle convection and its acceptance into the Earth science community. Our focus, 
-however, is on the development of and the increase in complexity offered by the numerical models one uses to describe convection of mantle material. 
+The study of thermal convection in the mantle emerged in the early 20th century. 
+The English geologist Arthur Holmes (1890-1965) was the first to show quantitatively that thermal convection was a viable mechanism for flow in the solid mantle 
+and the movement of the tectonic plates, and in the mid-20th century geophysicists gained insight into the mechanisms of solid-state creep. 
+Creep allows mantle rock at high temperatures (though below the melting temperature!) to behave like an extremely viscous fluid. 
+Although the field of mantle dynamics is closely linked to the development of the theory of plate tectonics, the concept of a hot, flowing shell in the interior of the 
+Earth predates the notion of continental drift \autocite{berc15}.
+\textcite{scto01} present an extensive history of the study of mantle convection and its acceptance as a theory into the Earth science community. 
+Our focus, however, is on the numerical models one uses to study the convection of mantle material. 
 
-When the compressible Navier-Stokes equations are applied to thermal convection in the Earth's mantle, they can be 
-considerably simplified, since using the full equations poses significant numerical challenges. Moreover, poor constraints on the material behaviour of the Earth's mantle and 
-the numerical model itself historically introduced larger errors than the ones produced by the approximations of the equations. Hence, many 
-previous studies drop compressibility from the equations and use a constant reference density. This set of equations is commonly known as the Boussinesq Approximation (BA) 
-or the Extended Boussinesq Approximation (EBA).
-However, as model parametirizations have become more realistic and model resolutions have improved, using 
-less rigorous approximations may yield more realistic results \autocite{gada20}. Common approximations used in numerical models of mantle convection, assuming a reference density profile 
-that is constant in time but varies with depth, are the Anelastic Liquid Approximation (ALA) or the Truncated Anelastic Liquid Approximation (TALA). 
-Especially when applying these models on the hot Hadean mantle of the early Earth, where 
-solid-state phase transitions and melting in the mantle may significantly influence (proto)crustal development, large density contrasts must 
-be accurately described by the numerical model.
+By considering the solid mantle as a highly viscous fluid, its deformation can be described using the compressible Navier-Stokes 
+equations \autocite{gada20}. 
+They should, however, be significantly simplified, since the Navier-Stokes equations describe processes that operate on vastly different timescales; the timescale for the propagation 
+of sound waves is extremely small compared to those of mantle convection \cite{rica07,glat88}. 
+Using the full equations would pose significant numerical challenges, and poor constraints on the material behaviour of the Earth’s mantle and the numerical model itself often introduce larger
+errors than the ones produced by approximating the governing equations. 
+Hence, many previous studies drop compressibility from the equations altogether to arrive at what is commonly known as the Boussinesq Approximation (BA) or the Extended Boussinesq Approximation (EBA). 
+These approximations utilize a reference density profile that is constant in depth, and deviations from it are only deemed relevant in the buoyancy term in the momentum conservation equation (ref equation) equation. 
+Although the (E)BA is considerably simpler to implement numerically, it ignores the roughly 60% increase in density caused by the enormous pressures in the mantle, which results in a physically unintuitive model.
+Since the applications of geodynamic modelling have become considerably more complex \cite{rica07}, knowledge of material behaviour has improved \cite{lezh08} and numerical codes have reached an accuracy that the error 
+introduced by the simplified conservation equations might no longer be negligible \cite{gada20}, using less rigorous approximations may yield more realistic results. 
+Common approximations used in compressible models of mantle convection are the Anelastic Liquid Approximation (ALA) and the Truncated Anelastic Liquid Approximation (TALA), first derived by \textcite{jamc80} \textcolor{green}{add other articles gas anelastic approx}.
+These approximations assume a reference density profile that is constant in time but varies with depth. The term ‘anelastic’ derives from the approximation’s neglect of elastic (seismic) waves (\cite{rica07}), while ‘liquid’ 
+emphasizes that the temperature-induced density changes are small compared to those in a gas. 
+Taking compressibility into account opens possibilities for incorporating a multitude of geological phenomena into the model, such as density changes associated with solid-state phase transitions, chemical heterogeneity, and melting. 
+Especially when applying these models on the hot Hadean mantle of the early Earth, where solid-state phase transitions and melting in the mantle possibly influence (proto)crustal development, large density contrasts must be accurately 
+described by the numerical model. 
 
-The set of ALA equations was first derived by \textcite{jamc80} in their study of infinite Prandtl number fluids, i.e. fluids 
-for which the intertial term is neglected. Its name is two-part: "anelastic" refers to 
-the omission of the sound waves, while "liquid" emphasizes that the density changes with temperature in the material are 
-assumed small compared to those in a gas. 
-
-
-\textcolor{red}{\textbf{copy-pasted text/citations:}}
-\cite{jamc80}:A two-dimensional time-dependent numerical model has been developed for infinite
-Prandtl number Newtonian fluids in order to investigate the effects of compressibility,
-viscous dissipation, adiabatic heating and non-hydrostatic pressure gradients on the
-flow, energetics and stability of deep convecting layers.
-
-\cite{cudu19} intro. difference between anelastic and anelastic liquid model
+In this study, we will derive the governing equations associated with (T)ALA, starting from the general equations (Section \ref{section:general_eq}), formulating an equation of state (Section \ref{section:eq_state}) and 
+discussing the physical rationale behind the simplifications (Sections \ref{section:dimensionless}-\ref{section:ALA}). 
+We will then implement these equations into a benchmarked 2D finite-element model of mantle convection and present a comparison between the BA, EBA, TALA, and ALA results (Sections 6-8). 
+All mathematical relations that are used can be found in Appendix \ref{section:math} , as well as a glossary in Appendix \ref{section:glossary}. 
 
 
-\cite{glat88}: An alternative method of capturing the effects of subsonic compressibility,
-without having to apply artificial damping, is the anelastic
-approximation. This method provides a more realistic
-representation of a stratified convection zone compared to the
-Boussinesq approximation while avoiding the problems of a fully
-compressible model by filtering out sound waves even when the
-inertial term is retained, i.e., for finite Prandtl number convection.
-
-\cite{scto01}: we next discuss the basic equations applicable to mantle convection. We must consider 
-the conservation of mass, momentum, and energy for a fluid continuum, since solid rocks of 
-the mantle deform as a fluid on geological time scales. In addition, these conservation 
-equations must be supplemented by an equation of state. 
-
-
-\cite{rica07} This new set of equations constitutes the
-equation of fluid dynamics in the anelastic approximation.
-The term ‘anelastic’ comes from the fact that
-the propagation of sound waves is impossible since
-the term in q/qt is neglected.
-
-Convection of material in the mantle of Earth and other rocky planets is understood to be a slow flow 
-of material driven primarily by buoyancy effects caused by temperature differences. At sufficiently long timescales, 
-the material can be adequately be describes as a viscous fluid, and in that case first principle considerations dictate that 
-the flow can be described by the (compressible) Navier-Stokes equations. 
-These equations describe processes that operate on very different timescales. Specifically, they allow for processes such as 
-the propagation of seimic waves and the compression or expansion of material caused by dynamic pressure that operate on much shorter 
-timescales than convection of material induced by buoyancy forces. 
-
-Studies of mantle convection commonly remove the time-derivative of the density from the mass conservation 
-equation. The majority of the published models use one of a sequence of approximations that form a 
-hierarchy of more simplified models; specifically, these are often referred to as the ALA, the TALA, the EBA, and 
-the BA. 
-
-These approximations have the advantage that they (i) allow analytical solutions for simple cases; (ii)
-allow further analysis such as non-dimensionalized formulations that give rise to dimensionless indicators such as the Rayleigh 
-number that characterize the flow; (iii) allow for computational solutions with fewer
-complications than the full equations. Furthermore, the ALA incorporates the first-order effects of compressibility, so that for many applications 
-the model error between the choice of formulation and the exact equations may actually be smaller than the error of the numerical approximation. 
-
-Despite these advantages, all of the approximations above use some
-kind of 1-D reference profile—describing howdensity changes with
-depth—when computing the volumetric changes due to heating or
-pressurization of the material. Consequently, they do not consider
-howcompressibility is affectedwhen temperature, pressure, or composition
-deviates from that reference profile. It has been known
-since the 1980s that material compressibility is an important aspect
-in numerical simulations of mantle convection in the Earth. Given the many insights our community has
-gained by way of computational geodynamics, using approximations
-such as ALA is clearly useful for many applications, and
-specifically for large-scale models of planetary mantle convection.
-On the other hand, over the last decades, the applications of geodynamic
-modelling codes have become substantially more complex.
-For example, we can now (1) use material properties computed
-based on mineral physics databases, leading to numerous and potentially
-very sharp phase transitions; (2) incorporate chemical heterogeneity,
-with strong variations in material properties between
-different rock types, specifically regarding their densities and compressibilities;
-(3) link different length and timescales, which places
-more emphasis on realistic deformation of the lithosphere and the
-formation of plate boundaries in convection simulations; (4) formulate
-multiphysics models, taking into account processes such as
-the seismic cycle, the generation and transport of fluids, or landscape
-evolution. For these applications, we know that temperatures,
-pressures and densities can substantially deviate from the mantle
-average, particularly near boundary layers, phase transitions, and
-due to chemical heterogeneities (see Fig. 1).
-
-We believe that answering these questions is timely given that
-today’s simulation codes have reached accuracies and resolutions
-at which the numerical approximation no longer vastly dominates
-the model error. Furthermore, the current generation of codes
-have become sufficiently sophisticated that they now have builtin
-parametrizations of highly complex material behaviour and are
-capable of incorporating more complicated compressibility formulations
-if our experiments show that this would be useful.
-
-\cite{lezh08}: 
-mantle compressibility may be needed to better integrate seismology and mineral physics into dynamic models of the mantle. 
-Mantle compressibility affects not only the average temperature distribution
-of the mantle, but also the flow pattern and convective vigour. Jarvis \& McKenzie (1980) formulated the first
-compressible mantle convection models with an anelastic liquid approximation (ALA).
-
-\cite{itki94}: include latent heat in energy equation to model phase transitions
-
-\cite{glat88}: 
-BA approximation is valid if the scale height it much greater than the convection zone depth. Since a temperature scale height in the Earth's mantle is 
-at best only slightly greater than the mantle depth, the Boussinesq approximation could mask some very important 
-stratification and compressibility effects that influence both the spatial and temporal structure of the convection. 
-The BA assumes the fluid is incompressible except in the buoyancy term in the momentum equation. it neglects the radial variations of the mean thermodynamic 
-variables and diffusivities and neglects viscous heating. A fully compressible model, on the other hand, would be inappropriate for 
-studying mantle convection because the time scale for sound waves is extremely small compared to the time scale for mantle convection. 
-The anelastic approximation is based on the assumption that the resulting convective velocities will be small compared to the local sound speed. Effectively, the sound 
-speed is taken to be infinate; and, consequently, sound waves are filtered out. Since convective velocities in the Earth’s mantle are on
-the order of centimeters per year whereas sound speeds are on the order of kilometers per second, this approximation is certainly
-justified. The advantage of the anelastic approximation over the
-traditional Boussinesq approximation is that realistic radial variations
-of the thermodynamic variables can be represented. In addition,
-the fluid undergoes compressions and expansions, albeit on a
-convective time-scale, not a sound wave time-scale. The advantage of
-the anelastic approximation over a fully compressible representation
-is that, without sound waves, the Courant condition on the size of
-the numerical time-step is much less severe. The anelastic approximation also assumes that the threedimensional
-time-dependent thermodynamic perturbations will be
-small relative to a spherically-symmetric reference state.
 
 %==============================================================================
 \section{General equations} \label{section:general_eq}
@@ -335,9 +233,9 @@ and the core-mantle boundary (Fig. \ref{fig:PREM}), and most of this change is d
 
 \begin{figure}[!tbp]
   \centering
-  \subfloat[upper mantle]{\includegraphics[width=0.5\textwidth]{fig1a_yoshi.png}\label{fig:yoshi_a}}
+  \subfloat[]{\includegraphics[width=0.5\textwidth]{fig1a_yoshi.png}\label{fig:yoshi_a}}
   \hfill
-  \subfloat[lower mantle]{\includegraphics[width=0.5\textwidth]{fig1b_yoshi.png}\label{fig:yoshi_b}}
+  \subfloat[]{\includegraphics[width=0.5\textwidth]{fig1b_yoshi.png}\label{fig:yoshi_b}}
   \caption{Mineral proportions and phase transitions in the Earth's mantle with pyrolitic composition up to (a) 800 km and (b) the core-mantle 
   boundary at ~2900 km depth. PX pyroxene, OPX orthopyroxene, CPX clinopyroxene, GRT garnet, MJ majorite garnet, Ol olivine, WD wadsleyite, RW ringwoodite, FP
    ferro-periclase, PV silicate perovskite, PPV silicate post-perovskite, Ca-PV Ca-perovskite \autocite{yosh10}. The shaded areas indicate the mantle 
@@ -445,27 +343,38 @@ under hydrostatic pressure \autocite{birc52}:
 \end{equation}
 with $H_T = C_p/g\alpha$ the temperature scale height of the liquid. This scale height represents the vertical distance over which a parcel of 
 liquid must be moved in order to change its temperature (by adiabatic 
-expansion or compression) by a factor $e$ \autocite{jamc80}. 
+expansion or compression) by a factor $e$ \autocite{jamc80,kilv10}: 
+\begin{align*}
+    T_s = T_{surf}e^{(d-z)/H_T}
+\end{align*}
 
-
-\textcite{jamc80} argues that for most liquids, $\Gamma$ is approximately constant and of order $1$, thus Eq.~\ref{eq:adams-williamson} may
-be integrated over $z$ to find \textcolor{green}{important to talk about direction of z, and add temperature reference profile next to density profile}
+\textcite{jamc80} argue that for most liquids, $\Gamma$ is approximately constant and of order $1$, thus Eq.~\ref{eq:adams-williamson} may
+be integrated over $z$ to find 
 \begin{equation} \label{eq:15}
-    \rho_r(z)= \rho_0 e^{(d-z)/H_T \Gamma}
+    \rho_r(z)= \rho_0 e^{(d-z)/H_T \Gamma} 
 \end{equation}
-where $\rho_0 = \rho_r(z=d)$ is the reference density value at the surface and $H_T$ is the temperature scale height of the liquid \autocite{jamc80}.
+
+vertical coordinate $z$ increases upwards, so that $z=d$ is the top of the model domain and $\rho_0 = \rho_r(z=d)$ is the reference density 
+value at the surface \autocite{jamc80}.
 
 Plugging Eq.~\eqref{eq:15} into Eq.~\eqref{eq:eq_state} gives the (linearized equation) of state
 \begin{equation} \label{eq:full_eq_state}
     \rho(T,P) = \rho_0 e^{(d-z)/H_T \Gamma}[1-\alpha (T-T_s)+K_T^{-1}(P-P_H)]
 \end{equation}
 
-\textcolor{green}{add plots of different reference profiles for BA, EBA, ALA, TALA}
+\begin{figure}[!tbp]
+  \centering
+  \subfloat[]{\includegraphics[width=0.5\textwidth]{Tbar_combined_TALA.pdf}}
+  \hfill
+  \subfloat[]{\includegraphics[width=0.5\textwidth]{rhobar_combined_TALA.pdf}}
+  \caption{The Adams-Williamson reference profiles for (a) temperature and (b) density.}
+\end{figure}
+
 
 
 
 %==============================================================================
-\section{Dimensionless variables}
+\section{Dimensionless variables} \label{section:dimensionless}
 \begin{table}[ht] 
     %\renewcommand{\arraystretch}{1.8}   % taller rows
     %\setlength{\tabcolsep}{12pt}        % wider column gaps
@@ -902,7 +811,7 @@ Describe: free-slip and no slip, box model, rigid lid (?). Tsurf, dT.
 
 \section{List of all approximations and assumptions}
 \section{Tables: symbols, characteristic values}
-\section{Glossary}
+\section{Glossary} \label{section:glossary}
 
 %=========================================
 \clearpage
@@ -920,7 +829,7 @@ whereas $u_i \pdv{} {x_i}$ are the spatial derivatives, which capture the change
 through a spatially varying field. For example, a fluid elements temperature can change in time, and when it is transported into a colder region.  
 
 %-------------------------------------
-\subsection{Stress tensor} \label{stress_tensor}
+\subsection{Stress tensor} \label{section:stress_tensor}
 There are many different ways to write the dissipation term in the energy equation (Eq.~\eqref{eq:energy_jamc}). To understand these varying notations, 
 we present an overview of different tensor notations and operations below. 
 
