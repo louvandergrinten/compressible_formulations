@@ -34,9 +34,8 @@
 \tableofcontents
 \newpage
 
-\section{Introduction and problem statement}
-
-\begin{figure}
+\section{Introduction}
+\begin{figure}[h]
     \begin{minipage}[c]{0.5\textwidth}
         \includegraphics[width=\linewidth]{earth_cross.jpg}
     \end{minipage}\hfill
@@ -45,13 +44,6 @@
         \label{fig:earth}
     \end{minipage}
 \end{figure}
-% \begin{figure}
-%     \includegraphics[width=0.5\textwidth, left]{earth_cross.jpg}
-%     \caption{Schematic cross section through the Earth outlining differences in composition (left) and rheology (right) between layers.
-%      Not to scale. From \textcite{pasc20}}\label{fig:earth}
-% \end{figure}
-
-
 The Earth’s mantle, though composed of solid rock, flows over geological timescales in a slow, convective motion. 
 This phenomenon governs the planet’s thermal evolution and is intimately linked to the movements of the tectonic plates at the Earth’s surfaces, 
 and thus with many associated geological processes. 
@@ -74,16 +66,16 @@ Our focus, however, is on the numerical models one uses to study the convection 
 By considering the solid mantle as a highly viscous fluid, its deformation can be described using the compressible Navier-Stokes 
 equations \autocite{gada20}. 
 They should, however, be significantly simplified, since the Navier-Stokes equations describe processes that operate on vastly different timescales; the timescale for the propagation 
-of sound waves is extremely small compared to those of mantle convection \cite{rica07,glat88}. 
+of sound waves is extremely small compared to those of mantle convection \autocite{rica07,glat88}. 
 Using the full equations would pose significant numerical challenges, and poor constraints on the material behaviour of the Earth’s mantle and the numerical model itself often introduce larger
 errors than the ones produced by approximating the governing equations. 
 Hence, many previous studies drop compressibility from the equations altogether to arrive at what is commonly known as the Boussinesq Approximation (BA) or the Extended Boussinesq Approximation (EBA). 
-These approximations utilize a reference density profile that is constant in depth, and deviations from it are only deemed relevant in the buoyancy term in the momentum conservation equation (ref equation) equation. 
+These approximations utilize a reference density profile that is constant in depth, and deviations from it are only deemed relevant in the buoyancy term in the momentum conservation equation \eqref{eq:momentum_jamc}. 
 Although the (E)BA is considerably simpler to implement numerically, it ignores the roughly 60% increase in density caused by the enormous pressures in the mantle, which results in a physically unintuitive model.
-Since the applications of geodynamic modelling have become considerably more complex \cite{rica07}, knowledge of material behaviour has improved \cite{lezh08} and numerical codes have reached an accuracy that the error 
-introduced by the simplified conservation equations might no longer be negligible \cite{gada20}, using less rigorous approximations may yield more realistic results. 
+Since the applications of geodynamic modelling have become considerably more complex \autocite{rica07}, knowledge of material behaviour has improved \autocite{lezh08} and numerical codes have reached an accuracy that the error 
+introduced by the simplified conservation equations might no longer be negligible \autocite{gada20}, using less rigorous approximations may yield more realistic results. 
 Common approximations used in compressible models of mantle convection are the Anelastic Liquid Approximation (ALA) and the Truncated Anelastic Liquid Approximation (TALA), first derived by \textcite{jamc80} \textcolor{green}{add other articles gas anelastic approx}.
-These approximations assume a reference density profile that is constant in time but varies with depth. The term ‘anelastic’ derives from the approximation’s neglect of elastic (seismic) waves (\cite{rica07}), while ‘liquid’ 
+These approximations assume a reference density profile that is constant in time but varies with depth. The term ‘anelastic’ derives from the approximation’s neglect of elastic (seismic) waves \autocite{rica07}, while ‘liquid’ 
 emphasizes that the temperature-induced density changes are small compared to those in a gas. 
 Taking compressibility into account opens possibilities for incorporating a multitude of geological phenomena into the model, such as density changes associated with solid-state phase transitions, chemical heterogeneity, and melting. 
 Especially when applying these models on the hot Hadean mantle of the early Earth, where solid-state phase transitions and melting in the mantle possibly influence (proto)crustal development, large density contrasts must be accurately 
@@ -344,18 +336,18 @@ under hydrostatic pressure \autocite{birc52}:
 with $H_T = C_p/g\alpha$ the temperature scale height of the liquid. This scale height represents the vertical distance over which a parcel of 
 liquid must be moved in order to change its temperature (by adiabatic 
 expansion or compression) by a factor $e$ \autocite{jamc80,kilv10}: 
-\begin{align*}
+\begin{align} \label{eq:T_ref}
     T_s = T_{surf}e^{(d-z)/H_T}
-\end{align*}
+\end{align}
 
 \textcite{jamc80} argue that for most liquids, $\Gamma$ is approximately constant and of order $1$, thus Eq.~\ref{eq:adams-williamson} may
 be integrated over $z$ to find 
-\begin{equation} \label{eq:15}
+\begin{equation} \label{eq:rho_ref}
     \rho_r(z)= \rho_0 e^{(d-z)/H_T \Gamma} 
 \end{equation}
 
 vertical coordinate $z$ increases upwards, so that $z=d$ is the top of the model domain and $\rho_0 = \rho_r(z=d)$ is the reference density 
-value at the surface \autocite{jamc80}.
+value at the surface \autocite{jamc80}. Both Eq.~\eqref{eq:T_ref} and Eq.~\eqref{eq:rho_ref} are shown in Figure \ref{fig:ref_profiles}. 
 
 Plugging Eq.~\eqref{eq:15} into Eq.~\eqref{eq:eq_state} gives the (linearized equation) of state
 \begin{equation} \label{eq:full_eq_state}
@@ -367,7 +359,7 @@ Plugging Eq.~\eqref{eq:15} into Eq.~\eqref{eq:eq_state} gives the (linearized eq
   \subfloat[]{\includegraphics[width=0.5\textwidth]{Tbar_combined_TALA.pdf}}
   \hfill
   \subfloat[]{\includegraphics[width=0.5\textwidth]{rhobar_combined_TALA.pdf}}
-  \caption{The Adams-Williamson reference profiles for (a) temperature and (b) density.}
+  \caption{The Adams-Williamson reference profiles for (a) temperature and (b) density.}\label{fig:ref_profiles}
 \end{figure}
 
 
@@ -436,7 +428,7 @@ Plugging Eq.~\eqref{eq:15} into Eq.~\eqref{eq:eq_state} gives the (linearized eq
     \end{tabular}
 \end{table}
 
-\subsection{Intro to scaling}
+\subsection{Introduction to scaling}
 The governing equations as presented in Sections \ref{section:general_eq} and \ref{section:eq_state} are in their dimensional from. In order 
 to easily perform the simplification of these equations in section \ref{section:ALA}, scaling factors must be introduced to nondimensionalize them. 
 Dividing the dimensional variables by their respective scaling factor results in the dimensionless (primed) variables in Table \ref{table:variables}. 
