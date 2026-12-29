@@ -18,7 +18,8 @@
 \usepackage{siunitx} %%NOTE: CONFLICT WITH PHYSICS WITH \QTY MACRO
 \usepackage{float}
 \usepackage{titlesec}
-\usepackage{microtype}
+\usepackage[expansion=false]{microtype}
+
 
 \newcommand{\spacedcaps}[1]{\textls[200]{\MakeUppercase{#1}}}
 
@@ -748,7 +749,7 @@ which is the format used by \textcite{scto01} and \textcite{lezh08}.
 
 \section{Numerics} \label{section:numerics}
 \subsection{Description of the numerical model}
-The final formulations of Section \ref{section:theory}, namely the approximate mass, momentum and energy conservation equations, 
+The final dimensional \textcolor{green}{add dimensional equations in previous section} formulations of Section \ref{section:theory}, namely the approximate mass, momentum and energy conservation equations, 
 present a system of mixed formulation --- that is, both velocity and pressure are separate unknowns. In order to solve such a set of equations, 
 the equations must be discretised spatially as well as temporally, and solved numerically with initial and boundary conditions. For a detailed 
 discription of the fundamentals of computational geodyanmics, we refer to \textcite{vacp22}. 
@@ -799,7 +800,7 @@ element. These are then assembled into the matrix $\mathcal{A}$ and vector $\vec
 fields. 
 
 \subsection{Experiment setup (boundary- and initial conditions)}
-The domain is $L_x = L_y = 3000 km$. Free-slip boundary conditions are imposed on all four sides of the box --- for a free-slip boundary condition, there is no 
+The domain is $L_x = L_y = \SI{3000}{\km}$. Free-slip boundary conditions are imposed on all four sides of the box --- for a free-slip boundary condition, there is no 
 velocity component normal to the boundary 
 and there are no stresses acting parallel to the boundary \autocite{vacp22}. This results in material flowing freely along the boundary. 
 
@@ -808,16 +809,95 @@ Initial conditions are required for solving time-dependent equations. In our cas
 an initial temperature perturbation destributed throughout the mantle. Thus, the initial temperature is given by: 
 
 \begin{align*}
-    T(x,y) = \left[\frac{L_y-L}{L} - 0.01\cos\left(\frac{\pi x}{L_x}\right)\sin\left(\frac{\pi y}{L_y}\right)\right]\Delta T + T_{surf}
+    T(x,y) = \left[\frac{L_y-y}{L_y} - 0.01\cos\left(\frac{\pi x}{L_x}\right)\sin\left(\frac{\pi y}{L_y}\right)\right]\Delta T + T_{surf}
 \end{align*}
-with $\Delta T = ???$ and $T_{surf} = \SI{273.15}{\kelvin}$ is the temperature at the top of the box. The temperature at the bottom is set to $T_{surf} + \Delta T$. 
+with $\Delta T = \SI{3000}{\kelvin}$ and $T_{surf} = \SI{273.15}{\kelvin}$ is the temperature at the top of the box. The temperature at the bottom is set to $T_{surf} + \Delta T$. 
+We also set $\rho_0 = \SI{4000}{\kilogram\per\cubic\meter}$, $\alpha_0 = \SI{3.125e-5}{\per\kelvin}$, $\kappa = \SI{1e-6}{\square\meter\per\second}$, $|g|= \SI{10}{\meter\per\square\second}$ and $\Gamma = 1$.
 
-
+We keep the heat conductivity $C_p$ and the viscosity $\eta$ as input parameters to vary the Rayleigh number $Ra$ and the dissipation number $Di$, as shown in Table \ref{table:heatcapa} and \ref{table:viscosity}. 
+Since we use the dimensional equations in our model, we must nondimensionalize the output to compare our results to the results of other authors. We perform this nondimensionalization with the same 
+scaling factors as in Section \ref{section:dimensionless} (see Table \ref{table:normalizing_qt}). 
+\begin{table}[H]
+    \begin{minipage}[t]{0.48\linewidth}
+        \centering
+        \caption{Varying specific heat capacity and resulting dissipation number. From \textcite{lee13}}. 
+        \label{table:heatcapa}
+        \begin{tabular}{>{$}l<{$} >{$}l<{$}}
+            \toprule
+            C_p\ (\si{\joule\per\kilogram\per\kelvin}) & Di \\
+            \midrule
+            1250 & 0.25 \\
+            625 & 0.50 \\
+            312.5 & 1.00 \\
+            208.3 & 1.50 \\
+            156.3 & 2.00 \\
+            \bottomrule
+        \end{tabular}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\linewidth}
+        \centering
+        \caption{Varying dynamic viscosity and resulting Rayleigh number. From \textcite{lee13}}
+        \label{table:viscosity}
+        \begin{tabular}{>{$}l<{$} >{$}l<{$}}
+            \toprule
+            \eta\ (\si{\pascal\second}) & Ra \\
+            \midrule
+            \num{3.75e23} & \num{1e4} \\
+            \num{3.75e22} & \num{1e5} \\
+            \num{3.75e21} & \num{1e6} \\
+            \bottomrule
+        \end{tabular}
+    \end{minipage}
+\end{table}
 
 \subsection{Measurements}
+The following measurements are carried out each timestep: 
+the root mean square velocity: 
+\begin{align*}
+    v_{rms} = \sqrt{\frac{1}{V}\int_{V}v^2dV}
+\end{align*}
+the average temperature: 
+\begin{align*}
+    <T> = \frac{1}{V}\int_{V}TdV
+\end{align*}
+the total mass: 
+\begin{align*}
+    M = \int_{V}\rho dV
+\end{align*}
+adiabatic heating: 
+\begin{align*}
+    AH = \int_{V}\alpha T \vec{v} \cdot \vec{\nabla}p dV
+\end{align*}
+the kinetic energy: 
+\begin{align*}
+    E_K = \int_V \frac{1}{2} \rho v^2 dV
+\end{align*}
+the work done against gravity: 
+\begin{align*}
+    <W> = -\int_V \rho g_y v dV 
+\end{align*}
+the total viscous dissipation: 
+\begin{align*}
+    <\Phi> = \int \Phi dV = \frac{1}{V} \int 2\eta \dot{\varepsilon}:\dot{\varepsilon}dV
+\end{align*}
+the gravitational potential energy: 
+\begin{align*}
+    E_G = \int_V \rho g_y (L_y-y)dV
+\end{align*}
+the total internal energy: 
+\begin{align*}
+    E_T = \int_V \rho C_p T dV
+\end{align*}
+and the Nusselt number (see Section \ref{section:dimensionless_numbers}): 
+\begin{align*}
+    Nu = -\frac{1}{L_x}\frac{1}{\Delta T} \int_{0}^{L_x} \pdv{T(x, y=L_y)}{y}dx
+\end{align*}
 
 \section{Model visualization}
-\subsection{Average temperature profile}
+average temperature profile + reference state
+
+velocity field + temp field 
 \section{Results} \label{section:results}
 \section{Discussion} \label{section:discussion}
 \subsection{Discussion of results}
@@ -831,7 +911,20 @@ increasing evidence of such anisotropy in many regions of the Earth's interior \
 on the orientation of the stress relative to the orientation of the anisotropy, assuming an isotropic viscosity may have significant implication for mantle flow
  in the model.
 Accordingly, incorporating the mechanical and viscous anisotropy that develops during mantle flow into the model may be essential for modelling the flow accurately 
-\autocite{leha08,leha11}.
+\autocite{leha08,leha11,tack96}.
+
+Further research ideas: 
+\begin{itemize}
+    \item Finite Prandtl (\cite{glat88} gives sources)
+	\item Phase transitions \cite{itki94} and effects of changes in viscosity with mineralogical composition \cite{tack96}
+	\item Different types of geometry (cartesian, cylindrical, spherical)
+	\item Depth dependence of thermal expansivity and heat capacity \cite{itki94}
+	\item Application to earths core \cite{anjs05}
+	\item More modern numerical methods (mesh refinement) \cite{mamo11}
+	\item Effects of strongly variable viscosity on three-dimensional compressible convection in planetary mantles \cite{tack96}
+	\item Different approximations that don’t use reference profile like \cite{gada20}
+\end{itemize}
+
 
 \section{Conclusion}
 
@@ -976,7 +1069,7 @@ and
 \end{pmatrix}
 \end{align*}
 where we used that $\bm{\tau}$ is a symmetric tensor and thus $\tau_{ij} = \tau_{ji}$.  
-The : is called the double contraction operator or the double dot products. For two second-order tensors (matrices), the double contraction yields a 
+The : is called the double contraction operator or the double dot product. For two second-order tensors (matrices), the double contraction yields a 
 scalar by summing over 
 two pairs of indices. 
 \section{Glossary}

@@ -1,0 +1,2587 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{bada18}{online}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=a0f0b53f384514b9aaf851c53fe69930}{%
+           family={Bangerth},
+           familyi={B\bibinitperiod},
+           given={Wolfgang},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ef0b42542de936f8ac473f4136f10ed}{%
+           family={Dannberg},
+           familyi={D\bibinitperiod},
+           given={Juliane},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77fee5b907fa3beddfc9a51c57642c7e}{%
+           family={Fraters},
+           familyi={F\bibinitperiod},
+           given={Menno},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d555904deb20417b835f1c082e142130}{%
+           family={Gassmöller},
+           familyi={G\bibinitperiod},
+           given={Rene},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d777a4faa21054b27c45e6f1e939464f}{%
+           family={Glerum},
+           familyi={G\bibinitperiod},
+           given={Anne},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=456600e9e664a7c39fced202ebc3279b}{%
+           family={Heister},
+           familyi={H\bibinitperiod},
+           given={Timo},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {figshare}%
+      }
+      \strng{namehash}{a068e7da09c6af48cf1b4c1d8d2f71cd}
+      \strng{fullhash}{e72793af069ef3468644a69a793c86e8}
+      \strng{fullhashraw}{e72793af069ef3468644a69a793c86e8}
+      \strng{bibnamehash}{e72793af069ef3468644a69a793c86e8}
+      \strng{authorbibnamehash}{e72793af069ef3468644a69a793c86e8}
+      \strng{authornamehash}{a068e7da09c6af48cf1b4c1d8d2f71cd}
+      \strng{authorfullhash}{e72793af069ef3468644a69a793c86e8}
+      \strng{authorfullhashraw}{e72793af069ef3468644a69a793c86e8}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{ASPECT}: Advanced Solver for Planetary Evolution, Convection, and Tectonics, User Manual}
+      \field{year}{2018}
+      \verb{doi}
+      \verb 10.6084/m9.figshare.4865333.v13
+      \endverb
+    \endentry
+    \entry{batc53}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c9981a4cb1fa67e9638e3e167ac5cb2b}{%
+           family={Batchelor},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi K.},
+           giveni={G\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{fullhash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{fullhashraw}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{bibnamehash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{authorbibnamehash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{authornamehash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{authorfullhash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{authorfullhashraw}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Quarterly Journal of the Royal Meteorological Society}
+      \field{number}{340}
+      \field{shortjournal}{Q. J. R. Meteorol. Soc.}
+      \field{title}{The Conditions for Dynamical Similarity of Motions of a Frictionless Perfect-Gas Atmosphere}
+      \field{volume}{79}
+      \field{year}{1953}
+      \field{dateera}{ce}
+      \field{pages}{224\bibrangedash 235}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1002/qj.49707934004
+      \endverb
+    \endentry
+    \entry{berc15}{book}{}{}
+      \name{editor}{1}{}{%
+        {{un=0,uniquepart=base,hash=64bfde518ba8f8a2610f394211a1db7c}{%
+           family={Bercovici},
+           familyi={B\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{fullhash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{fullhashraw}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{bibnamehash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{editorbibnamehash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{editornamehash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{editorfullhash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{editorfullhashraw}{64bfde518ba8f8a2610f394211a1db7c}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{isbn}{9780444538031}
+      \field{maintitle}{Treatise on Geophysics}
+      \field{note}{Volume editor; general editor: Gerald Schubert}
+      \field{title}{Mantle Dynamics}
+      \field{volume}{7}
+      \field{year}{2015}
+    \endentry
+    \entry{birc52}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0319e0f300c56f3709e7d411078fbbc5}{%
+           family={Birch},
+           familyi={B\bibinitperiod},
+           given={Francis},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{fullhash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{fullhashraw}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{bibnamehash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{authorbibnamehash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{authornamehash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{authorfullhash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{authorfullhashraw}{0319e0f300c56f3709e7d411078fbbc5}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{2}
+      \field{title}{Elasticity and constitution of the Earth's interior}
+      \field{volume}{57}
+      \field{year}{1952}
+      \field{pages}{227\bibrangedash 286}
+      \range{pages}{60}
+      \verb{doi}
+      \verb 10.1029/JZ057i002p00227
+      \endverb
+    \endentry
+    \entry{cudu19}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=2af1a66bec9835def4960abbbfc3bb16}{%
+           family={Curbelo},
+           familyi={C\bibinitperiod},
+           given={Jezabel},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5d120daddd079c48aa6864f20d7e2254}{%
+           family={Duarte},
+           familyi={D\bibinitperiod},
+           given={Lucia},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dfd6d8152bb590e29f1c320a8be5525b}{%
+           family={Alboussière},
+           familyi={A\bibinitperiod},
+           given={Thierry},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d694e900de92ced342cc261f8eb52658}{%
+           family={Dubuffet},
+           familyi={D\bibinitperiod},
+           given={Fabien},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8805b818a07360101560c0466d1f468}{%
+           family={Labrosse},
+           familyi={L\bibinitperiod},
+           given={Stéphane},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3ffdf410eeb6edbe7c739e132b348881}{%
+           family={Ricard},
+           familyi={R\bibinitperiod},
+           given={Yanick},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{597486503d7ab637b92345abdf9b13ad}
+      \strng{fullhash}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{fullhashraw}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{bibnamehash}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{authorbibnamehash}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{authornamehash}{597486503d7ab637b92345abdf9b13ad}
+      \strng{authorfullhash}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{authorfullhashraw}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fluid Mechanics}
+      \field{title}{Numerical solutions of compressible convection with an infinite {P}randtl number: comparison of the anelastic and anelastic liquid models with the exact equations}
+      \field{volume}{873}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \field{pages}{646\bibrangedash 687}
+      \range{pages}{42}
+      \verb{doi}
+      \verb 10.1017/jfm.2019.420
+      \endverb
+    \endentry
+    \entry{dzan81}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9007802f041489ecbea9d54c700823f8}{%
+           family={Dziewonski},
+           familyi={D\bibinitperiod},
+           given={A.M.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e14a1cb6c315a143f3703f6e289ce02}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={D.L.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{fullhash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{fullhashraw}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{bibnamehash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{authorbibnamehash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{authornamehash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{authorfullhash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{authorfullhashraw}{df393df2d1511f1c974c6fb81f6cedc5}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physics of the Earth and Planetary Interiors}
+      \field{title}{{Preliminary reference Earth model}}
+      \field{volume}{25}
+      \field{year}{1981}
+      \field{pages}{297\bibrangedash 356}
+      \range{pages}{60}
+      \verb{doi}
+      \verb 10.1016/0031-9201(81)90046-7
+      \endverb
+    \endentry
+    \entry{fada17}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d733faa6147f6a7ac67155e72de00765}{%
+           family={Faccenda},
+           familyi={F\bibinitperiod},
+           given={Manuele},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31670dd77d37c3a077c688473e54f68c}{%
+           family={Dal\bibnamedelima Zilio},
+           familyi={D\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           given={Luca},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{fullhash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{fullhashraw}{6466ee20b16854a36128f9a1440ce643}
+      \strng{bibnamehash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{authorbibnamehash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{authornamehash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{authorfullhash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{authorfullhashraw}{6466ee20b16854a36128f9a1440ce643}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0024-4937}
+      \field{journaltitle}{Lithos}
+      \field{title}{The role of solid--solid phase transitions in mantle convection}
+      \field{volume}{268--271}
+      \field{year}{2017}
+      \field{pages}{198\bibrangedash 224}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1016/j.lithos.2016.11.007
+      \endverb
+    \endentry
+    \entry{gada20}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=d555904deb20417b835f1c082e142130}{%
+           family={Gassmöller},
+           familyi={G\bibinitperiod},
+           given={Rene},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ef0b42542de936f8ac473f4136f10ed}{%
+           family={Dannberg},
+           familyi={D\bibinitperiod},
+           given={Juliane},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a0f0b53f384514b9aaf851c53fe69930}{%
+           family={Bangerth},
+           familyi={B\bibinitperiod},
+           given={Wolfgang},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=456600e9e664a7c39fced202ebc3279b}{%
+           family={Heister},
+           familyi={H\bibinitperiod},
+           given={Timo},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7cb56021a419471b1ed62a2a8e5a8c84}{%
+           family={Myhill},
+           familyi={M\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d2468238771216f83de4aeab03c9574e}
+      \strng{fullhash}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{fullhashraw}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{bibnamehash}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{authorbibnamehash}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{authornamehash}{d2468238771216f83de4aeab03c9574e}
+      \strng{authorfullhash}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{authorfullhashraw}{7fe19e82c0fcf500c8ddc17484403039}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical Journal International}
+      \field{month}{2}
+      \field{number}{2}
+      \field{title}{On formulations of compressible mantle convection}
+      \field{volume}{221}
+      \field{year}{2020}
+      \field{pages}{1264\bibrangedash 1280}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1093/gji/ggaa078
+      \endverb
+    \endentry
+    \entry{glat88}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a17caf5d03d5011cc4778a243419a38b}{%
+           family={Glatzmaier},
+           familyi={G\bibinitperiod},
+           given={G.A.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{fullhash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{fullhashraw}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{bibnamehash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{authorbibnamehash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{authornamehash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{authorfullhash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{authorfullhashraw}{a17caf5d03d5011cc4778a243419a38b}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical \& Astrophysical Fluid Dynamics}
+      \field{title}{Numerical simulations of mantle convection: Time-dependent, three-dimensional, compressible, spherical shell}
+      \field{volume}{43}
+      \field{year}{1988}
+      \field{pages}{223\bibrangedash 264}
+      \range{pages}{42}
+      \verb{doi}
+      \verb 10.1080/03091928808213626
+      \endverb
+    \endentry
+    \entry{goug69}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e170ef94bf2f092d0629ea6a94bed2f6}{%
+           family={Gough},
+           familyi={G\bibinitperiod},
+           given={D.\bibnamedelimi O.},
+           giveni={D\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{fullhash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{fullhashraw}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{bibnamehash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{authorbibnamehash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{authornamehash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{authorfullhash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{authorfullhashraw}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Atmospheric Sciences}
+      \field{number}{3}
+      \field{shortjournal}{J. Atmos. Sci.}
+      \field{title}{The Anelastic Approximation for Thermal Convection}
+      \field{volume}{26}
+      \field{year}{1969}
+      \field{dateera}{ce}
+      \field{pages}{448\bibrangedash 456}
+      \range{pages}{9}
+    \endentry
+    \entry{itki94}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=99488f3d1d8f68de573fb84a7cfade63}{%
+           family={Ita},
+           familyi={I\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=253c655ee25a38205aa8562bbe227402}{%
+           family={King},
+           familyi={K\bibinitperiod},
+           given={S.D.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{fullhash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{fullhashraw}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{bibnamehash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{authorbibnamehash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{authornamehash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{authorfullhash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{authorfullhashraw}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{B8}
+      \field{title}{{Sensitivity of convection with an endothermic phase change to the form of governing equations, initial conditions, boundary conditions, and equation of state}}
+      \field{volume}{99}
+      \field{year}{1994}
+      \field{pages}{15\bibrangessep 919\bibrangedash 15\bibrangessep 938}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1029/94JB00852
+      \endverb
+    \endentry
+    \entry{jamc80}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9accd0fe963eae78af2cc4ba186dd8ef}{%
+           family={Jarvis},
+           familyi={J\bibinitperiod},
+           given={Gary\bibnamedelima T.},
+           giveni={G\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=677d9dc5be965c9ebe7b7cbdf44a5cb6}{%
+           family={Mckenzie},
+           familyi={M\bibinitperiod},
+           given={Dan\bibnamedelima P.},
+           giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{fullhash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{fullhashraw}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{bibnamehash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{authorbibnamehash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{authornamehash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{authorfullhash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{authorfullhashraw}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fluid Mechanics}
+      \field{number}{3}
+      \field{title}{Convection in a compressible fluid with infinite Prandtl number}
+      \field{volume}{96}
+      \field{year}{1980}
+      \field{pages}{515\bibrangedash 583}
+      \range{pages}{69}
+      \verb{doi}
+      \verb 10.1017/S002211208000225X
+      \endverb
+    \endentry
+    \entry{kilv10}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=085c4301641d010ed1eac74e9058f69a}{%
+           family={King},
+           familyi={K\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0d3fffd0614b59cbcc8f322cb2a4dae}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f7edd890016e7f3a77c8a74bd5241fa}{%
+           family={{van Keken}},
+           familyi={v\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e4959aa3a16df144e10dfd34db67356d}{%
+           family={Leng},
+           familyi={L\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3901697e067c630537961f99b6dce54c}{%
+           family={Zhong},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=add68a270b6f45b0ace0730e339d912e}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6224e5278ea3982b0dc759c7570bb25}{%
+           family={Tosi},
+           familyi={T\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe8809c9a085d6f57b954a0b3b080c02}{%
+           family={Kameyama},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{07943ae4c53404ee7883166260777606}
+      \strng{fullhash}{4b2a3e75999e3656208640439eacec81}
+      \strng{fullhashraw}{4b2a3e75999e3656208640439eacec81}
+      \strng{bibnamehash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authorbibnamehash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authornamehash}{07943ae4c53404ee7883166260777606}
+      \strng{authorfullhash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authorfullhashraw}{4b2a3e75999e3656208640439eacec81}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical Journal International}
+      \field{title}{{A community benchmark for 2D Cartesian compressible convection in the Earth's mantle}}
+      \field{volume}{180}
+      \field{year}{2010}
+      \field{pages}{73\bibrangedash 87}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1111/j.1365-246X.2009.04413.x
+      \endverb
+    \endentry
+    \entry{lee13}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=69f654c017d575bdd7c20dcee79a9365}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Changyeol},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{fullhash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{fullhashraw}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{bibnamehash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{authorbibnamehash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{authornamehash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{authorfullhash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{authorfullhashraw}{69f654c017d575bdd7c20dcee79a9365}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Geological Society of Korea}
+      \field{number}{2}
+      \field{title}{A Benchmark for 2-Dimensional Incompressible and Compressible Mantle Convection Using {COMSOL Multiphysics®}}
+      \field{titleaddon}{In {Korean}}
+      \field{volume}{49}
+      \field{year}{2013}
+      \field{pages}{245\bibrangedash 265}
+      \range{pages}{21}
+    \endentry
+    \entry{lezh08}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e4959aa3a16df144e10dfd34db67356d}{%
+           family={Leng},
+           familyi={L\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3901697e067c630537961f99b6dce54c}{%
+           family={Zhong},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{fullhash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{fullhashraw}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{bibnamehash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{authorbibnamehash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{authornamehash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{authorfullhash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{authorfullhashraw}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical Journal International}
+      \field{title}{Viscous heating, adiabatic heating and energetic consistency in compressible mantle convection}
+      \field{volume}{173}
+      \field{year}{2008}
+      \field{pages}{693\bibrangedash 702}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1111/j.1365-246X.2008.03745.x
+      \endverb
+    \endentry
+    \entry{leha08b}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bcfb836e3eb9074c643315c8c7bc0a1f}{%
+           family={Lev},
+           familyi={L\bibinitperiod},
+           given={Einat},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2689eb936c2868bfe06ebcf1d33e0e4}{%
+           family={Hager},
+           familyi={H\bibinitperiod},
+           given={Bradford\bibnamedelima H},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{bibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorbibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authornamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \field{extraname}{1}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geochemistry, Geophysics, Geosystems}
+      \field{number}{7}
+      \field{title}{Prediction of anisotropy from flow models: A comparison of three methods}
+      \field{volume}{9}
+      \field{year}{2008}
+      \verb{doi}
+      \verb 10.1029/2008GC002032
+      \endverb
+    \endentry
+    \entry{leha08}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bcfb836e3eb9074c643315c8c7bc0a1f}{%
+           family={Lev},
+           familyi={L\bibinitperiod},
+           given={Einat},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2689eb936c2868bfe06ebcf1d33e0e4}{%
+           family={Hager},
+           familyi={H\bibinitperiod},
+           given={Bradford\bibnamedelima H},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Blackwell Publishing Ltd Oxford, UK}%
+      }
+      \strng{namehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{bibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorbibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authornamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \field{extraname}{2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical Journal International}
+      \field{number}{3}
+      \field{title}{Rayleigh--Taylor instabilities with anisotropic lithospheric viscosity}
+      \field{volume}{173}
+      \field{year}{2008}
+      \field{pages}{806\bibrangedash 814}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1111/j.1365-246X.2008.03731.x
+      \endverb
+    \endentry
+    \entry{leha11}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bcfb836e3eb9074c643315c8c7bc0a1f}{%
+           family={Lev},
+           familyi={L\bibinitperiod},
+           given={Einat},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2689eb936c2868bfe06ebcf1d33e0e4}{%
+           family={Hager},
+           familyi={H\bibinitperiod},
+           given={Bradford\bibnamedelima H},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{bibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorbibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authornamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \field{extraname}{3}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geochemistry, Geophysics, Geosystems}
+      \field{number}{4}
+      \field{title}{Anisotropic viscosity changes subduction zone thermal structure}
+      \field{volume}{12}
+      \field{year}{2011}
+      \field{pages}{Q04009}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1029/2010GC003382
+      \endverb
+    \endentry
+    \entry{mcrw74}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1351fda63e5113aab7174e1f97999610}{%
+           family={McKenzie},
+           familyi={M\bibinitperiod},
+           given={Dan\bibnamedelima P},
+           giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cea497df28253ec2ac8b753b9146e797}{%
+           family={Roberts},
+           familyi={R\bibinitperiod},
+           given={Jean\bibnamedelima M},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f350e8cae10682279ab4e664b3f71235}{%
+           family={Weiss},
+           familyi={W\bibinitperiod},
+           given={Nigel\bibnamedelima O},
+           giveni={N\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cc7690af65944e2845ef3d2aad145a4e}
+      \strng{fullhash}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{fullhashraw}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{bibnamehash}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{authorbibnamehash}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{authornamehash}{cc7690af65944e2845ef3d2aad145a4e}
+      \strng{authorfullhash}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{authorfullhashraw}{98c56b6b3758a3a316d46f8f767ece0d}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fluid Mechanics}
+      \field{number}{3}
+      \field{title}{Convection in the Earth's mantle: towards a numerical simulation}
+      \field{volume}{62}
+      \field{year}{1974}
+      \field{pages}{465\bibrangedash 538}
+      \range{pages}{74}
+      \verb{doi}
+      \verb 10.1017/S0022112074000784
+      \endverb
+    \endentry
+    \entry{moso95}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ca24733f847ff212835f506923d2eda4}{%
+           family={Moresi},
+           familyi={M\bibinitperiod},
+           given={L.-N.},
+           giveni={L\bibinithyphendelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31d83f771c8bcbaec505ceba2f2acbb0}{%
+           family={Solomatov},
+           familyi={S\bibinitperiod},
+           given={V.\bibnamedelimi S.},
+           giveni={V\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{fullhash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{fullhashraw}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{bibnamehash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{authorbibnamehash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{authornamehash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{authorfullhash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{authorfullhashraw}{25d711f8133843658c4b36c92e1e70cb}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physics of Fluids}
+      \field{number}{9}
+      \field{title}{Numerical investigation of {2D} convection with extremely large viscosity variations}
+      \field{volume}{7}
+      \field{year}{1995}
+      \field{pages}{2154\bibrangedash 2162}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1063/1.868465
+      \endverb
+    \endentry
+    \entry{ogph62}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=46b2f76e3cd12580b89e7c29c1677886}{%
+           family={Ogura},
+           familyi={O\bibinitperiod},
+           given={Yoshimitsu},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=702e1ec621cb867d79548fbfb8fa6dd4}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Norman\bibnamedelima A.},
+           giveni={N\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f301517690bc8b338d0403c001bc4157}
+      \strng{fullhash}{f301517690bc8b338d0403c001bc4157}
+      \strng{fullhashraw}{f301517690bc8b338d0403c001bc4157}
+      \strng{bibnamehash}{f301517690bc8b338d0403c001bc4157}
+      \strng{authorbibnamehash}{f301517690bc8b338d0403c001bc4157}
+      \strng{authornamehash}{f301517690bc8b338d0403c001bc4157}
+      \strng{authorfullhash}{f301517690bc8b338d0403c001bc4157}
+      \strng{authorfullhashraw}{f301517690bc8b338d0403c001bc4157}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Atmospheric Sciences}
+      \field{number}{2}
+      \field{shortjournal}{J. Atmos. Sci.}
+      \field{title}{Scale Analysis of Deep and Shallow Convection in the Atmosphere}
+      \field{volume}{19}
+      \field{year}{1962}
+      \field{dateera}{ce}
+      \field{pages}{173\bibrangedash 179}
+      \range{pages}{7}
+    \endentry
+    \entry{pasc20}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=0b853146a2bcc9a6bbad56cfb602d37e}{%
+           family={Palin},
+           familyi={P\bibinitperiod},
+           given={Richard\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1181997fd60c0b2788a02ffab3ccaef9}{%
+           family={Santosh},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ec4ef22a5137d1bef21de4e18eb7e28b}{%
+           family={Cao},
+           familyi={C\bibinitperiod},
+           given={Wentao},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77b05c30a6022cdec755174d1ef3068d}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Shan-Shan},
+           giveni={S\bibinithyphendelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=97e06126fdee1ff7bad0450470ff8924}{%
+           family={Hernández-Uribe},
+           familyi={H\bibinithyphendelim U\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82031af88e9816115b0589fbcdeb68c1}{%
+           family={Parsons},
+           familyi={P\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9e3da969139be2cd75fa88f1971e62f9}
+      \strng{fullhash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{fullhashraw}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{bibnamehash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authorbibnamehash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authornamehash}{9e3da969139be2cd75fa88f1971e62f9}
+      \strng{authorfullhash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authorfullhashraw}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0012-8252}
+      \field{journaltitle}{Earth-Science Reviews}
+      \field{title}{Secular change and the onset of plate tectonics on Earth}
+      \field{volume}{207}
+      \field{year}{2020}
+      \field{pages}{103172}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.earscirev.2020.103172
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S001282522030218X
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S001282522030218X
+      \endverb
+    \endentry
+    \entry{rapp16}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7da93c287db72fc0d4dfc69cac78dc46}{%
+           family={Rapp},
+           familyi={R\bibinitperiod},
+           given={Bastian\bibnamedelima E.},
+           giveni={B\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {William Andrew}%
+      }
+      \strng{namehash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{fullhash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{fullhashraw}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{bibnamehash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{authorbibnamehash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{authornamehash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{authorfullhash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{authorfullhashraw}{7da93c287db72fc0d4dfc69cac78dc46}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Microfluidics: Modeling, Mechanics and Mathematics}
+      \field{chapter}{9}
+      \field{edition}{1}
+      \field{isbn}{978-1-4557-3141-1}
+      \field{title}{Fluids}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \field{pages}{243\bibrangedash 263}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1016/B978-1-4557-3141-1.50009-5
+      \endverb
+    \endentry
+    \entry{rica07}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3ffdf410eeb6edbe7c739e132b348881}{%
+           family={Ricard},
+           familyi={R\bibinitperiod},
+           given={Yanick},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=25918d1cab8e512937b266679862c91b}{%
+           family={Schubert},
+           familyi={S\bibinitperiod},
+           given={Gerald},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{fullhash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{fullhashraw}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{bibnamehash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{authorbibnamehash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{authornamehash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{authorfullhash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{authorfullhashraw}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{editorbibnamehash}{25918d1cab8e512937b266679862c91b}
+      \strng{editornamehash}{25918d1cab8e512937b266679862c91b}
+      \strng{editorfullhash}{25918d1cab8e512937b266679862c91b}
+      \strng{editorfullhashraw}{25918d1cab8e512937b266679862c91b}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booksubtitle}{Mantle Dynamics}
+      \field{booktitle}{Treatise on Geophysics}
+      \field{title}{Physics of Mantle Convection}
+      \field{volume}{7}
+      \field{year}{2007}
+      \field{dateera}{ce}
+      \field{pages}{31\bibrangedash 87}
+      \range{pages}{57}
+    \endentry
+    \entry{scto01}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=25918d1cab8e512937b266679862c91b}{%
+           family={Schubert},
+           familyi={S\bibinitperiod},
+           given={Gerald},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3547b4a3275f250f4f9270d32db9bb30}{%
+           family={Turcotte},
+           familyi={T\bibinitperiod},
+           given={Donald\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=674220001b9b3966d756680418ad3a56}{%
+           family={Olson},
+           familyi={O\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{82dd182ad8fd0746a8893160b2c2b24e}
+      \strng{fullhash}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{fullhashraw}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{bibnamehash}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{authorbibnamehash}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{authornamehash}{82dd182ad8fd0746a8893160b2c2b24e}
+      \strng{authorfullhash}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{authorfullhashraw}{d83668a6930d27b508a39ea425d52e9d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Mantle Convection in the Earth and Planets}
+      \field{year}{2001}
+    \endentry
+    \entry{sope90}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e7c3e2de5705e24801cc125656e94c49}{%
+           family={Solheim},
+           familyi={S\bibinitperiod},
+           given={LP},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f51873c65751d1c7126b579f42a22bd}{%
+           family={Peltier},
+           familyi={P\bibinitperiod},
+           given={WR},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{fullhash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{fullhashraw}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{bibnamehash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{authorbibnamehash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{authornamehash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{authorfullhash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{authorfullhashraw}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical \& Astrophysical Fluid Dynamics}
+      \field{number}{4}
+      \field{title}{Heat transfer and the onset of chaos in a spherical, axisymmetric, anelastic model of whole mantle convection}
+      \field{volume}{53}
+      \field{year}{1990}
+      \field{pages}{205\bibrangedash 255}
+      \range{pages}{51}
+    \endentry
+    \entry{vacp22}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=72405966aa1640c754aadb4cdaee3542}{%
+           family={Zelst},
+           familyi={Z\bibinitperiod},
+           given={Iris},
+           giveni={I\bibinitperiod},
+           givenun=0,
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=3d651121d9f7ab7e447009675aa749ae}{%
+           family={Crameri},
+           familyi={C\bibinitperiod},
+           given={Fabio},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=74898deb96bc0f3bd505b4c03f17c9a9}{%
+           family={Pusok},
+           familyi={P\bibinitperiod},
+           given={Adina\bibnamedelima E.},
+           giveni={A\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d777a4faa21054b27c45e6f1e939464f}{%
+           family={Glerum},
+           familyi={G\bibinitperiod},
+           given={Anne},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=01fd9d43189f336f7f5f74207037adae}{%
+           family={Dannberg},
+           familyi={D\bibinitperiod},
+           given={Julianne},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2fc561c57d20b31ae2f2ce3680c9f4f5}{%
+           family={Thieulot},
+           familyi={T\bibinitperiod},
+           given={Cedric},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{11dc851027e41aaca75e566cd09d4e61}
+      \strng{fullhash}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{fullhashraw}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{bibnamehash}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{authorbibnamehash}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{authornamehash}{11dc851027e41aaca75e566cd09d4e61}
+      \strng{authorfullhash}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{authorfullhashraw}{671c297e651eaba0d1e21478a6c409fb}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Solid Earth}
+      \field{title}{101 Geodynamic modelling: How to design, interpret, and communicate numerical studies of the solid Earth}
+      \field{volume}{13}
+      \field{year}{2022}
+      \field{pages}{583\bibrangedash 637}
+      \range{pages}{55}
+      \verb{doi}
+      \verb 10.5194/se-13-583-2022
+      \endverb
+    \endentry
+    \entry{yosh10}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4395fadadef09e6be1e21eccf07fdd04}{%
+           family={Yoshino},
+           familyi={Y\bibinitperiod},
+           given={Takashi},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{fullhash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{fullhashraw}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{bibnamehash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{authorbibnamehash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{authornamehash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{authorfullhash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{authorfullhashraw}{4395fadadef09e6be1e21eccf07fdd04}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1573-0956}
+      \field{journaltitle}{Surveys in Geophysics}
+      \field{month}{3}
+      \field{number}{2}
+      \field{title}{Laboratory Electrical Conductivity Measurement of Mantle Minerals}
+      \field{volume}{31}
+      \field{year}{2010}
+      \field{dateera}{ce}
+      \field{pages}{163\bibrangedash 206}
+      \range{pages}{44}
+      \verb{doi}
+      \verb 10.1007/s10712-009-9084-0
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{bada18}{online}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=a0f0b53f384514b9aaf851c53fe69930}{%
+           family={Bangerth},
+           familyi={B\bibinitperiod},
+           given={Wolfgang},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ef0b42542de936f8ac473f4136f10ed}{%
+           family={Dannberg},
+           familyi={D\bibinitperiod},
+           given={Juliane},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77fee5b907fa3beddfc9a51c57642c7e}{%
+           family={Fraters},
+           familyi={F\bibinitperiod},
+           given={Menno},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d555904deb20417b835f1c082e142130}{%
+           family={Gassmöller},
+           familyi={G\bibinitperiod},
+           given={Rene},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d777a4faa21054b27c45e6f1e939464f}{%
+           family={Glerum},
+           familyi={G\bibinitperiod},
+           given={Anne},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=456600e9e664a7c39fced202ebc3279b}{%
+           family={Heister},
+           familyi={H\bibinitperiod},
+           given={Timo},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {figshare}%
+      }
+      \strng{namehash}{a068e7da09c6af48cf1b4c1d8d2f71cd}
+      \strng{fullhash}{e72793af069ef3468644a69a793c86e8}
+      \strng{fullhashraw}{e72793af069ef3468644a69a793c86e8}
+      \strng{bibnamehash}{e72793af069ef3468644a69a793c86e8}
+      \strng{authorbibnamehash}{e72793af069ef3468644a69a793c86e8}
+      \strng{authornamehash}{a068e7da09c6af48cf1b4c1d8d2f71cd}
+      \strng{authorfullhash}{e72793af069ef3468644a69a793c86e8}
+      \strng{authorfullhashraw}{e72793af069ef3468644a69a793c86e8}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{ASPECT}: Advanced Solver for Planetary Evolution, Convection, and Tectonics, User Manual}
+      \field{year}{2018}
+      \verb{doi}
+      \verb 10.6084/m9.figshare.4865333.v13
+      \endverb
+    \endentry
+    \entry{batc53}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c9981a4cb1fa67e9638e3e167ac5cb2b}{%
+           family={Batchelor},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi K.},
+           giveni={G\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{fullhash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{fullhashraw}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{bibnamehash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{authorbibnamehash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{authornamehash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{authorfullhash}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \strng{authorfullhashraw}{c9981a4cb1fa67e9638e3e167ac5cb2b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Quarterly Journal of the Royal Meteorological Society}
+      \field{number}{340}
+      \field{shortjournal}{Q. J. R. Meteorol. Soc.}
+      \field{title}{The Conditions for Dynamical Similarity of Motions of a Frictionless Perfect-Gas Atmosphere}
+      \field{volume}{79}
+      \field{year}{1953}
+      \field{dateera}{ce}
+      \field{pages}{224\bibrangedash 235}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1002/qj.49707934004
+      \endverb
+    \endentry
+    \entry{berc15}{book}{}{}
+      \name{editor}{1}{}{%
+        {{un=0,uniquepart=base,hash=64bfde518ba8f8a2610f394211a1db7c}{%
+           family={Bercovici},
+           familyi={B\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{fullhash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{fullhashraw}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{bibnamehash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{editorbibnamehash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{editornamehash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{editorfullhash}{64bfde518ba8f8a2610f394211a1db7c}
+      \strng{editorfullhashraw}{64bfde518ba8f8a2610f394211a1db7c}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{isbn}{9780444538031}
+      \field{maintitle}{Treatise on Geophysics}
+      \field{note}{Volume editor; general editor: Gerald Schubert}
+      \field{title}{Mantle Dynamics}
+      \field{volume}{7}
+      \field{year}{2015}
+    \endentry
+    \entry{birc52}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0319e0f300c56f3709e7d411078fbbc5}{%
+           family={Birch},
+           familyi={B\bibinitperiod},
+           given={Francis},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{fullhash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{fullhashraw}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{bibnamehash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{authorbibnamehash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{authornamehash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{authorfullhash}{0319e0f300c56f3709e7d411078fbbc5}
+      \strng{authorfullhashraw}{0319e0f300c56f3709e7d411078fbbc5}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{2}
+      \field{title}{Elasticity and constitution of the Earth's interior}
+      \field{volume}{57}
+      \field{year}{1952}
+      \field{pages}{227\bibrangedash 286}
+      \range{pages}{60}
+      \verb{doi}
+      \verb 10.1029/JZ057i002p00227
+      \endverb
+    \endentry
+    \entry{cudu19}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=2af1a66bec9835def4960abbbfc3bb16}{%
+           family={Curbelo},
+           familyi={C\bibinitperiod},
+           given={Jezabel},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5d120daddd079c48aa6864f20d7e2254}{%
+           family={Duarte},
+           familyi={D\bibinitperiod},
+           given={Lucia},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dfd6d8152bb590e29f1c320a8be5525b}{%
+           family={Alboussière},
+           familyi={A\bibinitperiod},
+           given={Thierry},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d694e900de92ced342cc261f8eb52658}{%
+           family={Dubuffet},
+           familyi={D\bibinitperiod},
+           given={Fabien},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8805b818a07360101560c0466d1f468}{%
+           family={Labrosse},
+           familyi={L\bibinitperiod},
+           given={Stéphane},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3ffdf410eeb6edbe7c739e132b348881}{%
+           family={Ricard},
+           familyi={R\bibinitperiod},
+           given={Yanick},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{597486503d7ab637b92345abdf9b13ad}
+      \strng{fullhash}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{fullhashraw}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{bibnamehash}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{authorbibnamehash}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{authornamehash}{597486503d7ab637b92345abdf9b13ad}
+      \strng{authorfullhash}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \strng{authorfullhashraw}{b4411f8abffb2a3e48f72b16c95c1ade}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fluid Mechanics}
+      \field{title}{Numerical solutions of compressible convection with an infinite {P}randtl number: comparison of the anelastic and anelastic liquid models with the exact equations}
+      \field{volume}{873}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \field{pages}{646\bibrangedash 687}
+      \range{pages}{42}
+      \verb{doi}
+      \verb 10.1017/jfm.2019.420
+      \endverb
+    \endentry
+    \entry{dzan81}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9007802f041489ecbea9d54c700823f8}{%
+           family={Dziewonski},
+           familyi={D\bibinitperiod},
+           given={A.M.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e14a1cb6c315a143f3703f6e289ce02}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={D.L.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{fullhash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{fullhashraw}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{bibnamehash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{authorbibnamehash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{authornamehash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{authorfullhash}{df393df2d1511f1c974c6fb81f6cedc5}
+      \strng{authorfullhashraw}{df393df2d1511f1c974c6fb81f6cedc5}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physics of the Earth and Planetary Interiors}
+      \field{title}{{Preliminary reference Earth model}}
+      \field{volume}{25}
+      \field{year}{1981}
+      \field{pages}{297\bibrangedash 356}
+      \range{pages}{60}
+      \verb{doi}
+      \verb 10.1016/0031-9201(81)90046-7
+      \endverb
+    \endentry
+    \entry{fada17}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d733faa6147f6a7ac67155e72de00765}{%
+           family={Faccenda},
+           familyi={F\bibinitperiod},
+           given={Manuele},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31670dd77d37c3a077c688473e54f68c}{%
+           family={Dal\bibnamedelima Zilio},
+           familyi={D\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           given={Luca},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{fullhash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{fullhashraw}{6466ee20b16854a36128f9a1440ce643}
+      \strng{bibnamehash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{authorbibnamehash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{authornamehash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{authorfullhash}{6466ee20b16854a36128f9a1440ce643}
+      \strng{authorfullhashraw}{6466ee20b16854a36128f9a1440ce643}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0024-4937}
+      \field{journaltitle}{Lithos}
+      \field{title}{The role of solid--solid phase transitions in mantle convection}
+      \field{volume}{268--271}
+      \field{year}{2017}
+      \field{pages}{198\bibrangedash 224}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1016/j.lithos.2016.11.007
+      \endverb
+    \endentry
+    \entry{gada20}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=d555904deb20417b835f1c082e142130}{%
+           family={Gassmöller},
+           familyi={G\bibinitperiod},
+           given={Rene},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ef0b42542de936f8ac473f4136f10ed}{%
+           family={Dannberg},
+           familyi={D\bibinitperiod},
+           given={Juliane},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a0f0b53f384514b9aaf851c53fe69930}{%
+           family={Bangerth},
+           familyi={B\bibinitperiod},
+           given={Wolfgang},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=456600e9e664a7c39fced202ebc3279b}{%
+           family={Heister},
+           familyi={H\bibinitperiod},
+           given={Timo},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7cb56021a419471b1ed62a2a8e5a8c84}{%
+           family={Myhill},
+           familyi={M\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d2468238771216f83de4aeab03c9574e}
+      \strng{fullhash}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{fullhashraw}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{bibnamehash}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{authorbibnamehash}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{authornamehash}{d2468238771216f83de4aeab03c9574e}
+      \strng{authorfullhash}{7fe19e82c0fcf500c8ddc17484403039}
+      \strng{authorfullhashraw}{7fe19e82c0fcf500c8ddc17484403039}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical Journal International}
+      \field{month}{2}
+      \field{number}{2}
+      \field{title}{On formulations of compressible mantle convection}
+      \field{volume}{221}
+      \field{year}{2020}
+      \field{pages}{1264\bibrangedash 1280}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1093/gji/ggaa078
+      \endverb
+    \endentry
+    \entry{glat88}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a17caf5d03d5011cc4778a243419a38b}{%
+           family={Glatzmaier},
+           familyi={G\bibinitperiod},
+           given={G.A.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{fullhash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{fullhashraw}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{bibnamehash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{authorbibnamehash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{authornamehash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{authorfullhash}{a17caf5d03d5011cc4778a243419a38b}
+      \strng{authorfullhashraw}{a17caf5d03d5011cc4778a243419a38b}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical \& Astrophysical Fluid Dynamics}
+      \field{title}{Numerical simulations of mantle convection: Time-dependent, three-dimensional, compressible, spherical shell}
+      \field{volume}{43}
+      \field{year}{1988}
+      \field{pages}{223\bibrangedash 264}
+      \range{pages}{42}
+      \verb{doi}
+      \verb 10.1080/03091928808213626
+      \endverb
+    \endentry
+    \entry{goug69}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e170ef94bf2f092d0629ea6a94bed2f6}{%
+           family={Gough},
+           familyi={G\bibinitperiod},
+           given={D.\bibnamedelimi O.},
+           giveni={D\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{fullhash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{fullhashraw}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{bibnamehash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{authorbibnamehash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{authornamehash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{authorfullhash}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \strng{authorfullhashraw}{e170ef94bf2f092d0629ea6a94bed2f6}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Atmospheric Sciences}
+      \field{number}{3}
+      \field{shortjournal}{J. Atmos. Sci.}
+      \field{title}{The Anelastic Approximation for Thermal Convection}
+      \field{volume}{26}
+      \field{year}{1969}
+      \field{dateera}{ce}
+      \field{pages}{448\bibrangedash 456}
+      \range{pages}{9}
+    \endentry
+    \entry{itki94}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=99488f3d1d8f68de573fb84a7cfade63}{%
+           family={Ita},
+           familyi={I\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=253c655ee25a38205aa8562bbe227402}{%
+           family={King},
+           familyi={K\bibinitperiod},
+           given={S.D.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{fullhash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{fullhashraw}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{bibnamehash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{authorbibnamehash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{authornamehash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{authorfullhash}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \strng{authorfullhashraw}{e2a4f6add4751c81ea68b29d1c676bfb}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{B8}
+      \field{title}{{Sensitivity of convection with an endothermic phase change to the form of governing equations, initial conditions, boundary conditions, and equation of state}}
+      \field{volume}{99}
+      \field{year}{1994}
+      \field{pages}{15\bibrangessep 919\bibrangedash 15\bibrangessep 938}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1029/94JB00852
+      \endverb
+    \endentry
+    \entry{jamc80}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9accd0fe963eae78af2cc4ba186dd8ef}{%
+           family={Jarvis},
+           familyi={J\bibinitperiod},
+           given={Gary\bibnamedelima T.},
+           giveni={G\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=677d9dc5be965c9ebe7b7cbdf44a5cb6}{%
+           family={Mckenzie},
+           familyi={M\bibinitperiod},
+           given={Dan\bibnamedelima P.},
+           giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{fullhash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{fullhashraw}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{bibnamehash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{authorbibnamehash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{authornamehash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{authorfullhash}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \strng{authorfullhashraw}{49a7cc548e427f5b2bb80f9aae2a5493}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fluid Mechanics}
+      \field{number}{3}
+      \field{title}{Convection in a compressible fluid with infinite Prandtl number}
+      \field{volume}{96}
+      \field{year}{1980}
+      \field{pages}{515\bibrangedash 583}
+      \range{pages}{69}
+      \verb{doi}
+      \verb 10.1017/S002211208000225X
+      \endverb
+    \endentry
+    \entry{kilv10}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=085c4301641d010ed1eac74e9058f69a}{%
+           family={King},
+           familyi={K\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0d3fffd0614b59cbcc8f322cb2a4dae}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f7edd890016e7f3a77c8a74bd5241fa}{%
+           family={{van Keken}},
+           familyi={v\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e4959aa3a16df144e10dfd34db67356d}{%
+           family={Leng},
+           familyi={L\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3901697e067c630537961f99b6dce54c}{%
+           family={Zhong},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=add68a270b6f45b0ace0730e339d912e}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6224e5278ea3982b0dc759c7570bb25}{%
+           family={Tosi},
+           familyi={T\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe8809c9a085d6f57b954a0b3b080c02}{%
+           family={Kameyama},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{07943ae4c53404ee7883166260777606}
+      \strng{fullhash}{4b2a3e75999e3656208640439eacec81}
+      \strng{fullhashraw}{4b2a3e75999e3656208640439eacec81}
+      \strng{bibnamehash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authorbibnamehash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authornamehash}{07943ae4c53404ee7883166260777606}
+      \strng{authorfullhash}{4b2a3e75999e3656208640439eacec81}
+      \strng{authorfullhashraw}{4b2a3e75999e3656208640439eacec81}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical Journal International}
+      \field{title}{{A community benchmark for 2D Cartesian compressible convection in the Earth's mantle}}
+      \field{volume}{180}
+      \field{year}{2010}
+      \field{pages}{73\bibrangedash 87}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1111/j.1365-246X.2009.04413.x
+      \endverb
+    \endentry
+    \entry{lee13}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=69f654c017d575bdd7c20dcee79a9365}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Changyeol},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{fullhash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{fullhashraw}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{bibnamehash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{authorbibnamehash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{authornamehash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{authorfullhash}{69f654c017d575bdd7c20dcee79a9365}
+      \strng{authorfullhashraw}{69f654c017d575bdd7c20dcee79a9365}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Geological Society of Korea}
+      \field{number}{2}
+      \field{title}{A Benchmark for 2-Dimensional Incompressible and Compressible Mantle Convection Using {COMSOL Multiphysics®}}
+      \field{titleaddon}{In {Korean}}
+      \field{volume}{49}
+      \field{year}{2013}
+      \field{pages}{245\bibrangedash 265}
+      \range{pages}{21}
+    \endentry
+    \entry{lezh08}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e4959aa3a16df144e10dfd34db67356d}{%
+           family={Leng},
+           familyi={L\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3901697e067c630537961f99b6dce54c}{%
+           family={Zhong},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{fullhash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{fullhashraw}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{bibnamehash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{authorbibnamehash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{authornamehash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{authorfullhash}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \strng{authorfullhashraw}{1aa8737ec6884b6f4e49ce0decd44a68}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical Journal International}
+      \field{title}{Viscous heating, adiabatic heating and energetic consistency in compressible mantle convection}
+      \field{volume}{173}
+      \field{year}{2008}
+      \field{pages}{693\bibrangedash 702}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1111/j.1365-246X.2008.03745.x
+      \endverb
+    \endentry
+    \entry{leha08b}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bcfb836e3eb9074c643315c8c7bc0a1f}{%
+           family={Lev},
+           familyi={L\bibinitperiod},
+           given={Einat},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2689eb936c2868bfe06ebcf1d33e0e4}{%
+           family={Hager},
+           familyi={H\bibinitperiod},
+           given={Bradford\bibnamedelima H},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{bibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorbibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authornamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \field{extraname}{1}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geochemistry, Geophysics, Geosystems}
+      \field{number}{7}
+      \field{title}{Prediction of anisotropy from flow models: A comparison of three methods}
+      \field{volume}{9}
+      \field{year}{2008}
+      \verb{doi}
+      \verb 10.1029/2008GC002032
+      \endverb
+    \endentry
+    \entry{leha08}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bcfb836e3eb9074c643315c8c7bc0a1f}{%
+           family={Lev},
+           familyi={L\bibinitperiod},
+           given={Einat},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2689eb936c2868bfe06ebcf1d33e0e4}{%
+           family={Hager},
+           familyi={H\bibinitperiod},
+           given={Bradford\bibnamedelima H},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Blackwell Publishing Ltd Oxford, UK}%
+      }
+      \strng{namehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{bibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorbibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authornamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \field{extraname}{2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical Journal International}
+      \field{number}{3}
+      \field{title}{Rayleigh--Taylor instabilities with anisotropic lithospheric viscosity}
+      \field{volume}{173}
+      \field{year}{2008}
+      \field{pages}{806\bibrangedash 814}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1111/j.1365-246X.2008.03731.x
+      \endverb
+    \endentry
+    \entry{leha11}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bcfb836e3eb9074c643315c8c7bc0a1f}{%
+           family={Lev},
+           familyi={L\bibinitperiod},
+           given={Einat},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2689eb936c2868bfe06ebcf1d33e0e4}{%
+           family={Hager},
+           familyi={H\bibinitperiod},
+           given={Bradford\bibnamedelima H},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{fullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{bibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorbibnamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authornamehash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhash}{e1e1798a70959acc7457b8f978f9c3ea}
+      \strng{authorfullhashraw}{e1e1798a70959acc7457b8f978f9c3ea}
+      \field{extraname}{3}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geochemistry, Geophysics, Geosystems}
+      \field{number}{4}
+      \field{title}{Anisotropic viscosity changes subduction zone thermal structure}
+      \field{volume}{12}
+      \field{year}{2011}
+      \field{pages}{Q04009}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1029/2010GC003382
+      \endverb
+    \endentry
+    \entry{mcrw74}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1351fda63e5113aab7174e1f97999610}{%
+           family={McKenzie},
+           familyi={M\bibinitperiod},
+           given={Dan\bibnamedelima P},
+           giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cea497df28253ec2ac8b753b9146e797}{%
+           family={Roberts},
+           familyi={R\bibinitperiod},
+           given={Jean\bibnamedelima M},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f350e8cae10682279ab4e664b3f71235}{%
+           family={Weiss},
+           familyi={W\bibinitperiod},
+           given={Nigel\bibnamedelima O},
+           giveni={N\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cc7690af65944e2845ef3d2aad145a4e}
+      \strng{fullhash}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{fullhashraw}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{bibnamehash}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{authorbibnamehash}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{authornamehash}{cc7690af65944e2845ef3d2aad145a4e}
+      \strng{authorfullhash}{98c56b6b3758a3a316d46f8f767ece0d}
+      \strng{authorfullhashraw}{98c56b6b3758a3a316d46f8f767ece0d}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fluid Mechanics}
+      \field{number}{3}
+      \field{title}{Convection in the Earth's mantle: towards a numerical simulation}
+      \field{volume}{62}
+      \field{year}{1974}
+      \field{pages}{465\bibrangedash 538}
+      \range{pages}{74}
+      \verb{doi}
+      \verb 10.1017/S0022112074000784
+      \endverb
+    \endentry
+    \entry{moso95}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ca24733f847ff212835f506923d2eda4}{%
+           family={Moresi},
+           familyi={M\bibinitperiod},
+           given={L.-N.},
+           giveni={L\bibinithyphendelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31d83f771c8bcbaec505ceba2f2acbb0}{%
+           family={Solomatov},
+           familyi={S\bibinitperiod},
+           given={V.\bibnamedelimi S.},
+           giveni={V\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{fullhash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{fullhashraw}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{bibnamehash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{authorbibnamehash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{authornamehash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{authorfullhash}{25d711f8133843658c4b36c92e1e70cb}
+      \strng{authorfullhashraw}{25d711f8133843658c4b36c92e1e70cb}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physics of Fluids}
+      \field{number}{9}
+      \field{title}{Numerical investigation of {2D} convection with extremely large viscosity variations}
+      \field{volume}{7}
+      \field{year}{1995}
+      \field{pages}{2154\bibrangedash 2162}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1063/1.868465
+      \endverb
+    \endentry
+    \entry{ogph62}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=46b2f76e3cd12580b89e7c29c1677886}{%
+           family={Ogura},
+           familyi={O\bibinitperiod},
+           given={Yoshimitsu},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=702e1ec621cb867d79548fbfb8fa6dd4}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Norman\bibnamedelima A.},
+           giveni={N\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f301517690bc8b338d0403c001bc4157}
+      \strng{fullhash}{f301517690bc8b338d0403c001bc4157}
+      \strng{fullhashraw}{f301517690bc8b338d0403c001bc4157}
+      \strng{bibnamehash}{f301517690bc8b338d0403c001bc4157}
+      \strng{authorbibnamehash}{f301517690bc8b338d0403c001bc4157}
+      \strng{authornamehash}{f301517690bc8b338d0403c001bc4157}
+      \strng{authorfullhash}{f301517690bc8b338d0403c001bc4157}
+      \strng{authorfullhashraw}{f301517690bc8b338d0403c001bc4157}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Atmospheric Sciences}
+      \field{number}{2}
+      \field{shortjournal}{J. Atmos. Sci.}
+      \field{title}{Scale Analysis of Deep and Shallow Convection in the Atmosphere}
+      \field{volume}{19}
+      \field{year}{1962}
+      \field{dateera}{ce}
+      \field{pages}{173\bibrangedash 179}
+      \range{pages}{7}
+    \endentry
+    \entry{pasc20}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=0b853146a2bcc9a6bbad56cfb602d37e}{%
+           family={Palin},
+           familyi={P\bibinitperiod},
+           given={Richard\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1181997fd60c0b2788a02ffab3ccaef9}{%
+           family={Santosh},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ec4ef22a5137d1bef21de4e18eb7e28b}{%
+           family={Cao},
+           familyi={C\bibinitperiod},
+           given={Wentao},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77b05c30a6022cdec755174d1ef3068d}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Shan-Shan},
+           giveni={S\bibinithyphendelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=97e06126fdee1ff7bad0450470ff8924}{%
+           family={Hernández-Uribe},
+           familyi={H\bibinithyphendelim U\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82031af88e9816115b0589fbcdeb68c1}{%
+           family={Parsons},
+           familyi={P\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9e3da969139be2cd75fa88f1971e62f9}
+      \strng{fullhash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{fullhashraw}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{bibnamehash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authorbibnamehash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authornamehash}{9e3da969139be2cd75fa88f1971e62f9}
+      \strng{authorfullhash}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \strng{authorfullhashraw}{b7a8efaa597e2fa1aab3b923a95c2c61}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0012-8252}
+      \field{journaltitle}{Earth-Science Reviews}
+      \field{title}{Secular change and the onset of plate tectonics on Earth}
+      \field{volume}{207}
+      \field{year}{2020}
+      \field{pages}{103172}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.earscirev.2020.103172
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S001282522030218X
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S001282522030218X
+      \endverb
+    \endentry
+    \entry{rapp16}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7da93c287db72fc0d4dfc69cac78dc46}{%
+           family={Rapp},
+           familyi={R\bibinitperiod},
+           given={Bastian\bibnamedelima E.},
+           giveni={B\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {William Andrew}%
+      }
+      \strng{namehash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{fullhash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{fullhashraw}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{bibnamehash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{authorbibnamehash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{authornamehash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{authorfullhash}{7da93c287db72fc0d4dfc69cac78dc46}
+      \strng{authorfullhashraw}{7da93c287db72fc0d4dfc69cac78dc46}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Microfluidics: Modeling, Mechanics and Mathematics}
+      \field{chapter}{9}
+      \field{edition}{1}
+      \field{isbn}{978-1-4557-3141-1}
+      \field{title}{Fluids}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \field{pages}{243\bibrangedash 263}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1016/B978-1-4557-3141-1.50009-5
+      \endverb
+    \endentry
+    \entry{rica07}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3ffdf410eeb6edbe7c739e132b348881}{%
+           family={Ricard},
+           familyi={R\bibinitperiod},
+           given={Yanick},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=25918d1cab8e512937b266679862c91b}{%
+           family={Schubert},
+           familyi={S\bibinitperiod},
+           given={Gerald},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{fullhash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{fullhashraw}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{bibnamehash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{authorbibnamehash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{authornamehash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{authorfullhash}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{authorfullhashraw}{3ffdf410eeb6edbe7c739e132b348881}
+      \strng{editorbibnamehash}{25918d1cab8e512937b266679862c91b}
+      \strng{editornamehash}{25918d1cab8e512937b266679862c91b}
+      \strng{editorfullhash}{25918d1cab8e512937b266679862c91b}
+      \strng{editorfullhashraw}{25918d1cab8e512937b266679862c91b}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booksubtitle}{Mantle Dynamics}
+      \field{booktitle}{Treatise on Geophysics}
+      \field{title}{Physics of Mantle Convection}
+      \field{volume}{7}
+      \field{year}{2007}
+      \field{dateera}{ce}
+      \field{pages}{31\bibrangedash 87}
+      \range{pages}{57}
+    \endentry
+    \entry{scto01}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=25918d1cab8e512937b266679862c91b}{%
+           family={Schubert},
+           familyi={S\bibinitperiod},
+           given={Gerald},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3547b4a3275f250f4f9270d32db9bb30}{%
+           family={Turcotte},
+           familyi={T\bibinitperiod},
+           given={Donald\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=674220001b9b3966d756680418ad3a56}{%
+           family={Olson},
+           familyi={O\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{82dd182ad8fd0746a8893160b2c2b24e}
+      \strng{fullhash}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{fullhashraw}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{bibnamehash}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{authorbibnamehash}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{authornamehash}{82dd182ad8fd0746a8893160b2c2b24e}
+      \strng{authorfullhash}{d83668a6930d27b508a39ea425d52e9d}
+      \strng{authorfullhashraw}{d83668a6930d27b508a39ea425d52e9d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Mantle Convection in the Earth and Planets}
+      \field{year}{2001}
+    \endentry
+    \entry{sope90}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e7c3e2de5705e24801cc125656e94c49}{%
+           family={Solheim},
+           familyi={S\bibinitperiod},
+           given={LP},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f51873c65751d1c7126b579f42a22bd}{%
+           family={Peltier},
+           familyi={P\bibinitperiod},
+           given={WR},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{fullhash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{fullhashraw}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{bibnamehash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{authorbibnamehash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{authornamehash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{authorfullhash}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \strng{authorfullhashraw}{baceaa8fa8ad7e6ff55463dda12d4817}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geophysical \& Astrophysical Fluid Dynamics}
+      \field{number}{4}
+      \field{title}{Heat transfer and the onset of chaos in a spherical, axisymmetric, anelastic model of whole mantle convection}
+      \field{volume}{53}
+      \field{year}{1990}
+      \field{pages}{205\bibrangedash 255}
+      \range{pages}{51}
+    \endentry
+    \entry{vacp22}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=72405966aa1640c754aadb4cdaee3542}{%
+           family={Zelst},
+           familyi={Z\bibinitperiod},
+           given={Iris},
+           giveni={I\bibinitperiod},
+           givenun=0,
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=3d651121d9f7ab7e447009675aa749ae}{%
+           family={Crameri},
+           familyi={C\bibinitperiod},
+           given={Fabio},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=74898deb96bc0f3bd505b4c03f17c9a9}{%
+           family={Pusok},
+           familyi={P\bibinitperiod},
+           given={Adina\bibnamedelima E.},
+           giveni={A\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d777a4faa21054b27c45e6f1e939464f}{%
+           family={Glerum},
+           familyi={G\bibinitperiod},
+           given={Anne},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=01fd9d43189f336f7f5f74207037adae}{%
+           family={Dannberg},
+           familyi={D\bibinitperiod},
+           given={Julianne},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2fc561c57d20b31ae2f2ce3680c9f4f5}{%
+           family={Thieulot},
+           familyi={T\bibinitperiod},
+           given={Cedric},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{11dc851027e41aaca75e566cd09d4e61}
+      \strng{fullhash}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{fullhashraw}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{bibnamehash}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{authorbibnamehash}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{authornamehash}{11dc851027e41aaca75e566cd09d4e61}
+      \strng{authorfullhash}{671c297e651eaba0d1e21478a6c409fb}
+      \strng{authorfullhashraw}{671c297e651eaba0d1e21478a6c409fb}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Solid Earth}
+      \field{title}{101 Geodynamic modelling: How to design, interpret, and communicate numerical studies of the solid Earth}
+      \field{volume}{13}
+      \field{year}{2022}
+      \field{pages}{583\bibrangedash 637}
+      \range{pages}{55}
+      \verb{doi}
+      \verb 10.5194/se-13-583-2022
+      \endverb
+    \endentry
+    \entry{yosh10}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4395fadadef09e6be1e21eccf07fdd04}{%
+           family={Yoshino},
+           familyi={Y\bibinitperiod},
+           given={Takashi},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{fullhash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{fullhashraw}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{bibnamehash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{authorbibnamehash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{authornamehash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{authorfullhash}{4395fadadef09e6be1e21eccf07fdd04}
+      \strng{authorfullhashraw}{4395fadadef09e6be1e21eccf07fdd04}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1573-0956}
+      \field{journaltitle}{Surveys in Geophysics}
+      \field{month}{3}
+      \field{number}{2}
+      \field{title}{Laboratory Electrical Conductivity Measurement of Mantle Minerals}
+      \field{volume}{31}
+      \field{year}{2010}
+      \field{dateera}{ce}
+      \field{pages}{163\bibrangedash 206}
+      \range{pages}{44}
+      \verb{doi}
+      \verb 10.1007/s10712-009-9084-0
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
