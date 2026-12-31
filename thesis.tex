@@ -102,9 +102,9 @@ Using the full equations would pose significant numerical challenges, and poor c
 errors than the ones produced by approximating the governing equations. 
 Hence, many previous studies drop compressibility from the equations altogether to arrive at what is commonly known as the Boussinesq Approximation (BA) or the Extended Boussinesq Approximation (EBA). 
 These approximations utilize a reference density profile that is constant in depth, and deviations from it are only deemed relevant in the buoyancy term in the momentum conservation equation \eqref{eq:momentum_jamc}. 
-Although the (E)BA is considerably simpler to implement numerically, it ignores the roughly 60\% increase in density caused by the enormous pressures in the mantle, which results in a physically unintuitive model.
+Although the (E)BA is considerably simpler to implement numerically, it ignores the roughly 65\% increase in density caused by the enormous pressures in the mantle, which results in a physically unintuitive model.
 Since the applications of geodynamic modelling have become considerably more complex \autocite{rica07}, knowledge of material behaviour has improved \autocite{lezh08} and numerical codes have reached an accuracy that the error 
-introduced by the simplified conservation equations might no longer be negligible \autocite{gada20}, using less rigorous approximations may yield more realistic results. 
+introduced by the simplified equations might no longer be negligible \autocite{gada20}, using less rigorous approximations may yield more realistic results. 
 
 Common approximations used in compressible models of mantle convection are the Anelastic Liquid Approximation (ALA) and the Truncated Anelastic Liquid Approximation (TALA). Studies of compressible 
 mantle convection that use the (T)ALA often cite \textcite{jamc80}, who were the first to derive the anelastic equations for liquids rather than gasses \autocite{batc53, ogph62, goug69}. 
@@ -232,7 +232,7 @@ the behaviour of the fluid. A well-known example of an EOS is the ideal gas law 
 the EOS gives density ($\rho$) as a function of temperature $T$, pressure $P$, and, if relevant, composition. The goal of the following section is to present an equation of state relevant 
 for mantle convection and show how, from this equation of state, a reference profile can be determined in terms of which the anelastic-liquid governing equations can be written.
 
-\subsubsection{Linearizing the equation of state} \label{lin_eq_state}
+\subsubsection{Linearizing the equation of state} \label{section:lin_eq_state}
 
 A major simplification of the general equations described in section \ref{section:general_eq} derives from the 
 linearization of the equation of state. This is done in both the ALA and TALA. 
@@ -687,7 +687,7 @@ Eq.~\eqref{eq:ALA_momentum_dim} to
 
 %------------------------------------
 \subsubsection{Approximate energy equation} \label{section:ALA_energy}
-The approximate energy equation can be obtained in the same manner as the approximate momentum equation described above. Our goal is to write it in 
+The approximate energy equation is obtained in the same manner as the approximate momentum equation described above. Our goal is to write it in 
 dimensionless form and in such 
 a way that we can take the limit of $\mu \to 0$ and reduce it. Our starting point is the dimensional 
 energy equation Eq.~\eqref{eq:energy_jamc}: 
@@ -717,7 +717,7 @@ this gives a simplified energy equation
 \end{equation}
  
 In Appendix \ref{appendix:nond_energy_eq} we show how to arrive at the equations presented below, used in this format by \textcite{scto01,itki94,gada20,lezh08}
-\footnote{For the last term (viscous dissipation), \textcite{jamc80} defines a stream function. Since many modern models do not use a stream function, we will 
+\footnote{For the last term (viscous dissipation), \textcite{jamc80} define a stream function. Since many modern models do not use a stream function, we will 
 write a different form of the energy equation.}. For the definition of the scaling factors, we refer back to Table \ref{table:normalizing_qt} and 
 Table \ref{table:variables}. After nondimensionalization, the full dimensionless energy equation (with primes dropped) becomes 
 \begin{align*}
