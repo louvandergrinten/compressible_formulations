@@ -19,6 +19,61 @@
 
 \refsection{0}
   \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{anjs05}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=527c32dc65f113b33f67bc0b32031756}{%
+           family={Anufriev},
+           familyi={A\bibinitperiod},
+           given={A.P.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=39f874834f414f4bcf5eaff53d729bea}{%
+           family={Jones},
+           familyi={J\bibinitperiod},
+           given={C.A.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab695ca4781048fa871f2e0822b02e99}{%
+           family={Soward},
+           familyi={S\bibinitperiod},
+           given={A.M.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fa4ccf9713a56336d221db4e8c5d12c5}
+      \strng{fullhash}{db58002d8f8fb9fda118532291e91803}
+      \strng{fullhashraw}{db58002d8f8fb9fda118532291e91803}
+      \strng{bibnamehash}{db58002d8f8fb9fda118532291e91803}
+      \strng{authorbibnamehash}{db58002d8f8fb9fda118532291e91803}
+      \strng{authornamehash}{fa4ccf9713a56336d221db4e8c5d12c5}
+      \strng{authorfullhash}{db58002d8f8fb9fda118532291e91803}
+      \strng{authorfullhashraw}{db58002d8f8fb9fda118532291e91803}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0031-9201}
+      \field{journaltitle}{Physics of the Earth and Planetary Interiors}
+      \field{number}{3}
+      \field{title}{The Boussinesq and anelastic liquid approximations for convection in the Earth’s core}
+      \field{volume}{152}
+      \field{year}{2005}
+      \field{pages}{163\bibrangedash 190}
+      \range{pages}{28}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.pepi.2005.06.004
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0031920105001068
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0031920105001068
+      \endverb
+      \keyw{Geodynamo models,Core convection,Boussinesq approximation}
+    \endentry
     \entry{bada18}{online}{}{}
       \true{moreauthor}
       \true{morelabelname}
@@ -826,6 +881,56 @@
       \verb 10.1029/2010GC003382
       \endverb
     \endentry
+    \entry{mamo11}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=0ebe7fcda5fd1670ec42548a2907345b}{%
+           family={May},
+           familyi={M\bibinitperiod},
+           given={Dave\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=1,uniquepart=given,hash=0ef0b392bc3b9674c35bd625fc5cd97d}{%
+           family={Moresi},
+           familyi={M\bibinitperiod},
+           given={Louis},
+           giveni={L\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{fullhash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{fullhashraw}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{bibnamehash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{authorbibnamehash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{authornamehash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{authorfullhash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{authorfullhashraw}{84e87d12b82c77b85920af44b7160e8b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0031-9201}
+      \field{journaltitle}{Physics of the Earth and Planetary Interiors}
+      \field{note}{Recent Advances in Computational Geodynamics: Theory, Numerics and Applications}
+      \field{number}{1}
+      \field{title}{Preconditioned iterative methods for Stokes flow problems arising in computational geodynamics}
+      \field{volume}{171}
+      \field{year}{2008}
+      \field{pages}{33\bibrangedash 47}
+      \range{pages}{15}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.pepi.2008.07.036
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S003192010800191X
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S003192010800191X
+      \endverb
+      \keyw{Stokes flow,Krylov,Preconditioner,Schur complement,BFBt}
+    \endentry
     \entry{mcrw74}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=1351fda63e5113aab7174e1f97999610}{%
@@ -875,12 +980,12 @@
     \endentry
     \entry{moso95}{article}{}{}
       \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=ca24733f847ff212835f506923d2eda4}{%
+        {{un=1,uniquepart=given,hash=ca24733f847ff212835f506923d2eda4}{%
            family={Moresi},
            familyi={M\bibinitperiod},
            given={L.-N.},
            giveni={L\bibinithyphendelim N\bibinitperiod},
-           givenun=0}}%
+           givenun=1}}%
         {{un=0,uniquepart=base,hash=31d83f771c8bcbaec505ceba2f2acbb0}{%
            family={Solomatov},
            familyi={S\bibinitperiod},
@@ -1194,6 +1299,50 @@
       \field{year}{1990}
       \field{pages}{205\bibrangedash 255}
       \range{pages}{51}
+    \endentry
+    \entry{tack96}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ba5bcc59ee807969e5d49c6d5a1f6403}{%
+           family={Tackley},
+           familyi={T\bibinitperiod},
+           given={Paul\bibnamedelima J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{fullhash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{fullhashraw}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{bibnamehash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{authorbibnamehash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{authornamehash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{authorfullhash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{authorfullhashraw}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Geophysical Research: Solid Earth}
+      \field{number}{B2}
+      \field{title}{Effects of strongly variable viscosity on three-dimensional compressible convection in planetary mantles}
+      \field{volume}{101}
+      \field{year}{1996}
+      \field{pages}{3311\bibrangedash 3332}
+      \range{pages}{22}
+      \verb{doi}
+      \verb https://doi-org.utrechtuniversity.idm.oclc.org/10.1029/95JB03211
+      \endverb
+      \verb{eprint}
+      \verb https://agupubs-onlinelibrary-wiley-com.utrechtuniversity.idm.oclc.org/doi/pdf/10.1029/95JB03211
+      \endverb
+      \verb{urlraw}
+      \verb https://agupubs-onlinelibrary-wiley-com.utrechtuniversity.idm.oclc.org/doi/abs/10.1029/95JB03211
+      \endverb
+      \verb{url}
+      \verb https://agupubs-onlinelibrary-wiley-com.utrechtuniversity.idm.oclc.org/doi/abs/10.1029/95JB03211
+      \endverb
     \endentry
     \entry{vacp22}{article}{}{}
       \name{author}{6}{}{%
@@ -1301,6 +1450,61 @@
     \endentry
   \enddatalist
   \datalist[entry]{apa/global//global/global/global}
+    \entry{anjs05}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=527c32dc65f113b33f67bc0b32031756}{%
+           family={Anufriev},
+           familyi={A\bibinitperiod},
+           given={A.P.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=39f874834f414f4bcf5eaff53d729bea}{%
+           family={Jones},
+           familyi={J\bibinitperiod},
+           given={C.A.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab695ca4781048fa871f2e0822b02e99}{%
+           family={Soward},
+           familyi={S\bibinitperiod},
+           given={A.M.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fa4ccf9713a56336d221db4e8c5d12c5}
+      \strng{fullhash}{db58002d8f8fb9fda118532291e91803}
+      \strng{fullhashraw}{db58002d8f8fb9fda118532291e91803}
+      \strng{bibnamehash}{db58002d8f8fb9fda118532291e91803}
+      \strng{authorbibnamehash}{db58002d8f8fb9fda118532291e91803}
+      \strng{authornamehash}{fa4ccf9713a56336d221db4e8c5d12c5}
+      \strng{authorfullhash}{db58002d8f8fb9fda118532291e91803}
+      \strng{authorfullhashraw}{db58002d8f8fb9fda118532291e91803}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0031-9201}
+      \field{journaltitle}{Physics of the Earth and Planetary Interiors}
+      \field{number}{3}
+      \field{title}{The Boussinesq and anelastic liquid approximations for convection in the Earth’s core}
+      \field{volume}{152}
+      \field{year}{2005}
+      \field{pages}{163\bibrangedash 190}
+      \range{pages}{28}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.pepi.2005.06.004
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0031920105001068
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0031920105001068
+      \endverb
+      \keyw{Geodynamo models,Core convection,Boussinesq approximation}
+    \endentry
     \entry{bada18}{online}{}{}
       \true{moreauthor}
       \true{morelabelname}
@@ -2108,6 +2312,56 @@
       \verb 10.1029/2010GC003382
       \endverb
     \endentry
+    \entry{mamo11}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=0ebe7fcda5fd1670ec42548a2907345b}{%
+           family={May},
+           familyi={M\bibinitperiod},
+           given={Dave\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=1,uniquepart=given,hash=0ef0b392bc3b9674c35bd625fc5cd97d}{%
+           family={Moresi},
+           familyi={M\bibinitperiod},
+           given={Louis},
+           giveni={L\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{fullhash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{fullhashraw}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{bibnamehash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{authorbibnamehash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{authornamehash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{authorfullhash}{84e87d12b82c77b85920af44b7160e8b}
+      \strng{authorfullhashraw}{84e87d12b82c77b85920af44b7160e8b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0031-9201}
+      \field{journaltitle}{Physics of the Earth and Planetary Interiors}
+      \field{note}{Recent Advances in Computational Geodynamics: Theory, Numerics and Applications}
+      \field{number}{1}
+      \field{title}{Preconditioned iterative methods for Stokes flow problems arising in computational geodynamics}
+      \field{volume}{171}
+      \field{year}{2008}
+      \field{pages}{33\bibrangedash 47}
+      \range{pages}{15}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.pepi.2008.07.036
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S003192010800191X
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S003192010800191X
+      \endverb
+      \keyw{Stokes flow,Krylov,Preconditioner,Schur complement,BFBt}
+    \endentry
     \entry{mcrw74}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=1351fda63e5113aab7174e1f97999610}{%
@@ -2157,12 +2411,12 @@
     \endentry
     \entry{moso95}{article}{}{}
       \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=ca24733f847ff212835f506923d2eda4}{%
+        {{un=1,uniquepart=given,hash=ca24733f847ff212835f506923d2eda4}{%
            family={Moresi},
            familyi={M\bibinitperiod},
            given={L.-N.},
            giveni={L\bibinithyphendelim N\bibinitperiod},
-           givenun=0}}%
+           givenun=1}}%
         {{un=0,uniquepart=base,hash=31d83f771c8bcbaec505ceba2f2acbb0}{%
            family={Solomatov},
            familyi={S\bibinitperiod},
@@ -2476,6 +2730,50 @@
       \field{year}{1990}
       \field{pages}{205\bibrangedash 255}
       \range{pages}{51}
+    \endentry
+    \entry{tack96}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ba5bcc59ee807969e5d49c6d5a1f6403}{%
+           family={Tackley},
+           familyi={T\bibinitperiod},
+           given={Paul\bibnamedelima J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{fullhash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{fullhashraw}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{bibnamehash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{authorbibnamehash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{authornamehash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{authorfullhash}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \strng{authorfullhashraw}{ba5bcc59ee807969e5d49c6d5a1f6403}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Geophysical Research: Solid Earth}
+      \field{number}{B2}
+      \field{title}{Effects of strongly variable viscosity on three-dimensional compressible convection in planetary mantles}
+      \field{volume}{101}
+      \field{year}{1996}
+      \field{pages}{3311\bibrangedash 3332}
+      \range{pages}{22}
+      \verb{doi}
+      \verb https://doi-org.utrechtuniversity.idm.oclc.org/10.1029/95JB03211
+      \endverb
+      \verb{eprint}
+      \verb https://agupubs-onlinelibrary-wiley-com.utrechtuniversity.idm.oclc.org/doi/pdf/10.1029/95JB03211
+      \endverb
+      \verb{urlraw}
+      \verb https://agupubs-onlinelibrary-wiley-com.utrechtuniversity.idm.oclc.org/doi/abs/10.1029/95JB03211
+      \endverb
+      \verb{url}
+      \verb https://agupubs-onlinelibrary-wiley-com.utrechtuniversity.idm.oclc.org/doi/abs/10.1029/95JB03211
+      \endverb
     \endentry
     \entry{vacp22}{article}{}{}
       \name{author}{6}{}{%

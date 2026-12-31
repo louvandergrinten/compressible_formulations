@@ -50,7 +50,7 @@
 \graphicspath{ {./images/} }
 
 \addbibresource{bibliography.bib}
-\title{To go with the flow: the anelastic liquid approximation for compressible mantle convection}
+\title{To go with the compressible flow: the anelastic liquid approximation for compressible mantle convection}
 \author{Lou van der Grinten}
 \date{\today}
 
@@ -60,6 +60,8 @@
 \section*{Abstract}
 \section*{Plain Language Summary}
 \section*{Originality statement}
+\section*{Acknowledgements}
+thank u for reading everyone
 \newpage
 \tableofcontents
 \newpage
@@ -67,7 +69,7 @@
 
 \section{Introduction} \label{section:intro}
 The Earth’s mantle, though composed of solid rock, flows over geological timescales in a slow, convective motion (Fig. \ref{fig:earth}). 
-This phenomenon governs the planet’s thermal evolution and is intimately linked to the movements of the tectonic plates at the Earth’s surfaces, 
+This phenomenon governs the planet’s thermal evolution and is intimately linked to the movements of the tectonic plates at the Earth’s surface, 
 and thus with many associated geological processes. 
 Understanding our planet’s early history and subsequent evolution therefore requires a thorough understanding of mantle convection and how it has 
 evolved through the lifetime of the Earth. 
@@ -87,7 +89,7 @@ The hot fluid at the base will expand, the cool fluid at the top will contract, 
 the hot fluid rises, and the cool fluid sinks. 
 The study of thermal convection in the mantle emerged in the early 20th century \autocite{sope90}. 
 The English geologist Arthur Holmes (1890-1965) was the first to show quantitatively that thermal convection was a viable mechanism for flow in the solid mantle 
-and the movement of the tectonic plates, and in the mid-20th century geophysicists gained insight into the mechanisms of solid-state creep \autocite{scto01}. 
+and the movement of the tectonic plates \textcolor{green}{source rica07?}, and in the mid-20th century geophysicists gained insight into the mechanisms of solid-state creep \autocite{scto01}. 
 Creep allows mantle rock at high temperatures (though below the melting temperature!) to behave like an extremely viscous fluid. 
 Although the field of mantle dynamics is closely linked to the development of the theory of plate tectonics, the concept of a hot, flowing shell in the interior of the 
 Earth predates the notion of continental drift \autocite{berc15}.
@@ -114,8 +116,14 @@ Especially for the hot Hadean mantle of the early Earth, where solid-state phase
 
 In this study, we will derive the governing equations associated with (T)ALA, starting from the general equations (Section \ref{section:general_eq}), formulating an equation of state (Section \ref{section:eq_state}) and 
 discussing the physical rationale behind the simplifications (Sections \ref{section:dimensionless}-\ref{section:ALA}). 
-We will then implement these equations into a benchmarked 2D finite-element model of mantle convection and present a comparison between the BA, EBA, TALA, and ALA results (Sections 6-8). 
+We will then implement these equations into a benchmarked 2D finite-element model of mantle convection (Section \ref{section:numerics} and present a comparison between the BA, EBA, TALA, and ALA results (Section \ref{section:results}). 
 All mathematical relations that are used can be found in Appendix \ref{section:math}, as well as a glossary in Appendix \ref{section:glossary}. 
+
+One topic that has been kept in mind during the conduction of this study is the readability and the understandability 
+of the final document for readers of varying backgrounds. Since several (but not all) sections of this document are relatively heavy in mathematical notation, 
+every section has a dedicated paragraph for readers who wish to understand the topic without diving too deep into the more technical details. For such a reader, 
+section \textcolor{green}{add sections for readability here}, in order, are recommended. For readers who are not familiar with geological/geodynamical terminology, 
+we again refer to the glossary in Appendix \ref{section:glossary}. 
 
 \section{Formulations of compressible mantle convection} \label{section:theory}
 \subsection{General Equations} \label{section:general_eq}
@@ -224,10 +232,10 @@ the behaviour of the fluid. A well-known example of an EOS is the ideal gas law 
 the EOS gives density ($\rho$) as a function of temperature $T$, pressure $P$, and, if relevant, composition. The goal of the following section is to present an equation of state relevant 
 for mantle convection and show how, from this equation of state, a reference profile can be determined in terms of which the anelastic-liquid governing equations can be written.
 
-\subsubsection{Linearizing the equation of state}
+\subsubsection{Linearizing the equation of state} \label{lin_eq_state}
 
 A major simplification of the general equations described in section \ref{section:general_eq} derives from the 
-linearization of the equation of state.
+linearization of the equation of state. This is done in both the ALA and TALA. 
 Neglecting density changes associated with phase transitions \footnote{Since the composition of the Earth's mantle is variable,
 a theoretical average composition is often used in these models, one of which is the pyrolitic composition shown in Fig. \ref{fig:yoshi}. The phase transitions illustrated in Fig. \ref{fig:yoshi} can 
 be computed for each of these different bulk compositions. Mineralogical phase transitions and their role in mantle convection are discussed in the review article by \textcite{fada17}.} (Fig.\ref{fig:yoshi}) , such as the spinel to perovskite
@@ -302,6 +310,14 @@ which are the thermal expansion coefficient\footnote{In \textcite{jamc80}, $\alp
 but this is inconsistent with Eq.~\eqref{eq:eq_state}} 
 and the isothermal modulus of bulk compressibility, respectively (i.e. coefficients that determine how 
 the density varies with changes in temperature and pressure)(Table \ref{table:variables}; \cite{jamc80}). 
+
+The TALA further simplifies the equation of state by assuming that the variation of the density due to pressure variations is small, and reduces the 
+equation of state to
+\begin{align*}
+    \rho(p,T) \approx \rho_r (1-\alpha T_1)
+\end{align*}
+Both the ALA and TALA then use this depth-dependent density profile in the energy equation \eqref{eq:energy_general}.
+
 What remains is to determine an expression for reference density profile $\rho_r$. 
 This can be done in numerous ways, but many authors (\cite{jamc80}; \cite{lezh08}; \cite{itki94}) choose to follow the method first
 published by \textcite{birc52}, which is expanded below. However, one should 
@@ -321,8 +337,7 @@ we can write the equation above as:
 \begin{equation} \label{eq:ref_K}
     \frac{1}{\rho_r} \pdv{\rho_r}{z} = -g \left(\pdv{\rho_r}{P_H}\right)_S = -\frac{\rho_r g}{K_S}
 \end{equation} 
-with $K_S = \rho_r\left(\pdv{P_H}{\rho_r}\right)_S$ the isentropic modulus of bulk compressibility (See definition 
-of the isothermal modulus of bulk compressibility $K_T$ in the previous subsection above for reference). 
+with $K_S = \rho_r\left(\pdv{P_H}{\rho_r}\right)_S$ the isentropic modulus of bulk compressibility (see isothermal modulus of bulk compressibility $K_T$ in the previous subsection above for reference). 
 
 Using the Grüneisen parameter $\Gamma$ first introduced by \textcite{birc52}
 \begin{align}
@@ -545,7 +560,7 @@ nondimensional heat transfer coefficient, which is the ratio of the heat flux $q
 \end{align*}
 The Nusselt number is usually not written in the equations, but instead used as a measure of convection in the model. 
 
-\subsection{Anelastic Liquid Approximation (ALA)} \label{section:ALA}
+\subsection{(Truncated) Anelastic Liquid Approximation ((T)ALA)} \label{section:ALA}
 We now continue with the derivation of the set of approximated governing equations commonly known as the Anelastic Liquid Approximation (ALA). First, we write the general equations in dimensionless form 
 using the normalizing quantities presented in Table \ref{table:normalizing_qt}. From this nondimensionalization, a set of dimensionless parameters (discussed in Section \ref{section:dimensionless_numbers}) emerges. 
 In ALA, $Pr \to \infty$, $M \to 0$, and $\mu \to 0$. 
@@ -553,6 +568,7 @@ $Pr \to \infty$ implies that for the Earth's mantle, the inertia terms in the mo
 $M \to 0$ causes $\frac{\partial \rho}{\partial t} = 0$ which means that acoustic waves are ignored. 
 $\mu \to 0$ means that density variations (depending on variations in T and P) from the reference density profile are considered small and are neglected from the equation except in the 
 buoyancy term in the momentum equation. 
+
 
 %--------------------
 \subsubsection{Thermodynamic constraints}
@@ -577,7 +593,6 @@ Our starting point is the linearized equation of state \eqref{eq:eq_state}:
 \begin{align*}
     \rho= \rho_r \left[ 1 - \alpha\,(T-T_S) + K_T^{-1}\,(P-P_H) \right]
 \end{align*}
-
 which we can write in dimensionless form by plugging in values from Table \ref{table:variables}:
 \begin{align}
     &=\rho'_r\left[1- \alpha T_0(T'-T'_s)+\frac{\eta \kappa_0}{K_Td^2}(P'-P'_H) \right] \notag \\
@@ -590,7 +605,6 @@ elaborate on their chosen acoustic (seismic) wave velocity, we use the Mach numb
 \begin{align*}
     M^2 = \frac{\kappa_0^2\rho_0}{K_T d^2}, \qquad Pr = \frac{\nu_0}{\kappa_0}, \qquad \mu=\alpha T_0 
 \end{align*}  
-
 Here, we stick to the derivation by \textcite{scto01} to illustrate the effect of a small Mach number. Taking the time derivative of Eq.~\eqref{eq:nond_eq_state} gives 
 \begin{align} \label{eq:drho/dt}
     \pdv{\rho}{t} = \rho_r\left(M^2Pr \pdv{P_1}{t} - \mu \pdv{T_1}{t}\right)
@@ -607,19 +621,18 @@ under these conditions reduces to
     \rho_r\left(M^2Pr \pdv{P_1}{t} - \mu \pdv{T_1}{t}\right) + \nabla \cdot [\rho_r\left(1+P_1M^2Pr - \mu T_1\right)\bm{u}] &= 0 \nonumber\\
     \nabla \cdot \rho_r \bf{u} &= 0
 \end{align}
-which is the nondimensional anelastic-liquid continuity equation. 
+which is the nondimensional anelastic-liquid continuity equation. Using the dimensional density and velocity in Eq.~\eqref{eq:ALA_cont} returns the dimensional continuity equation. 
 Eq.~\eqref{eq:ALA_cont} shows that under the anelastic-liquid approximation, the deviation of density from the density profile 
 can be neglected in the continuity equation. We will see in the following sections that this is also the case for the energy conservation equation 
 (Section \ref{section:ALA_energy}),
 and that the density deviations are only considered in the buoyancy term in the approximate momentum equation (Section \ref{section:momentum_eq}). 
 
 %------------------------------------
-\subsubsection{Approximate momentum equation} \label{section:momentum_eq}
-
+\subsubsection{Approximate momentum equation (Stokes Equations)} \label{section:momentum_eq}
 Our starting point is the (component-wise) momentum conservation equation \eqref{eq:momentum_scto} with Eq.~\eqref{eq:stress} plugged in
 \footnote{\textcite{jamc80} does not derive a dimensionless
 momentum equation, since their model utilizes the stream function and vorticity equation. We do need a momentum equation however, so this section is
- based on the derivations 
+based on the derivations 
 by \textcite{scto01}, \textcite{itki94} and \textcite{rica07}}:
 \begin{align*}
     \rho\mdv{u_i}{t} &= -\pdv{P}{x_i} + \pdv{x_j}\, \eta \left( \pdv{u_i}{x_j} + \pdv{u_j}{x_i} -\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)  + \rho g_i
@@ -628,7 +641,6 @@ with
 \begin{align*}
     \pdv{P}{x_i} = \pdv{P_H}{x_i} + \pdv{P_1}{x_i} = \rho_rg_i + \pdv{P_1}{x_i}
 \end{align*}
-
 thus 
 \begin{align*}
     \rho\mdv{u_i}{t} &= -\pdv{P_1}{x_i} + \pdv{x_j}\, \eta \left( \pdv{u_i}{x_j} + \pdv{u_j}{x_i} -\frac{2}{3}\pdv{u_k}{x_k}\delta_{ij}\right)  + (\rho-\rho_r) g_i
@@ -651,20 +663,27 @@ where we note that the last line only holds when $K_T$ and $C_v$ are considered 
 As discussed in the previous section, $\mathit{Pr} \to \infty$ and the equation above shows that in this limit, the intertial terms in the left-hand side of 
 the momentum equation
 vanish. The anelastic-liquid momentum equation in dimensionless form is thus 
-\begin{align} 
+\begin{align*} 
     0 = -\pdv{P_1}{x_i}+\pdv{\tau_{ij}}{x_j}+\rho_r g_i\left(\frac{Di}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right)
-\end{align}
-
+\end{align*}
 or 
 \begin{align*} 
     \nabla P_1 = \nabla \cdot \bm{\tau} +\rho_r \bm{g}\left(\frac{Di}{\Gamma}\frac{C_p}{C_v}P_1-Ra\,T_1\right)
 \end{align*}
-
 Since we assume $C_p \approx C_v$, the above equation reduces to 
 \begin{align} \label{eq:ALA_momentum}
     \nabla P_1 = \nabla \cdot \bm{\tau} +\rho_r \bm{g}\left(\frac{Di}{\Gamma}P_1-Ra\,T_1\right)
 \end{align} 
-which is the momentum equation presentend by \textcite{kilv10} but with constant thermal expansivity $\alpha$, bulk modulus $K_S$, and gravity $g$. 
+which is the dimensionless momentum equation presentend by \textcite{kilv10} but with constant thermal expansivity $\alpha$, bulk modulus $K_S$, and gravity $g$. 
+The approximate momentum equation for ALA in dimensional form reads 
+\begin{align} \label{eq:ALA_momentum_dim}
+    \nabla P_1 = \nabla \cdot \bm{\tau} +\rho_r \bm{g}\left(\frac{1}{K_T}P_1-\alpha T_1\right).
+\end{align}
+For the TALA, the pressure term in the buoyancy force is neglected (see Section \ref{section:lin_eq_state}, \cite{gada20}), further reducing 
+Eq.~\eqref{eq:ALA_momentum_dim} to 
+\begin{align} 
+    \nabla P_1 = \nabla \cdot \bm{\tau} +\rho_r \bm{g}\alpha T_1.
+\end{align}
 
 %------------------------------------
 \subsubsection{Approximate energy equation} \label{section:ALA_energy}
@@ -684,7 +703,6 @@ Since $P_H$ is the hydrostatic pressure, $\nabla P_H = -\rho_r g \hat{z}$. Thus:
     -\rho C_p \bf{u} \cdot (\nabla T)_s &= -\alpha T \bm{u} \cdot (\nabla P)\\
     &= +\alpha T w \rho_r g - \alpha T \bm{u} \cdot \nabla P_1\\
 \end{align*}
-
 this gives a simplified energy equation
 
 \begin{equation} \label{eq:energy_eq_terms}
@@ -719,7 +737,6 @@ $\alpha$ and $C_p$ to be constant, and they drop out of the dimensionless equati
  + \frac{Di}{Ra} {\bm \tau} : \nabla {\bm u}
  + \rho H \label{eq:nond_energy_eq}
 \end{align}
-
 Now, for the ALA approximation, we first consider $\mu \to 0$. Eq.~\eqref{eq:nond_energy_eq} becomes 
 \begin{align*}
     \rho\mdv{T}{t}
@@ -745,11 +762,17 @@ and Eq.~\eqref{eq:nond_energy_eq} becomes
  + \rho_r H
 \end{align*}
 which is the format used by \textcite{scto01} and \textcite{lezh08}.
-
+The dimensional approximate energy equation reads 
+\begin{align} \label{eq:ALA_energy_dim}
+    \rho_r C_p \mdv{T_1}{t} + \rho_r \alpha T_1 w
+ = \nabla\cdot[K\nabla (T_s + T_1)]
+ + \tau_{ij}\pdv{u_i}{x_i}
+ + \rho_r H
+\end{align}
 
 \section{Numerics} \label{section:numerics}
 \subsection{Description of the numerical model}
-The final dimensional \textcolor{green}{add dimensional equations in previous section} formulations of Section \ref{section:theory}, namely the approximate mass, momentum and energy conservation equations, 
+The final dimensional formulations of Section \ref{section:theory}, namely the approximate mass \eqref{eq:ALA_cont}, momentum \eqref{eq:ALA_momentum_dim }and energy conservation \eqref{eq:ALA_energy_dim} equations, 
 present a system of mixed formulation --- that is, both velocity and pressure are separate unknowns. In order to solve such a set of equations, 
 the equations must be discretised spatially as well as temporally, and solved numerically with initial and boundary conditions. For a detailed 
 discription of the fundamentals of computational geodyanmics, we refer to \textcite{vacp22}. 
@@ -784,7 +807,7 @@ solve the following system:
 \mathcal{A} \cdot X = \vec{b}
 \end{equation}
 where $\mathbb{K}$ is the stiffness matrix, $\mathbb{G}$ is the discrete gradient operator, $\mathbb{G}^T$ is the 
-discrete divergence operator, $\vec{\mathcal{V}}$ the velocity vector, and $\vec{\mathcal{P}}$ the pressure vector. $\mathcal{A}$ is the sparse
+\textcolor{green}{isnt temperature also in the unknown vectors? also describe Z, W and scaling factor better} discrete divergence operator, $\vec{\mathcal{V}}$ the velocity vector, and $\vec{\mathcal{P}}$ the pressure vector. $\mathcal{A}$ is the sparse
 coefficient matrix, while $X$ is the unknown solution vector (consisting of all unknowns on all gridpoints) and $\vec{b}$ is the known right-hand-side
  vector \autocite{vacp22}. 
 Note that the additional $\mathbb{Z} \cdot \vec{\mathcal{V}}$ derives from the compressibility term $\frac{1}{\rho} \bm{v} \cdot \nabla\rho$ 
@@ -793,7 +816,7 @@ The term $\mathbb{W} \cdot \vec{\mathcal{P}}$ derives from
 the pressure term in the momentum equation \eqref{eq:ALA_momentum}. When using TALA, this term drops out and $\mathbb{W} = 0$.  
 
 Since $\mathbb{G}$, $\mathbb{W}$, $\mathbb{Z}$ and $\vec{h}$ are many orders of magnitude smaller than $\mathbb{K}$, we need to scale 
-these terms with scaling coefficient $\eta/d$ \textcolor{green}{citation? is from fieldstone24}. 
+these terms with scaling coefficient $\eta/d$. 
 For each of the elements in our domain ($L_x \times L_x$) we compute the elemental matrix blocks $\mathbb{K}_e$, $\mathbb{G}_e$, $\mathbb{Z}_e$, $f_e$ and $h_e$ 
 by integrating over each respective 
 element. These are then assembled into the matrix $\mathcal{A}$ and vector $\vec{b}$, which are then passed to a linear solver to compute the velocity and pressure 
@@ -829,8 +852,8 @@ scaling factors as in Section \ref{section:dimensionless} (see Table \ref{table:
             1250 & 0.25 \\
             625 & 0.50 \\
             312.5 & 1.00 \\
-            208.3 & 1.50 \\
-            156.3 & 2.00 \\
+            % 208.3 & 1.50 \\
+            % 156.3 & 2.00 \\
             \bottomrule
         \end{tabular}
     \end{minipage}
@@ -852,47 +875,28 @@ scaling factors as in Section \ref{section:dimensionless} (see Table \ref{table:
 \end{table}
 
 \subsection{Measurements}
-The following measurements are carried out each timestep: 
-the root mean square velocity: 
+The following measurements are carried out each timestep: \newline
+the root mean square velocity and average temperature: 
 \begin{align*}
-    v_{rms} = \sqrt{\frac{1}{V}\int_{V}v^2dV}
+    v_{rms} = \sqrt{\frac{1}{V}\int_{V}v^2dV}, \quad <T> = \frac{1}{V}\int_{V}TdV
 \end{align*}
-the average temperature: 
+the total mass and adiabatic heating: 
 \begin{align*}
-    <T> = \frac{1}{V}\int_{V}TdV
+    M = \int_{V}\rho dV, \quad AH = \int_{V}\alpha T \vec{v} \cdot \vec{\nabla}p dV
 \end{align*}
-the total mass: 
+the kinetic energy and gravitational potential energy: 
 \begin{align*}
-    M = \int_{V}\rho dV
+    E_K = \int_V \frac{1}{2} \rho v^2 dV, \quad  E_G = \int_V \rho g_y (L_y-y)dV
 \end{align*}
-adiabatic heating: 
+the work done against gravity and total viscous dissipation: 
 \begin{align*}
-    AH = \int_{V}\alpha T \vec{v} \cdot \vec{\nabla}p dV
+    <W> = -\int_V \rho g_y v dV, \quad   <\Phi> = \int \Phi dV = \frac{1}{V} \int 2\eta \dot{\varepsilon}:\dot{\varepsilon}dV
 \end{align*}
-the kinetic energy: 
+the total internal energy and Nusselt number (see Section \ref{section:dimensionless_numbers}): 
 \begin{align*}
-    E_K = \int_V \frac{1}{2} \rho v^2 dV
+    E_T = \int_V \rho C_p T dV, \quad Nu = -\frac{1}{L_x}\frac{1}{\Delta T} \int_{0}^{L_x} \pdv{T(x, y=L_y)}{y}dx
 \end{align*}
-the work done against gravity: 
-\begin{align*}
-    <W> = -\int_V \rho g_y v dV 
-\end{align*}
-the total viscous dissipation: 
-\begin{align*}
-    <\Phi> = \int \Phi dV = \frac{1}{V} \int 2\eta \dot{\varepsilon}:\dot{\varepsilon}dV
-\end{align*}
-the gravitational potential energy: 
-\begin{align*}
-    E_G = \int_V \rho g_y (L_y-y)dV
-\end{align*}
-the total internal energy: 
-\begin{align*}
-    E_T = \int_V \rho C_p T dV
-\end{align*}
-and the Nusselt number (see Section \ref{section:dimensionless_numbers}): 
-\begin{align*}
-    Nu = -\frac{1}{L_x}\frac{1}{\Delta T} \int_{0}^{L_x} \pdv{T(x, y=L_y)}{y}dx
-\end{align*}
+
 
 \section{Model visualization}
 average temperature profile + reference state
@@ -901,6 +905,9 @@ velocity field + temp field
 \section{Results} \label{section:results}
 \section{Discussion} \label{section:discussion}
 \subsection{Discussion of results}
+\begin{itemize}
+    \item expected mass error to decrease with higher resolution but it didnt 
+\end{itemize}
 \subsection{Comparison to literature}
 \subsection{Further research}
 Much can be said about our assumption that the interior of the Earth --- and consequently its viscosity --- is isotropic. 
@@ -943,9 +950,7 @@ Dividing by advective scale term:
 \begin{align*}
     \frac{d}{\rho_0C_p T_0 U}\frac{\rho_0T_0U}{d} \rho' C_p \pdv{T'}{t'} =\rho' \pdv{T'}{t'} \\
 \end{align*}
-
 \textbf{The second term} is the adiabatic heating due to local pressure changes, containing the local rate of change of the non-hydrostatic pressure.  
-
 \begin{align*}
     -\alpha T \pdv{P_1}{t} &= \alpha T_0 T' \frac{\eta U^2}{d^2} \pdv{P_1'}{t'} \\
     &= -\mu T' \frac{\eta U^2}{d^2} \pdv{P_1'}{t'}
@@ -955,7 +960,6 @@ Dividing by the advective scale and with $U = \kappa_0/d = g\alpha T_0d^2/\nu_0$
     -\frac{d}{\rho_0C_p T_0 U} \frac{\eta U^2}{d^2}\mu T'  \pdv{P_1'}{t'} &= -\frac{g\alpha d}{C_p} \mu T' \pdv{P_1'}{t'} \\
         &= -\mathit{Di}\mu T' \pdv{P_1'}{t'} \\
 \end{align*}
-
 \textbf{The third term} is the advection of thermal energy through the velocity field: 
 \begin{align*}
         \rho C_p \bm{u}\cdot\nabla T &= \frac{\rho_0C_pUT_0}{d} \rho' \bm{u'} \cdot \nabla 'T' \\
@@ -964,18 +968,15 @@ Dividing by the advective scale and with $U = \kappa_0/d = g\alpha T_0d^2/\nu_0$
     \begin{align*}
         \frac{d}{\rho_0C_p T_0 U} \frac{\rho_0C_pUT_0}{d} \rho' \bm{u'} \cdot \nabla '(T') & = \rho' \bm{u'} \cdot \nabla 'T'
     \end{align*}
-
-    \textbf{The fourth term} is the advective part of the adiabatic heating, containing the hydrostatic part and the dynamic pressure part:  
+\textbf{The fourth term} is the advective part of the adiabatic heating, containing the hydrostatic part and the dynamic pressure part:  
 \begin{align*}
    \alpha T \rho_r g w- \alpha T \bm{u} \cdot \nabla P_1 &= \mu \rho_0gU\rho'(T'+T_1')w' - \frac{\alpha T_0 U^2 \eta}{d^2} (\bm{u'}\cdot \nabla'P_1') \\
-\end{align*}
-        
+\end{align*}     
 Dividing by advective scale: 
 \begin{align*}
     \frac{d}{\rho_0C_p T_0 U} \left[\mu \rho_0gU\rho'(T'+T_1')w' - \frac{\alpha T_0 U^2 \eta}{d^2} (\bm{u'}\cdot \nabla'P_1')\right] \\
     = D \rho_r'(T'+T_1')w' - \mu D (T'+T_1')(\bm{u'}\cdot\nabla P_1') 
 \end{align*}
-
 \textbf{The fifth term} is the heat conduction (diffusion). With $K = K_0K'$ and $K_0 = \rho_0C_p\kappa_0$, 
 \begin{align*}
     \nabla \cdot (K\nabla T) = \frac{K_0T_0}{d^2}\nabla' \cdot (K'\nabla' T')
@@ -985,8 +986,7 @@ dividing by the advective scale
     \frac{d}{\rho_0C_p T_0 U} \frac{K_0T_0}{d^2}\nabla' \cdot (K'\nabla' T') &= \frac{\kappa_0}{Ud}\nabla' \cdot (K'\nabla' T')\\
     &=\nabla' \cdot (K'\nabla' T')
 \end{align*}
-If $K$ is considered constant \autocite{jamc80}, this can be written as $K'\nabla^{2'}T'$. 
-
+If $K$ is considered constant \autocite{jamc80}, this can be written as $K'\nabla^{2'}T'$. \newline
 \textbf{The sixth term} is the internal heat generation: 
 \begin{align*}
         \rho H &= \rho_0 H_0 \rho' H'\\
@@ -996,7 +996,6 @@ If $K$ is considered constant \autocite{jamc80}, this can be written as $K'\nabl
     \begin{align*}
         \frac{d}{\rho_0C_p T_0 U} \frac{\rho_0 C_pT_0U}{d}\rho' H' = \rho'H'
     \end{align*}
-
 \textbf{The seventh term} is the viscous dissipation, or heating due to viscous friction. 
 \begin{align*}
     \tau_{ij}\pdv{u_i}{x_j} &= \eta_0\frac{\kappa_0}{d^2}\tau'_{ij}\frac{\kappa_0}{d^2} \pdv{u'_i}{x'_j}\\
@@ -1006,9 +1005,8 @@ dividing by the advective scale
     \frac{d}{\rho_0C_pT_0U}\eta_0\frac{\kappa_0^2}{d^4} \tau'_{ij}\pdv{u'_i}{x'_j} &= \frac{\eta_0\kappa_0}{d^2\rho_0C_pT_0}\tau'_{ij}\pdv{u'_i}{x'_j}\\
     &=\frac{\mathit{Di}}{\mathit{Ra}} \tau'_{ij}\pdv{u'_i}{x'_j}
 \end{align*}
-
 where we used that $\mathit{Di} = \dfrac{\alpha_0gd}{C_p}$ and $\mathit{Ra} = \dfrac{\alpha_0 T_0 \rho_0^2  g  d^3}{\eta_0  \kappa_0}$. 
-
+\newline
 \textbf{The full dimensionless energy equation}, with primes dropped, becomes 
 \begin{align*}
     \rho \pdv{T}{t} - \mu \mathit{Di}T \pdv{P_1}{t}
@@ -1072,7 +1070,7 @@ where we used that $\bm{\tau}$ is a symmetric tensor and thus $\tau_{ij} = \tau_
 The : is called the double contraction operator or the double dot product. For two second-order tensors (matrices), the double contraction yields a 
 scalar by summing over 
 two pairs of indices. 
-\section{Glossary}
+\section{Glossary} \label{section:glossary}
 
 \clearpage
 
